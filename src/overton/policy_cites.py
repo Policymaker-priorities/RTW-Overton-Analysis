@@ -1,13 +1,16 @@
 """Stage 3: policy citations from Overton exports (no network).
 
 Input: Overton's "policy documents" exports (one row per citing document, with
-every DOI it cites in "Cited DOIs"), saved as CSV in data/raw/overton/, plus
+every DOI it cites in "Cited DOIs"), saved as CSV (or .csv.gz) in data/raw/overton/
+and, if the OVERTON_RAW_DIR environment variable is set, in that folder too (for
+exports too large for GitHub, kept in the shared Dropbox), plus
 a copy of each DOI list that was searched, in data/raw/overton/queried/, so a
 paper that was searched and not cited gets 0 and one never searched stays blank.
 
 Which citing documents count, as four nested tiers from strictest to broadest
-(decided 2026-10-22 and 2026-10-26; each tier includes the ones before it):
-1. government and legislative sources, central banks excepted;
+(decided 2026-10-22 and 2026-10-26, judicial bodies added 2026-12-23; each tier
+includes the ones before it):
+1. government, legislative and judicial sources, central banks excepted;
 2. + central banks (Overton files them as government);
 3. + intergovernmental organisations (IMF, World Bank, OECD, BIS, ...);
 4. + think tanks and NGOs, except their working papers.
@@ -34,7 +37,7 @@ NON_PUBLIC_TYPES = frozenset({"Think Tank", "NGO"})
 NEVER_TYPES = frozenset({"Scholarly article"})
 
 TIERS = {
-    1: "government & legislature",
+    1: "government, legislature & judiciary",
     2: "central banks",
     3: "intergovernmental organisations",
     4: "think tanks & NGOs",
@@ -42,9 +45,10 @@ TIERS = {
 
 #: A government source is a central bank when its name matches; checked against
 #: every government source in the sample export (Federal Reserve banks, "Bank of
-#: England", "Banco de España", "Banc Ceannais na hÉireann", the Riksbank...).
+#: England", "Banco de España", "Banc Ceannais na hÉireann", the Riksbank...), and
+#: re-checked against the full export of 2026-10-29 ("Banka Slovenije" added).
 _CENTRAL_BANK = re.compile(
-    r"\bbank\b|\bbanco\b|\bbanca\b|\bbanque\b|bundesbank|riksbank|nationalbank|"
+    r"\bbank\b|\bbanco\b|\bbanca\b|\bbanka\b|\bbanque\b|bundesbank|riksbank|nationalbank|"
     r"federal reserve|monetary authority|ceannais|\bnederlandsche bank\b", re.IGNORECASE)
 #: Government sources with a bank in the name that are not central banks.
 NOT_CENTRAL_BANKS = frozenset({"euinvestbank"})  # European Investment Bank
@@ -84,7 +88,7 @@ def doc_tier(org_type: str, doc_type: str, source_id: str = "",
         return None, "scholarly article"
     if org_type == "Government" and is_central_bank(source_id, source_name, org_type):
         return 2, TIERS[2]
-    if org_type in ("Government", "Legislative Body"):
+    if org_type in ("Government", "Legislative Body", "Judicial Body"):
         return 1, TIERS[1]
     if org_type == "IGO":
         return 3, TIERS[3]
@@ -96,9 +100,11 @@ def doc_tier(org_type: str, doc_type: str, source_id: str = "",
 
 
 def load_exports(paths: Paths) -> pd.DataFrame:
-    files = sorted(paths.overton_raw.glob("*.csv"))
+    dirs = [paths.overton_raw] + ([paths.overton_raw_extra] if paths.overton_raw_extra else [])
+    files = [f for d in dirs for pat in ("*.csv", "*.csv.gz") for f in sorted(d.glob(pat))]
     if not files:
-        raise FileNotFoundError(f"no Overton exports (*.csv) in {paths.overton_raw}")
+        raise FileNotFoundError("no Overton exports (*.csv) in "
+                                + " or ".join(str(d) for d in dirs))
     frames = [pd.read_csv(f, low_memory=False).assign(export_file=f.name) for f in files]
     d = pd.concat(frames, ignore_index=True)
     # The same document can appear in two exports (overlapping DOI batches).
@@ -171,6 +177,11 @@ def paper_counts(links: pd.DataFrame, papers: pd.DataFrame, queried: set[str]) -
             "policy_cites": len(m),
             "policy_cited_any": len(m) > 0,
             "policy_cites_government_legislature": int((m["tier"] == 1).sum()),
+            # Tier 1 split by Overton organisation type
+            "policy_cites_government": int(((m["tier"] == 1)
+                                            & (m["source_type"] == "Government")).sum()),
+            "policy_cites_legislative": int((m["source_type"] == "Legislative Body").sum()),
+            "policy_cites_judicial": int((m["source_type"] == "Judicial Body").sum()),
             "policy_cites_central_bank": int((m["tier"] == 2).sum()),
             "policy_cites_igo": int((m["tier"] == 3).sum()),
             "policy_cites_think_tank_ngo": int((m["tier"] == 4).sum()),
@@ -206,6 +217,8 @@ def merge(paths: Paths, coded: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame
     sources = source_table(links)
     paths.release.mkdir(parents=True, exist_ok=True)
     out.to_csv(paths.papers_cited, index=False, encoding="utf-8")
-    links.to_csv(paths.citation_links, index=False, encoding="utf-8")
+    # gzipped (too large for GitHub as plain CSV); mtime 0 so unchanged data gives an unchanged file
+    links.to_csv(paths.citation_links, index=False, encoding="utf-8",
+                 compression={"method": "gzip", "mtime": 0})
     sources.to_csv(paths.overton_sources, index=False, encoding="utf-8")
     return out, links, sources

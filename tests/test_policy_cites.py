@@ -17,6 +17,7 @@ def test_doc_tier():
     tier = lambda *a: policy_cites.doc_tier(*a)[0]  # noqa: E731
     assert tier("Government", "Publication", "govuk", "The UK Government") == 1
     assert tier("Legislative Body", "Publication", "riksdag", "Sveriges Riksdag") == 1
+    assert tier("Judicial Body", "Publication", "courdescomptes", "Cour des Comptes") == 1
     assert tier("Government", "Working paper", "ifausweden", "IFAU") == 1
     assert tier("Government", "Working paper", "ecb", "European Central Bank") == 2
     assert tier("Government", "Publication", "bankofireland", "Banc Ceannais na hÉireann") == 2
@@ -33,7 +34,8 @@ def test_central_bank_names():
     cb = lambda name: policy_cites.is_central_bank("id", name, "Government")  # noqa: E731
     for name in ("Federal Reserve Bank of St Louis", "Bank of England", "Banco de España",
                  "Banca D'Italia", "Banque de France", "Deutsche Bundesbank", "Sveriges Riksbank",
-                 "Österreichische Nationalbank", "Hong Kong Monetary Authority", "De Nederlandsche Bank"):
+                 "Österreichische Nationalbank", "Hong Kong Monetary Authority", "De Nederlandsche Bank",
+                 "Banka Slovenije"):
         assert cb(name), name
     for name in ("Government of Finland", "Bankruptcy Service", "Joint Research Centre"):
         assert not cb(name), name
@@ -61,6 +63,8 @@ def project(tmp_path):
         doc(7, "10.1/b", title="성별 임금격차"),                         # Korean titles differ
         doc(8, "10.1/b", title="지역 경제"),
         doc(9, "10.1/a", dtype="Working paper", source="Federal Reserve Bank of Boston"),
+        doc(10, "10.1/a", org="Legislative Body", source="riksdag", country="Sweden"),
+        doc(11, "10.1/a", org="Judicial Body", source="courdescomptes", country="France"),
     ]).to_csv(paths.overton_raw / "export.csv", index=False)
     return paths
 
@@ -71,13 +75,16 @@ def test_merge_counts(project):
     out, links, sources = policy_cites.merge(project, coded)
     out = out.set_index("doi")
     a, b, c, d = (out.loc[x] for x in ("10.1/a", "10.1/b", "10.1/c", "10.1/d"))
-    # a: government doc 1 (tier 1), central-bank working paper doc 9 (tier 2), think-tank
-    # report doc 3 (tier 4); the NBER working paper and duplicate doc 4 never count.
-    assert [a[f"policy_cites_t{t}"] for t in (1, 2, 3, 4)] == [1, 2, 2, 3]
-    assert a["policy_cites"] == 3 and a["policy_cited_t1"] == True        # noqa: E712
-    assert a["policy_cites_government_legislature"] == 1 and a["policy_cites_central_bank"] == 1
+    # a: government doc 1, legislative doc 10 and judicial doc 11 (tier 1), central-bank
+    # working paper doc 9 (tier 2), think-tank report doc 3 (tier 4); the NBER working
+    # paper and duplicate doc 4 never count.
+    assert [a[f"policy_cites_t{t}"] for t in (1, 2, 3, 4)] == [3, 4, 4, 5]
+    assert a["policy_cites"] == 5 and a["policy_cited_t1"] == True        # noqa: E712
+    assert a["policy_cites_government_legislature"] == 3 and a["policy_cites_central_bank"] == 1
+    assert (a["policy_cites_government"], a["policy_cites_legislative"],
+            a["policy_cites_judicial"]) == (1, 1, 1)
     assert a["policy_cites_think_tank_ngo"] == 1 and a["policy_cites_igo"] == 0
-    assert a["policy_cites_us"] == 2 and a["policy_cites_europe"] == 1
+    assert a["policy_cites_us"] == 2 and a["policy_cites_europe"] == 3
     assert a["policy_first_cite_year"] == 2021 and a["policy_years_to_first_cite"] == 3
     # b: two government docs (Korean titles kept apart) and an IGO working paper.
     assert [b[f"policy_cites_t{t}"] for t in (1, 2, 3, 4)] == [2, 2, 3, 3]
@@ -89,6 +96,8 @@ def test_merge_counts(project):
     nber = sources.set_index("source_id").loc["nber"]
     assert nber["excluded"] == 1 and nber["counted"] == 0
     assert project.papers_cited.exists() and project.overton_sources.exists()
+    assert project.citation_links.name.endswith(".csv.gz") and project.citation_links.exists()
+    assert len(pd.read_csv(project.citation_links)) == len(links)
 
 
 def test_missing_inputs_are_errors(tmp_path):

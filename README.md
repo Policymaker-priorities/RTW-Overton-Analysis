@@ -16,11 +16,11 @@ All outputs are in [`data/release/`](data/release).
 
 | File | Rows | What it is |
 |---|---|---|
-| **`papers_coded_cited.csv`** | 16,147 | **The main table.** One row per research paper: OpenAlex metadata, the LLM-coded characteristics and the policy-citation counts. Coding and citation counts are filled in for the papers done so far (195 coded, 100 matched against Overton) and blank for the rest |
+| **`papers_coded_cited.csv`** | 16,147 | **The main table.** One row per research paper: OpenAlex metadata, the LLM-coded characteristics and the policy-citation counts. Coding and citation counts are filled in for the papers done so far (195 coded; citations for all 16,109 papers with a DOI) and blank for the rest |
 | **`overton_sample_merged_v0.2.xlsx`** | 100 | **The easiest place to start.** The 100-paper pilot sample in Excel, with a "Read me" sheet: paper metadata, coding and citations, plus sheets for authors, citations by characteristic, every citing document and every citing source |
 | `overton_coded_sample_v0.2.xlsx`, `…_cited.xlsx` | 100 | Earlier cuts of the same pilot workbook: coding only, then coding plus citations |
-| `policy_citation_links.csv` | 1,653 | One row per paper × citing policy document, with the citation tier it counts at (T1–T4) or why it does not count |
-| `overton_sources.csv` | 234 | Each citing organisation, its tier, and how many of its documents were counted or not, for reviewing the inclusion rule |
+| `policy_citation_links.csv.gz` | 265,873 | One row per paper × citing policy document (gzipped; pandas reads it directly), with the citation tier it counts at (T1–T4) or why it does not count |
+| `overton_sources.csv` | 1,477 | Each citing organisation, its tier, and how many of its documents were counted or not, for reviewing the inclusion rule |
 | `papers_stage1.csv` | 16,147 | Research papers before coding (OpenAlex metadata only) |
 | `authorships_stage1.csv` | | Paper × author × institution |
 | `author_disciplines.csv` | 487 | Each author's department discipline, coded from the affiliation text |
@@ -100,7 +100,9 @@ alone. Its raw pages and reports are not committed.
 `data/raw/openalex/` and the `data/interim/` tables are not committed, because
 the commands above rebuild them. Everything that can't be rebuilt by code is
 committed: `data/release/`, `data/review/`, the Overton exports in
-`data/raw/overton/`, and the model responses in `data/interim/llm/`.
+`data/raw/overton/`, and the model responses in `data/interim/llm/` — except Overton
+exports too large for GitHub (over 100 MB), which are kept in the shared Dropbox (see
+Stage 3).
 
 # Stage 2 — LLM-coded paper characteristics
 
@@ -183,11 +185,24 @@ succeed (credit, key, sign-in or usage limit).
    whose DOI is in no list there stays blank.
 3. `.venv\Scripts\python -m overton overton-merge`
 
+**Exports too large for GitHub.** The full export (`overton_policy_doc_2026-10-29_16-13-44.csv`,
+294 MB, for the DOIs in `queried/overton_doi_remaining.txt`) is not committed
+(`.gitignore`); it is in the shared Dropbox. Either copy it into `data/raw/overton/`, or
+point the merge at the Dropbox folder, which is read in addition to `data/raw/overton/`:
+
+```powershell
+$env:OVERTON_RAW_DIR = "C:\Users\<you>\Dropbox\<shared folder>\overton_raw"
+.venv\Scripts\python -m overton overton-merge
+```
+
+Exports may also be saved gzipped (`.csv.gz`). A document found in more than one export is
+read once.
+
 Citations are counted at four nested tiers, strictest first; each includes the ones before:
 
 | Tier | Adds | Columns |
 |---|---|---|
-| T1 | government departments, agencies and legislatures (not central banks) | `policy_cites_t1`, `policy_cited_t1` |
+| T1 | government departments and agencies, legislatures and judicial bodies (not central banks) | `policy_cites_t1`, `policy_cited_t1`; split by type in `policy_cites_government`, `_legislative`, `_judicial` |
 | T2 | central banks (Overton files them as government; matched by name, see `policy_cites.py`) | `policy_cites_t2`, `policy_cited_t2` |
 | T3 | intergovernmental organisations (IMF, World Bank, OECD, BIS, ...) | `policy_cites_t3`, `policy_cited_t3` |
 | T4 | think tanks and NGOs, except their working papers | `policy_cites_t4` (= `policy_cites`), `policy_cited_t4` |
@@ -200,7 +215,7 @@ co-published by two institutions) counts once per paper.
 | Output | Contents |
 |---|---|
 | `data/release/papers_coded_cited.csv` | `papers_coded.csv` plus the tier counts, T4 counts by source tier and region, first citation year |
-| `data/release/policy_citation_links.csv` | paper × citing document, with its tier or why it does not count |
+| `data/release/policy_citation_links.csv.gz` | paper × citing document, with its tier or why it does not count |
 | `data/release/overton_sources.csv` | each citing organisation: tier, documents, counted, not counted — for reviewing the rule |
 
 The review workbook for the validation sample is built with

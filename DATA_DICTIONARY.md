@@ -146,31 +146,43 @@ The model codes each author's department from the affiliation text, as one of:
 
 ## 5. Policy citations (Stage 3, Overton)
 
-**Counted:** every document from government, IGO and legislative sources,
-including their working papers, and think-tank and NGO documents except
-working papers. Overton files NBER, IZA, ifo/CESifo and IFS working papers as
-think-tank documents, so those are excluded.
+Citing documents are counted at four nested tiers, strictest first; each tier
+includes the ones before it:
 
-**Never counted:** scholarly articles.
+1. government departments and agencies, legislatures and judicial bodies,
+   central banks excepted;
+2. \+ central banks (Overton files them as Government; identified by name, see
+   `policy_cites.py`);
+3. \+ intergovernmental organisations (IMF, World Bank, OECD, BIS, ...);
+4. \+ think tanks and NGOs, except their working papers.
+
+Working papers from tiers 1–3 count. Think-tank and NGO working papers never
+count: Overton files NBER, IZA, ifo/CESifo and IFS working papers as think-tank
+documents, so those are excluded. Scholarly articles never count.
 
 A document listed twice for the same paper (same title) counts once. The
-document-level detail is in `policy_citation_links.csv`.
+document-level detail, including each document's Overton organisation type and
+tier, is in `policy_citation_links.csv.gz`.
 
 | Column | Meaning |
 |---|---|
 | `overton_queried` | The DOI was in a list searched on Overton (`data/raw/overton/queried/`) |
-| `policy_cites` | **Main measure.** Counted citing documents |
+| `policy_cites_t1` … `policy_cites_t4` | Counted citing documents at tiers 1–4 (nested) |
+| `policy_cited_t1` … `policy_cited_t4` | `policy_cites_t# > 0` |
+| `policy_cites` | **Main measure.** All counted citing documents (= `policy_cites_t4`) |
 | `policy_cited_any` | `policy_cites > 0` |
-| `policy_cites_all` | Citing documents before the inclusion rule (after de-duplication) |
-| `policy_cites_excluded` | `policy_cites_all − policy_cites` |
-| `policy_cites_government`, `policy_cites_igo`, `policy_cites_legislative` | Counted documents by Overton organisation type: Government, IGO, Legislative Body |
-| `policy_cites_think_tank_ngo` | Counted documents from Think Tank or NGO sources |
+| `policy_cites_government_legislature` | Documents entering at tier 1 (= `policy_cites_t1`; includes judicial bodies despite the name) |
+| `policy_cites_government`, `policy_cites_legislative`, `policy_cites_judicial` | Tier 1 split by Overton organisation type: Government (not central banks), Legislative Body, Judicial Body |
+| `policy_cites_central_bank` | Documents entering at tier 2 |
+| `policy_cites_igo` | Documents entering at tier 3 |
+| `policy_cites_think_tank_ngo` | Documents entering at tier 4 |
 | `policy_cites_us` | Counted documents whose source country is USA |
 | `policy_cites_europe` | Source country in Europe (EU bodies, UK, EEA, Switzerland and EU member states; list in `policy_cites.EUROPE`) |
 | `policy_cites_international` | Overton source country is `IGO` (e.g. World Bank, IMF, OECD) |
 | `policy_cites_other_region` | Any other country |
 | `policy_cites_n_sources` | Distinct citing organisations among counted documents |
-| `policy_first_cite_year` | Year of the earliest counted citing document |
-| `policy_years_to_first_cite` | `policy_first_cite_year − publication_year` |
+| `policy_first_cite_year` | Year of the earliest counted citing document (blank if none is dated) |
+| `policy_years_to_first_cite` | `policy_first_cite_year − publication_year` (negative when a working-paper version was cited before publication) |
 
-Type and region splits each sum to `policy_cites`.
+The four entry-tier columns (government_legislature, central_bank, igo,
+think_tank_ngo) sum to `policy_cites`, and so do the four region columns.

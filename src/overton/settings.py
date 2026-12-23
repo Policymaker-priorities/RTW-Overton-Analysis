@@ -1,4 +1,5 @@
 """Fixed parameters from section 3 of the Stage 1 brief, and repository paths."""
+import os
 from pathlib import Path
 
 #: Repository root: src/overton/settings.py -> parents[2].
@@ -22,6 +23,9 @@ BUDGET_MESSAGE = ("OpenAlex budget or rate limit reached — "
                   "resume after midnight UTC")
 
 DOI_BATCH_SIZE = 25_000
+#: Optional second folder of Overton exports (e.g. the shared Dropbox), for exports
+#: too large to commit. Read in addition to data/raw/overton/.
+OVERTON_RAW_ENV = "OVERTON_RAW_DIR"
 SAMPLE_SEED = 20261012
 SAMPLE_SIZE = 50
 
@@ -72,9 +76,11 @@ class Paths:
         self.llm_agreement = self.reports / "llm_agreement.csv"
         self.llm_report = self.reports / "LLM_CODING_REPORT.md"
         self.overton_raw = self.data / "raw" / "overton"
+        extra = os.environ.get(OVERTON_RAW_ENV) if self.root == ROOT else None
+        self.overton_raw_extra = Path(extra) if extra else None
         self.overton_queried = self.overton_raw / "queried"
         self.papers_cited = self.release / "papers_coded_cited.csv"
-        self.citation_links = self.release / "policy_citation_links.csv"
+        self.citation_links = self.release / "policy_citation_links.csv.gz"
         self.overton_sources = self.release / "overton_sources.csv"
 
     def jy_dir(self, journal_key: str, year: int) -> Path:

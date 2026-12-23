@@ -29,7 +29,8 @@ reg policy_cites i.journal_id is_oa cited_by_count fwci abs_flesch_reading_ease 
 reghdfe policy_cites i.journal_id is_oa cited_by_count fwci abs_flesch_reading_ease_std, vce(robust) absorb(publication_year primary_topic_id)
 estimates store m_all
 
-foreach v in  government igo legislative think_tank_ngo {
+* Outcomes by type of citing organisation (judicial bodies, 82 citations in all, too few to model)
+foreach v in government legislative central_bank igo think_tank_ngo {
 	*reg policy_cites_`v' i.journal_id is_oa cited_by_count fwci abs_flesch_reading_ease, r
 	reghdfe policy_cites_`v' i.journal_id is_oa cited_by_count fwci abs_flesch_reading_ease_std, vce(robust) absorb(publication_year primary_topic_id)
 	estimates store m_`v'
@@ -73,12 +74,13 @@ end
 
 local t_all            "All policy citations"
 local t_government     "Government"
+local t_central_bank   "Central banks"
 local t_igo            "Intergovernmental orgs (IGO)"
 local t_legislative    "Legislative"
 local t_think_tank_ngo "Think tank / NGO"
 
 local panels
-foreach m in all government igo legislative think_tank_ngo {
+foreach m in all government legislative central_bank igo think_tank_ngo {
 	estimates restore m_`m'
 	journal_order
 	local ord `r(order)'
@@ -103,13 +105,13 @@ foreach m in all government igo legislative think_tank_ngo {
 	local panels `panels' cp_`m'
 }
 
-* All five outcomes side by side (each panel sorted by its own estimates)
-graph combine `panels', cols(5) xsize(20) ysize(8) iscale(*0.9) ///
+* All six outcomes side by side (each panel sorted by its own estimates)
+graph combine `panels', cols(6) xsize(24) ysize(8) iscale(*0.9) ///
 	note("Each panel: reghdfe with year and primary-topic FEs; controls: open access, total citations, FWCI. Robust 95% CIs.", size(vsmall)) ///
 	graphregion(color(white)) name(cp_combined, replace)
 graph export "analysis/output/figures/coefplot_journal_combined.png", replace width(4000)
 
-* All five outcomes in one plot, journals sorted by the effect on total cites
+* All six outcomes in one plot, journals sorted by the effect on total cites
 estimates restore m_all
 journal_order
 local ord_all `r(order)'
@@ -118,8 +120,9 @@ local top_all : word 1 of `ord_all'
 coefplot ///
 	(m_all,            label("All")          mcolor(black)      ciopts(lcolor(black%60))) ///
 	(m_government,     label("Government")   mcolor(navy)       ciopts(lcolor(navy%60))) ///
-	(m_igo,            label("IGO")          mcolor(dkorange)   ciopts(lcolor(dkorange%60))) ///
 	(m_legislative,    label("Legislative")  mcolor(forest_green) ciopts(lcolor(forest_green%60))) ///
+	(m_central_bank,   label("Central banks") mcolor(purple)    ciopts(lcolor(purple%60))) ///
+	(m_igo,            label("IGO")          mcolor(dkorange)   ciopts(lcolor(dkorange%60))) ///
 	(m_think_tank_ngo, label("Think tank / NGO") mcolor(cranberry) ciopts(lcolor(cranberry%60))), ///
 	keep(*.journal_id abs_flesch_reading_ease_std) ///
 	order(`ord_all' abs_flesch_reading_ease_std) ///

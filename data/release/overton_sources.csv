@@ -1,235 +1,1478 @@
 source_id,source_name,source_type,source_country,tier,documents,counted,working_papers,excluded
-nber,NBER,Think Tank,USA,,262,0,262,262
-izade,Forschungsinstitut zur Zukunft der Arbeit (IZA),Think Tank,Germany,4.0,173,2,171,171
-ifode,ifo Institut,Think Tank,Germany,4.0,103,7,96,96
-ifs,Institute for Fiscal Studies,Think Tank,UK,4.0,14,1,13,13
-unuwider,United Nations University World Institute for Development Economics Research,Think Tank,Finland,,10,0,10,10
-diwde,Deutsches Institut für Wirtschaftsforschung (DIW),Think Tank,Germany,4.0,10,3,7,7
-kielinstitute,Kiel Institut für Weltwirtschaft (IfW Kiel),Think Tank,Germany,4.0,8,2,6,6
-cgiar,CGIAR,Think Tank,France,4.0,7,1,6,6
-equitablegrowth,Washington Center for Equitable Growth,Think Tank,USA,,6,0,6,6
-cgdev,Center for Global Development,Think Tank,USA,4.0,6,1,5,5
-ifnsweden,Institutet för Näringslivsforskning,Think Tank,Sweden,4.0,6,1,5,5
-piie,Peterson Institute for International Economics,Think Tank,USA,4.0,6,1,5,5
-upjohninstitute,Upjohn Institute,Think Tank,USA,4.0,6,1,5,5
-etlafi,ETLA,Think Tank,Finland,4.0,10,6,4,4
-feemit,Fondazione Eni Enrico Mattei,Think Tank,Italy,,3,0,3,3
-lcdcllu,LIS Cross-National Data Center in Luxembourg - LWS Working papers,Think Tank,Luxembourg,,3,0,3,3
-rietijp,"Research Institute of Economy, Trade and Industry (RIETI)",Think Tank,Japan,,3,0,3,3
-apo,Australian Policy Online,NGO,Australia,4.0,6,4,2,2
-centerforinternationaldevelopment,Center for International Development,Think Tank,USA,,2,0,2,2
-grantham,Grantham Institute,Think Tank,UK,,2,0,2,2
-hooverinstitution,Hoover Institution,Think Tank,USA,,2,0,2,2
-lincolninstitute,Lincoln Institute,Think Tank,USA,,2,0,2,2
-oxunicbt,Oxford University Centre for Business Taxation,Think Tank,UK,,2,0,2,2
-rockwoolfonden,ROCKWOOL Fonden,Think Tank,Denmark,4.0,5,4,0,1
-ferdifr,FERDI,Think Tank,France,4.0,3,2,1,1
-gradinstitute,Geneva Graduate Institute,Think Tank,Switzerland,4.0,3,2,0,1
-cepii,Centre d'Etudes Prospectives et d'Informations Internationales,Think Tank,France,4.0,2,1,1,1
-insperbr,Insper,Think Tank,Brazil,4.0,2,1,1,1
-americanenterpriseinstitute,American Enterprise Institute,Think Tank,USA,,1,0,1,1
-cedlas,"Centro de Estudios Distributivos, Laborales y Sociales (CEDLAS)",Think Tank,Argentina,,1,0,1,1
-econrsa,Economic Research Southern Africa,Think Tank,South Africa,,1,0,1,1
-erforgeg,Economic Research Forum,Think Tank,Egypt,,1,0,1,1
-etuiorg,European Trade Union Institute,Think Tank,Belgium,,1,0,1,1
-idrc,International Development Research Centre,Think Tank,Canada,,1,0,1,1
-ifpri,International Food Policy Research Institute (IFPRI),Think Tank,USA,,1,0,1,1
-iseressex,Institute for Social and Economic Research,Think Tank,UK,,1,0,1,1
-pepigo,Partnership for Economic Policy,NGO,Kenya,,1,0,1,1
-productivityacuk,The Productivity Institute,Think Tank,UK,,1,0,1,1
-wiiw,Wiener Institut für Internationale Wirtschaftsvergleiche,Think Tank,Austria,,1,0,1,1
-wzbde,Wissenschaftszentrum Berlin für Sozialforschung (WZB),Think Tank,Germany,,1,0,1,1
-worldbank,World Bank,IGO,IGO,3.0,118,118,58,0
-imf,International Monetary Fund,IGO,IGO,3.0,44,44,33,0
-iadb,Inter-American Development Bank,IGO,IGO,3.0,38,38,19,0
-oecddiscovery,OECD,IGO,IGO,3.0,33,33,13,0
-europa,Publications Office of the European Union,Government,EU,1.0,27,27,0,0
-thebis,BIS,IGO,IGO,3.0,17,17,16,0
-ifausweden,Institutet för Arbetsmarknads-och Utbildningspolitisk Utvärdering,Government,Sweden,1.0,14,14,9,0
-bankofaustralia,Reserve Bank of Australia,Government,Australia,2.0,13,13,0,0
-brookings,Brookings Institution,Think Tank,USA,4.0,12,12,0,0
-povertyaction,Innovations for Poverty Action,Think Tank,Kenya,4.0,12,12,0,0
-bancaditalia,Banca D'Italia,Government,Italy,2.0,11,11,6,0
-bancoes,Banco de España,Government,Spain,2.0,11,11,3,0
-bankoffinland,Bank of Finland,Government,Finland,2.0,11,11,10,0
-ecb,European Central Bank,Government,EU,2.0,11,11,11,0
-napedu,"National Academies of Sciences, Engineering, and Medicine",Government,USA,1.0,11,11,0,0
-sanfranciscofed,Federal Reserve Bank of San Francisco,Government,USA,2.0,11,11,10,0
-bostonfed,Federal Reserve Bank of Boston,Government,USA,2.0,9,9,5,0
-cafbank,CAF - Banco de Desarrollo de América Latina y el Caribe,IGO,Venezuela,3.0,9,9,0,0
-ilo,International Labour Organization,IGO,IGO,3.0,9,9,2,0
-ceprorg,Centre for Economic Policy Research,Think Tank,UK,4.0,8,8,0,0
-dnbnl,De Nederlandsche Bank,Government,Netherlands,2.0,8,8,8,0
-asiandevelopmentbank,Asian Development Bank,IGO,IGO,3.0,7,7,0,0
-bankofireland,Banc Ceannais na hÉireann,Government,Ireland,2.0,7,7,0,0
-chicagofed,Federal Reserve Bank of Chicago,Government,USA,2.0,7,7,7,0
-esridublin,ESRI,Think Tank,Ireland,4.0,7,7,0,0
-igcuk,International Growth Centre,Think Tank,UK,4.0,7,7,0,0
-philadelphiafed,Federal Reserve Bank of Philadelpha,Government,USA,2.0,7,7,0,0
-bundesbank,Deutsche Bundesbank,Government,Germany,2.0,6,6,6,0
-federalreserve,Federal Reserve,Government,USA,2.0,6,6,6,0
-nationalbankofbelgium,National Bank of Belgium,Government,Belgium,2.0,6,6,6,0
-randcorporation,RAND Corporation,Think Tank,USA,4.0,6,6,0,0
-uncepal,United Nations CEPAL,IGO,IGO,3.0,6,6,0,0
-urbaninstitute,Urban Institute,Think Tank,USA,4.0,6,6,0,0
-bankofchile,Banco Central de Chile,Government,Chile,2.0,5,5,5,0
-bankofengland,Bank of England,Government,UK,2.0,5,5,5,0
-clevelandfed,Federal Reserve Bank of Cleveland,Government,USA,2.0,5,5,3,0
-federalreserve_newyork,Federal Reserve Bank of New York,Government,USA,2.0,5,5,0,0
-finnishgovernment,Government of Finland,Government,Finland,1.0,5,5,0,0
-richmondfed,Federal Reserve Bank of Richmond,Government,USA,2.0,5,5,3,0
-riksbanksweden,Sveriges Riksbank,Government,Sweden,2.0,5,5,5,0
-treasurynz,New Zealand Treasury,Government,New Zealand,1.0,5,5,0,0
-unumerit,UNU - Maastricht Economic and Social Research Institute on Innovation and Technology (UNU-MERIT),IGO,Netherlands,3.0,5,5,5,0
-bankofjapan,Bank of Japan,Government,Japan,2.0,4,4,0,0
-banquedefrance,Banque de France,Government,France,2.0,4,4,0,0
-gpogov,Government Publishing Office (GPO),Government,USA,1.0,4,4,0,0
-gradeperu,Grupo de Análisis para el Desarrollo,Think Tank,Peru,4.0,4,4,0,0
-heritagefoundation,Heritage Foundation,Think Tank,USA,4.0,4,4,0,0
-jpal,Abdul Latif Jameel Poverty Action Lab (J-PAL),Think Tank,USA,4.0,4,4,0,0
-kudosno,Kunnskapsdokumenter i offentlig sektor (KUDOS),Government,Norway,1.0,4,4,0,0
-regeringen,Regeringskansliet,Government,Sweden,1.0,4,4,0,0
-stlouisfed,Federal Reserve Bank of St Louis,Government,USA,2.0,4,4,4,0
-whitehouse,Whitehouse.gov,Government,USA,1.0,4,4,0,0
-avenirsuisse,Avenir Suisse,Think Tank,Switzerland,4.0,3,3,0,0
-catoinstitute,Cato Institute,Think Tank,USA,4.0,3,3,0,0
-civilrightsorg,Leadership Conference on Civil and Human Rights,NGO,USA,4.0,3,3,0,0
-ebrduk,European Bank for Reconstruction and Development,IGO,IGO,3.0,3,3,2,0
-governmentofcanada,Government of Canada,Government,Canada,1.0,3,3,0,0
-govie,GOV.IE,Government,Ireland,1.0,3,3,0,0
-ipeabr,Instituto de Pesquisa Econômica Aplicada,Think Tank,Brazil,4.0,3,3,0,0
-jointresearcheu,Joint Research Centre,Government,EU,1.0,3,3,0,0
-lseblogs,blogs.lse.ac.uk,Think Tank,UK,4.0,3,3,0,0
-manhattan,Manhattan Institute,Think Tank,USA,4.0,3,3,0,0
-snsse,Studieförbundet Näringsliv och Samhälle,Think Tank,Sweden,4.0,3,3,0,0
-adminch,Government of Switzerland,Government,Switzerland,1.0,2,2,0,0
-bankofbrazil,Banco Central do Brasil,Government,Brazil,2.0,2,2,2,0
-bankofkorea,Bank of Korea,Government,South Korea,2.0,2,2,0,0
-bankofmexico,Banco de México (Banxico),Government,Mexico,2.0,2,2,0,0
-bibde,Bundesinstitut für Bevölkerungsforschung (BiB),Government,Germany,1.0,2,2,2,0
-caefr,Conseil d’Analyse Economique,Government,France,1.0,2,2,0,0
-california_state_agencies,State of California,Government,USA,1.0,2,2,0,0
-cbousa,Congressional Budget Office,Government,USA,1.0,2,2,1,0
-cedes,CEDES,Think Tank,Argentina,4.0,2,2,0,0
-chicagogov,City of Chicago,Government,USA,1.0,2,2,0,0
-committee_house,House Committees,Government,USA,1.0,2,2,0,0
-committee_senate,Senate Committees,Legislative Body,USA,1.0,2,2,0,0
-congressionalresearch,Congressional Research Service,Legislative Body,USA,1.0,2,2,0,0
-emffat,The European Money and Finance Forum,Think Tank,Austria,4.0,2,2,0,0
-euparl_library,European Parliamentary Research Service,Legislative Body,EU,1.0,2,2,0,0
-federalregister,Federal Register,Government,USA,1.0,2,2,0,0
-governmentofchile,Government of Chile,Government,Chile,1.0,2,2,0,0
-governmentofestonia,Government of Estonia,Government,Estonia,1.0,2,2,0,0
-insmde,Initiative Neue Soziale Marktwirtschaft (INSM),Think Tank,Germany,4.0,2,2,0,0
-kietkr,Korea Institute for Industrial Economics & Trade,Think Tank,South Korea,4.0,2,2,0,0
-marylandgov,State of Maryland,Government,USA,1.0,2,2,0,0
-niesr,National Institute of Economic and Social Research,Think Tank,UK,4.0,2,2,0,0
-rijksoverheid,Rijksoverheid,Government,Netherlands,1.0,2,2,0,0
-stateofnorthcarolina,State of North Carolina,Government,USA,1.0,2,2,0,0
-unctad,UNCTAD,IGO,IGO,3.0,2,2,0,0
-unesco,UNESCO,IGO,IGO,3.0,2,2,0,0
-usbea,U.S. Bureau of Economic Analysis,Government,USA,1.0,2,2,0,0
-uscensusbureau,United States Census Bureau,Government,USA,1.0,2,2,1,0
-wipo,World Intellectual Property Organization,IGO,IGO,3.0,2,2,0,0
-wto,World Trade Organization,IGO,IGO,3.0,2,2,0,0
-acton,Acton Institute,Think Tank,USA,4.0,1,1,0,0
-afdb,African Development Bank,IGO,IGO,3.0,1,1,0,0
-aspeninstitute,The Aspen Institute,Think Tank,USA,4.0,1,1,0,0
-atlantafed,Federal Reserve Bank of Atlanta,Government,USA,2.0,1,1,1,0
-bankofaustria,Österreichische Nationalbank,Government,Austria,2.0,1,1,1,0
-bankofcolombia,Banco de la República,Government,Colombia,2.0,1,1,1,0
-bfde,Bertelsmann Stifung,Think Tank,Germany,4.0,1,1,0,0
-bituk,Behavioural Insights Team,Think Tank,UK,4.0,1,1,0,0
-bundesregierung,Deutsche Bundesregierung,Government,Germany,1.0,1,1,0,0
-bundestag,Deutscher Bundestag,Legislative Body,Germany,1.0,1,1,0,0
-california_lao,Legislative Analyst's Office,Legislative Body,USA,1.0,1,1,0,0
-cdhowe,C.D. Howe Institute,Think Tank,Canada,4.0,1,1,0,0
-centraalplanbureau,Het Centraal Planbureau,Government,Netherlands,1.0,1,1,0,0
-centreforeconomicpolicyresearch,Centre for Economic Policy Research,Think Tank,USA,4.0,1,1,0,0
-centreforsocialjustice,Centre for Social Justice,Think Tank,UK,4.0,1,1,0,0
-cgaporg,CGAP,Think Tank,IGO,4.0,1,1,0,0
-changingeurope,Changing Europe,Think Tank,UK,4.0,1,1,0,0
-cigi,Centre for International Governance Innovation,Think Tank,Canada,4.0,1,1,0,0
-cippec,Centro de Implementación de Políticas Públicas para la Equidad y el Crecimiento,Think Tank,Argentina,4.0,1,1,0,0
-cityofmadrid,Comunidad de Madrid,Government,Spain,1.0,1,1,0,0
-cityofstockholm,City of Stockholm,Government,Sweden,1.0,1,1,0,0
-claspdc,CLASP,Think Tank,USA,4.0,1,1,0,0
-csis,Center for Strategic and International Studies,Think Tank,USA,4.0,1,1,0,0
-daisca,The Dais,Think Tank,Canada,4.0,1,1,0,0
-dcgov,District of Columbia,Government,USA,1.0,1,1,0,0
+nber,NBER,Think Tank,USA,,35969,0,35969,35969
+izade,Forschungsinstitut zur Zukunft der Arbeit (IZA),Think Tank,Germany,4.0,23219,141,23078,23078
+ifode,ifo Institut,Think Tank,Germany,4.0,13782,913,12869,12869
+ifs,Institute for Fiscal Studies,Think Tank,UK,4.0,3199,556,2643,2643
+unuwider,United Nations University World Institute for Development Economics Research,Think Tank,Finland,4.0,1719,41,1678,1678
+diwde,Deutsches Institut für Wirtschaftsforschung (DIW),Think Tank,Germany,4.0,2165,904,1261,1261
+equitablegrowth,Washington Center for Equitable Growth,Think Tank,USA,,932,0,932,932
+ifnsweden,Institutet för Näringslivsforskning,Think Tank,Sweden,4.0,1075,215,860,860
+kielinstitute,Kiel Institut für Weltwirtschaft (IfW Kiel),Think Tank,Germany,4.0,909,267,642,642
+cgiar,CGIAR,Think Tank,France,4.0,948,317,631,631
+upjohninstitute,Upjohn Institute,Think Tank,USA,4.0,684,97,587,587
+feemit,Fondazione Eni Enrico Mattei,Think Tank,Italy,4.0,465,9,456,456
+cgdev,Center for Global Development,Think Tank,USA,4.0,656,221,435,435
+grantham,Grantham Institute,Think Tank,UK,4.0,463,59,404,404
+hooverinstitution,Hoover Institution,Think Tank,USA,4.0,444,61,383,383
+cedlas,"Centro de Estudios Distributivos, Laborales y Sociales (CEDLAS)",Think Tank,Argentina,,356,0,356,356
+resourcesforthefuture,Resources for the Future,Think Tank,USA,4.0,411,57,354,354
+piie,Peterson Institute for International Economics,Think Tank,USA,4.0,430,115,315,315
+rietijp,"Research Institute of Economy, Trade and Industry (RIETI)",Think Tank,Japan,4.0,348,67,281,281
+americanenterpriseinstitute,American Enterprise Institute,Think Tank,USA,4.0,497,254,243,243
+iseressex,Institute for Social and Economic Research,Think Tank,UK,4.0,252,9,243,243
+cepii,Centre d'Etudes Prospectives et d'Informations Internationales,Think Tank,France,4.0,297,56,241,241
+productivityacuk,The Productivity Institute,Think Tank,UK,4.0,369,129,240,240
+wzbde,Wissenschaftszentrum Berlin für Sozialforschung (WZB),Think Tank,Germany,4.0,242,2,240,240
+citpuk,Centre for Inclusive Trade Policy,Think Tank,UK,4.0,232,10,222,222
+apo,Australian Policy Online,NGO,Australia,4.0,676,468,208,208
+ferdifr,FERDI,Think Tank,France,4.0,271,66,205,205
+erforgeg,Economic Research Forum,Think Tank,Egypt,4.0,204,9,195,195
+lcdcllu,LIS Cross-National Data Center in Luxembourg - LWS Working papers,Think Tank,Luxembourg,,172,0,172,172
+etlafi,ETLA,Think Tank,Finland,4.0,478,309,169,169
+irleusa,Institute for Research on Labor and Employment (IRLE),Think Tank,USA,4.0,280,111,168,169
+wiiw,Wiener Institut für Internationale Wirtschaftsvergleiche,Think Tank,Austria,4.0,223,67,156,156
+esrc,ESRC Centre for Climate Change Economics and Policy,Think Tank,UK,4.0,167,14,153,153
+ifpri,International Food Policy Research Institute (IFPRI),Think Tank,USA,4.0,150,13,137,137
+econrsa,Economic Research Southern Africa,Think Tank,South Africa,4.0,156,20,136,136
+oxunicbt,Oxford University Centre for Business Taxation,Think Tank,UK,,128,0,128,128
+mitceepr,CEEPR,Think Tank,USA,,126,0,126,126
+bruegel,Bruegel,Think Tank,Belgium,4.0,339,221,117,118
+centerforinternationaldevelopment,Center for International Development,Think Tank,USA,,110,0,110,110
+germandevelopmentinstitute,Deutsches Institut für Entwicklungspolitik (IDOS),Think Tank,Germany,4.0,172,73,99,99
+worldbank,World Bank,IGO,IGO,3.0,12858,12772,5636,86
+randcorporation,RAND Corporation,Think Tank,USA,4.0,619,534,85,85
+levyinstitute,Levy Economics Institute,Think Tank,USA,4.0,81,3,78,78
+cprusa,Center for Policy Research (CPR),Think Tank,USA,4.0,79,1,78,78
+moturesearch,Motu,Think Tank,New Zealand,,77,0,77,77
+ugippie,UCD Geary Institute for Public Policy,Think Tank,Ireland,,68,0,68,68
+weucken,Walter Eucken Institut,Think Tank,Germany,,66,0,66,66
+etuiorg,European Trade Union Institute,Think Tank,Belgium,4.0,95,31,64,64
+wto,World Trade Organization,IGO,IGO,3.0,221,159,0,62
+spruuk,Science Policy Research Unit,Think Tank,UK,,60,0,60,60
+theratioinstitute,The Ratio Institute,Think Tank,Sweden,4.0,54,6,48,48
+iepsbr,Instituto de Estudos para Políticas de Saúde (IEPS),Think Tank,Brazil,4.0,73,28,45,45
+pepigo,Partnership for Economic Policy,NGO,Kenya,4.0,46,2,44,44
+insperbr,Insper,Think Tank,Brazil,4.0,106,74,32,32
+cmino,Chr. Michelsen Institute (CMI),Think Tank,Norway,4.0,71,41,30,30
+mercatus,Mercatus Center,Think Tank,USA,4.0,162,135,27,27
+igcuk,International Growth Centre,Think Tank,UK,4.0,1880,1854,26,26
+smeru,SMERU Research Institute,Think Tank,Indonesia,4.0,31,5,26,26
+fgvbr,Fundação Getulio Vargas,Think Tank,Brazil,4.0,96,76,19,20
+sharede,"Survey of Health, Ageing and Retirement in Europe (SHARE)",Think Tank,Germany,,19,0,19,19
+kiep,Korea Institute for International Economic Policy,Think Tank,South Korea,4.0,38,21,17,17
+gigade,Leibniz-Institut für Globale und Regionale Studien (GIGA),Think Tank,Germany,,17,0,17,17
+krimy,Khazanah Research Institute (KRI),Think Tank,Malaysia,,17,0,17,17
+idrc,International Development Research Centre,Think Tank,Canada,4.0,50,34,16,16
+ceteuk,Centre for Economic Transition Expertise (CETEX),Think Tank,UK,4.0,44,29,15,15
+nifuno,"Nordisk institutt for studier av innovasjon, forskning og utdanning (NIFU)",Think Tank,Norway,4.0,28,13,15,15
+lincolninstitute,Lincoln Institute,Think Tank,USA,4.0,16,1,15,15
+banquedefrance,Banque de France,Government,France,2.0,1858,1844,117,14
+catoinstitute,Cato Institute,Think Tank,USA,4.0,211,197,14,14
+stateofwashington,State of Washington,Government,USA,1.0,97,83,7,14
+hellenicfoundation,Hellenic Foundation for European and Foreign Policy,Think Tank,Greece,4.0,34,20,14,14
+kbwpl,Klimatyczna Baza Wiedzy (KBW),Think Tank,Poland,4.0,195,182,0,13
+mathematicaus,Mathematica,NGO,USA,4.0,112,100,12,12
+iiasaat,IIASA,Think Tank,Austria,4.0,20,8,12,12
+eaber,EABER,Think Tank,Australia,,11,0,11,11
+gradinstitute,Geneva Graduate Institute,Think Tank,Switzerland,4.0,568,558,0,10
+changingeurope,Changing Europe,Think Tank,UK,4.0,29,19,10,10
+povertysolutions,Poverty Solutions,Think Tank,USA,4.0,17,7,10,10
+cired,Centre International de Recherche sur l’Environnement et le Développement,Think Tank,France,,10,0,10,10
+fraunhoferiside,Fraunhofer ISI,Think Tank,Germany,,10,0,10,10
+instituteofdevelopmentstudies,Institute of Development Studies,Think Tank,UK,4.0,382,373,0,9
+odi,Overseas Development Institute (ODI),Think Tank,UK,4.0,135,126,9,9
+uclpublicpurpose,UCL Institute for Innovation and Public Purpose,Think Tank,UK,4.0,79,70,9,9
+cigi,Centre for International Governance Innovation,Think Tank,Canada,4.0,50,41,9,9
+cafbank,CAF - Banco de Desarrollo de América Latina y el Caribe,IGO,Venezuela,3.0,795,787,0,8
+esridublin,ESRI,Think Tank,Ireland,4.0,353,345,0,8
+povertyaction,Innovations for Poverty Action,Think Tank,Kenya,4.0,561,554,0,7
+independentinstitute,Independent Institute,Think Tank,USA,4.0,52,45,7,7
+stateofvermont,State of Vermont,Government,USA,1.0,59,53,0,6
+econpoleurope,EconPol Europe,Think Tank,Germany,4.0,46,40,6,6
+ecipe,ECIPE,Think Tank,Belgium,4.0,35,29,6,6
+eastasianinstitute,East Asian Institute,Think Tank,Singapore,4.0,26,20,6,6
+icrier,Indian Council for Research on International Economic Relations,Think Tank,India,4.0,10,4,6,6
+instituteforhealthmetricsandevaluation,Institute for Health Metrics and Evaluation,Think Tank,USA,,6,0,0,6
+fsiisusa,Freeman Spogli Institute for International Studies (FSI),Think Tank,USA,4.0,37,32,0,5
+rockwoolfonden,ROCKWOOL Fonden,Think Tank,Denmark,4.0,517,513,0,4
+lsecase,Centre for Analysis of Social Exclusion,Think Tank,UK,4.0,115,111,0,4
+nationaleducationpolicycenter,National Education Policy Center,Think Tank,USA,4.0,28,24,4,4
+bc3es,Basque Centre for Climate Change (BC3),Think Tank,Spain,,4,0,4,4
+edrieth,Ethiopian Development Research Institute,Think Tank,Ethiopia,,4,0,4,4
+urbaninstitute,Urban Institute,Think Tank,USA,4.0,588,585,3,3
+fcppca,Frontier Centre for Public Policy,Think Tank,Canada,4.0,33,30,0,3
+ceposdk,Center for Political Studies (CEPOS),Think Tank,Denmark,4.0,14,11,3,3
+mckinsey,McKinsey Global Institute,Think Tank,USA,4.0,14,11,3,3
+policystudiesinstituteeth,Policy Studies Institute,Think Tank,Ethiopia,4.0,5,2,3,3
+cpdbd,Centre for Policy Dialogue,Think Tank,Bangladesh,,3,0,3,3
+committee_house,House Committees,Government,USA,1.0,318,316,0,2
+marylandgov,State of Maryland,Government,USA,1.0,105,103,0,2
+stateofminnesota,State of Minnesota,Government,USA,1.0,83,81,0,2
+wrrnl,Wetenschappelijke Raad voor het Regeringsbeleid,Think Tank,Netherlands,4.0,32,30,2,2
+nzprinz,New Zealand Policy Research Institute,Think Tank,New Zealand,4.0,13,11,2,2
+wuppertal,Wuppertal Institut,Think Tank,Germany,4.0,13,11,0,2
+diis,Danish Institute for International Studies,Think Tank,Denmark,4.0,3,1,2,2
+aceirza,African Centre of Excellence for Inequality Research,Think Tank,South Africa,,2,0,2,2
+cityofbeijing,City of Beijing,Government,China,,2,0,0,2
+stpsmetu,Middle East Technical University Science and Technology Policy Studies program (STPS),Think Tank,Turkey,,2,0,2,2
+california_state_agencies,State of California,Government,USA,1.0,358,357,0,1
+wifoaustria,Österreichisches Institut für Wirtschaftsforschung,Think Tank,Austria,4.0,324,323,1,1
+fao,Food and Agriculture Organization of the United Nations,IGO,IGO,3.0,308,307,0,1
+edulinksusa,EduLinks,Government,USA,1.0,117,116,0,1
+governmentofuganda,Government of Uganda,Government,Uganda,1.0,77,76,0,1
+who,World Health Organization,IGO,IGO,3.0,76,75,0,1
+centreforeconomicpolicyresearch,Centre for Economic Policy Research,Think Tank,USA,4.0,44,43,1,1
+fedesarrollo,Fedesarrollo,Think Tank,Colombia,4.0,44,43,1,1
+fundacionalternativas,Fundación Alternativas,Think Tank,Spain,4.0,37,36,1,1
+bankofnigeria,Central Bank of Nigeria,Government,Nigeria,2.0,33,32,0,1
+stateofmaine,State of Maine,Government,USA,1.0,32,31,0,1
+governmentofphillippines,Government of the Philippines,Government,Philippines,1.0,24,23,0,1
+tcspsiil,Taub Center for Social Policy Studies in Israel,Think Tank,Israel,4.0,21,20,0,1
+unicef_knowledge,Knowledge at UNICEF,IGO,IGO,3.0,21,20,0,1
+cityofsandiego,City of San Diego,Government,USA,1.0,19,18,0,1
+governmentofromania,Government of Romania,Government,Romania,1.0,17,16,5,1
+reasonfoundation,Reason Foundation,Think Tank,USA,4.0,17,16,1,1
+governmentofindonesia,Government of Indonesia,Government,Indonesia,1.0,13,12,0,1
+nzclimatechangecom,He Pou a Rangi,Government,New Zealand,1.0,13,12,0,1
+cimmyt,Centro Internacional de Mejoramiento de Maíz y Trigo (CIMMYT),NGO,Mexico,4.0,11,10,1,1
+pagov,Commonwealth of Pennsylvania,Government,USA,1.0,11,10,0,1
+cseaafrica,Centre for the Study of the Economies of Africa,Think Tank,Nigeria,4.0,8,7,0,1
+employmentstudies,Institute for Employment Studies,Think Tank,UK,4.0,8,7,0,1
+regionemiliaromagnait,Regione Emilia-Romagna,Government,Italy,1.0,8,7,0,1
+seise,Stockholm Environment Institute,Think Tank,Sweden,4.0,8,7,1,1
+roriuk,Research on Research Institute,Think Tank,UK,4.0,6,5,1,1
+stateofandalucia,Junta de Andalucía,Government,Spain,1.0,6,5,0,1
+nationalacademymedicine,National Academy of Medicine,NGO,USA,4.0,5,4,0,1
+psphubbr,PSP Hub (PSP),Think Tank,Brazil,4.0,4,3,1,1
+stateofwestvirginia,State of West Virginia,Government,USA,1.0,4,3,0,1
+dpzde,Das Progressive Zentrum (DPZ),Think Tank,Germany,4.0,3,2,1,1
+instfijp,"Institute for Future Initiatives, The University of Tokyo (IFI)",Think Tank,Japan,4.0,3,2,1,1
+coeschile,Centro de Estudios de Conflicto y Cohesión Social (COES),Think Tank,Chile,4.0,2,1,1,1
+igesjp,Institute for Global Environment Strategies,Think Tank,Japan,4.0,2,1,1,1
+prinpnepal,Policy Research Institute,Think Tank,Nepal,4.0,2,1,1,1
+biccde,Bonn International Centre for Conflict Studies (BICC),Think Tank,Germany,,1,0,1,1
+cdknza,Climate and Development Knowledge Network,Think Tank,South Africa,,1,0,1,1
+cdricambodia,Cambodia Development Resource Institute,Think Tank,Cambodia,,1,0,0,1
+euricse,Euricse,Think Tank,Italy,,1,0,1,1
+gaiau,Griffith Asia Institute (GAI),Think Tank,Australia,,1,0,1,1
+nccrch,National Center of Competence in Research (NCCR),Think Tank,Switzerland,,1,0,1,1
+europa,Publications Office of the European Union,Government,EU,1.0,7739,7739,0,0
+imf,International Monetary Fund,IGO,IGO,3.0,6512,6512,4620,0
+bancaditalia,Banca D'Italia,Government,Italy,2.0,5361,5361,3774,0
+oecddiscovery,OECD,IGO,IGO,3.0,5320,5320,2441,0
+ecb,European Central Bank,Government,EU,2.0,4014,4014,3415,0
+iadb,Inter-American Development Bank,IGO,IGO,3.0,3933,3933,1675,0
+thebis,BIS,IGO,IGO,3.0,2912,2912,2587,0
+bancoes,Banco de España,Government,Spain,2.0,2537,2537,224,0
+governmentofcanada,Government of Canada,Government,Canada,1.0,2287,2287,0,0
+federalreserve,Federal Reserve,Government,USA,2.0,2177,2177,2130,0
+bundesbank,Deutsche Bundesbank,Government,Germany,2.0,2038,2038,2001,0
+dallasfed,Federal Reserve Bank of Dallas,Government,USA,2.0,1943,1943,1939,0
+sanfranciscofed,Federal Reserve Bank of San Francisco,Government,USA,2.0,1912,1912,1721,0
+bankoffinland,Bank of Finland,Government,Finland,2.0,1733,1733,1222,0
+bankofengland,Bank of England,Government,UK,2.0,1679,1679,1645,0
+stlouisfed,Federal Reserve Bank of St Louis,Government,USA,2.0,1678,1678,1678,0
+brookings,Brookings Institution,Think Tank,USA,4.0,1648,1648,0,0
+clevelandfed,Federal Reserve Bank of Cleveland,Government,USA,2.0,1527,1527,1353,0
+federalreserve_newyork,Federal Reserve Bank of New York,Government,USA,2.0,1500,1500,0,0
+emffat,The European Money and Finance Forum,Think Tank,Austria,4.0,1306,1306,0,0
+chicagofed,Federal Reserve Bank of Chicago,Government,USA,2.0,1232,1232,1113,0
+ifausweden,Institutet för Arbetsmarknads-och Utbildningspolitisk Utvärdering,Government,Sweden,1.0,1178,1178,787,0
+asiandevelopmentbank,Asian Development Bank,IGO,IGO,3.0,1165,1165,0,0
+unitednations,United Nations,IGO,IGO,3.0,1026,1026,0,0
+ceprorg,Centre for Economic Policy Research,Think Tank,UK,4.0,885,885,0,0
+richmondfed,Federal Reserve Bank of Richmond,Government,USA,2.0,854,854,623,0
+dnbnl,De Nederlandsche Bank,Government,Netherlands,2.0,849,849,779,0
+ilo,International Labour Organization,IGO,IGO,3.0,847,847,91,0
+bankofjapan,Bank of Japan,Government,Japan,2.0,846,846,0,0
+bostonfed,Federal Reserve Bank of Boston,Government,USA,2.0,834,834,634,0
+gpogov,Government Publishing Office (GPO),Government,USA,1.0,825,825,0,0
+centraalplanbureau,Het Centraal Planbureau,Government,Netherlands,1.0,808,808,0,0
+bankofnorway,Norges Bank,Government,Norway,2.0,787,787,646,0
+riksbanksweden,Sveriges Riksbank,Government,Sweden,2.0,757,757,636,0
+minneapolisfed,Federal Reserve Bank of Minneapolis,Government,USA,2.0,746,746,241,0
+govdeptsjapan,Government of Japan,Government,Japan,1.0,723,723,0,0
+jointresearcheu,Joint Research Centre,Government,EU,1.0,716,716,0,0
+nationalbankdk,Danmarks Nationalbank,Government,Denmark,2.0,714,714,450,0
+napedu,"National Academies of Sciences, Engineering, and Medicine",Government,USA,1.0,687,687,0,0
+nationalbankofbelgium,National Bank of Belgium,Government,Belgium,2.0,634,634,634,0
+bankofkorea,Bank of Korea,Government,South Korea,2.0,587,587,0,0
+kansascityfed,Federal Reserve Bank of Kansas City,Government,USA,2.0,582,582,542,0
+bankofcolombia,Banco de la República,Government,Colombia,2.0,581,581,122,0
+philadelphiafed,Federal Reserve Bank of Philadelpha,Government,USA,2.0,553,553,0,0
+govdeptsfrance,French Government Ministries,Government,France,1.0,536,536,0,0
+finnishgovernment,Government of Finland,Government,Finland,1.0,527,527,0,0
+whitehouse,Whitehouse.gov,Government,USA,1.0,488,488,0,0
+govuk,The UK Government,Government,UK,1.0,481,481,2,0
+unumerit,UNU - Maastricht Economic and Social Research Institute on Innovation and Technology (UNU-MERIT),IGO,Netherlands,3.0,452,452,452,0
+bankofchile,Banco Central de Chile,Government,Chile,2.0,449,449,449,0
+jpal,Abdul Latif Jameel Poverty Action Lab (J-PAL),Think Tank,USA,4.0,443,443,0,0
+adminch,Government of Switzerland,Government,Switzerland,1.0,403,403,0,0
+kipfkr,Korea Institute of Public Finance,Think Tank,South Korea,4.0,378,378,0,0
+bankofaustralia,Reserve Bank of Australia,Government,Australia,2.0,368,368,0,0
+unesco,UNESCO,IGO,IGO,3.0,365,365,0,0
+ebrduk,European Bank for Reconstruction and Development,IGO,IGO,3.0,360,360,306,0
+kudosno,Kunnskapsdokumenter i offentlig sektor (KUDOS),Government,Norway,1.0,341,341,0,0
+ssbno,Statistisk sentralbyrå,Government,Norway,1.0,331,331,185,0
+atlantafed,Federal Reserve Bank of Atlanta,Government,USA,2.0,328,328,328,0
+snsse,Studieförbundet Näringsliv och Samhälle,Think Tank,Sweden,4.0,325,325,0,0
+lseblogs,blogs.lse.ac.uk,Think Tank,UK,4.0,321,321,0,0
+ipeabr,Instituto de Pesquisa Econômica Aplicada,Think Tank,Brazil,4.0,319,319,0,0
+uncepal,United Nations CEPAL,IGO,IGO,3.0,317,317,0,0
+sachverstandigenrat,Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung,Government,Germany,1.0,310,310,69,0
+euparl_library,European Parliamentary Research Service,Legislative Body,EU,1.0,308,308,0,0
+kdi,Korea Development Institute,Think Tank,South Korea,4.0,307,307,0,0
+federalregister,Federal Register,Government,USA,1.0,304,304,0,0
+uscensusbureau,United States Census Bureau,Government,USA,1.0,282,282,98,0
+bcrp,Banco Central de Reserva del Perú,Government,Peru,2.0,254,254,0,0
+cbousa,Congressional Budget Office,Government,USA,1.0,245,245,90,0
+bankofaustria,Österreichische Nationalbank,Government,Austria,2.0,244,244,224,0
+caefr,Conseil d’Analyse Economique,Government,France,1.0,243,243,0,0
+niesr,National Institute of Economic and Social Research,Think Tank,UK,4.0,240,240,0,0
+rijksoverheid,Rijksoverheid,Government,Netherlands,1.0,235,235,0,0
+regeringen,Regeringskansliet,Government,Sweden,1.0,231,231,0,0
+bankofbrazil,Banco Central do Brasil,Government,Brazil,2.0,229,229,218,0
+committee_senate,Senate Committees,Legislative Body,USA,1.0,220,220,0,0
+treasurynz,New Zealand Treasury,Government,New Zealand,1.0,220,220,48,0
+euinvestbank,European Investment Bank,Government,EU,1.0,219,219,158,0
+ladocumentationfrancaise,La Documentation Française,Government,France,1.0,212,212,0,0
+neweconomicthinking,Institute for New Economic Thinking,Think Tank,USA,4.0,212,212,0,0
+ibspl,Fundacja Naukowa Instytut Badań Strukturalnych (IBS),Think Tank,Poland,4.0,198,198,0,0
+riksdag,Sveriges Riksdag,Legislative Body,Sweden,1.0,198,198,0,0
+aerckenya,African Economic Research Consortium,Think Tank,Kenya,4.0,196,196,0,0
+undp,United Nations Development Programme,IGO,IGO,3.0,192,192,0,0
+voxeu,VoxEU,Think Tank,UK,4.0,192,192,0,0
+bankofmexico,Banco de México (Banxico),Government,Mexico,2.0,189,189,113,0
+bankofslovenia,Banka Slovenije,Government,Slovenia,2.0,188,188,2,0
+secgovus,US Securities and Exchange Commission,Government,USA,1.0,187,187,0,0
+rooseveltinstitute,Roosevelt Institute,Think Tank,USA,4.0,177,177,0,0
+bundesregierung,Deutsche Bundesregierung,Government,Germany,1.0,175,175,0,0
+seoamsterecon,SEO Amsterdam Economics,Think Tank,Netherlands,4.0,172,172,0,0
+klikr,Korea Labour Institute,Think Tank,South Korea,4.0,171,171,0,0
+stateofvalencia,Generalitat Valenciana,Government,Spain,1.0,169,169,0,0
+kietkr,Korea Institute for Industrial Economics & Trade,Think Tank,South Korea,4.0,167,167,0,0
+bankofireland,Banc Ceannais na hÉireann,Government,Ireland,2.0,157,157,0,0
+bennettinstitute,Bennett Institute for Public Policy,Think Tank,UK,4.0,157,157,0,0
+unctad,UNCTAD,IGO,IGO,3.0,156,156,0,0
+bundestag,Deutscher Bundestag,Legislative Body,Germany,1.0,153,153,0,0
+insmde,Initiative Neue Soziale Marktwirtschaft (INSM),Think Tank,Germany,4.0,143,143,0,0
+usbea,U.S. Bureau of Economic Analysis,Government,USA,1.0,142,142,0,0
+atlanticcouncil,Atlantic Council,Think Tank,USA,4.0,138,138,0,0
+manhattan,Manhattan Institute,Think Tank,USA,4.0,138,138,0,0
+voxdev,VoxDev,Think Tank,UK,4.0,134,134,0,0
+govdeptsspain,Government of Spain,Government,Spain,1.0,132,132,0,0
+fraserinstitute,Fraser Institute,Think Tank,Canada,4.0,131,131,0,0
+parliamentofaustria,Österreichisches Parlament,Legislative Body,Austria,1.0,128,128,0,0
+bdiffr,Autorité des Marchés Financiers (AMF),Government,France,1.0,124,124,0,0
+medpac,Medicare Payment Advisory Commission,Government,USA,1.0,122,122,0,0
+govdeptsitaly,Government of Italy,Government,Italy,1.0,121,121,40,0
+ceps,CEPS,Think Tank,Belgium,4.0,119,119,0,0
+ukparliament_select,UK Parliament Select Committee Publications,Legislative Body,UK,1.0,119,119,0,0
+europarl_committees,European Parliament Committees,Legislative Body,EU,1.0,116,116,0,0
+vivedk,Det Nationale Forsknings - og Analysecenter for Velfærd,Government,Denmark,1.0,115,115,0,0
+iseakes,iseak,Think Tank,Spain,4.0,113,113,0,0
+wipo,World Intellectual Property Organization,IGO,IGO,3.0,112,112,0,0
+congressionalresearch,Congressional Research Service,Legislative Body,USA,1.0,110,110,0,0
+economicpolicyinstitute,Economic Policy Institute,Think Tank,USA,4.0,108,108,0,0
+governmentofchile,Government of Chile,Government,Chile,1.0,106,106,0,0
+taxfoundation,Tax Foundation,Think Tank,USA,4.0,106,106,0,0
+acprfr,Autorité de Contrôle Prudentiel et de Résolution (ACPR),Government,France,1.0,98,98,0,0
+ffmspt,Fundação Francisco Manuel dos Santos,Think Tank,Portugal,4.0,96,96,0,0
+unicef_innocenti,UNICEF Office of Research - Innocenti,IGO,IGO,3.0,96,96,0,0
+cdhowe,C.D. Howe Institute,Think Tank,Canada,4.0,94,94,0,0
+iwkoeln,Institut der deutschen Wirtschaft (IW),Think Tank,Germany,4.0,94,94,0,0
+undesa,UN Department of Economic and Social Affairs,IGO,IGO,3.0,94,94,6,0
+kisdikr,Korea Information Society Development Institute,Think Tank,South Korea,4.0,93,93,0,0
+taxpolicycenter,Tax Policy Center,Think Tank,USA,4.0,93,93,0,0
+boe,Boletín Oficial del Estado,Government,Spain,1.0,90,90,0,0
+epagov,EPA,Government,USA,1.0,88,88,0,0
+unescap,United Nations ESCAP,IGO,IGO,3.0,88,88,35,0
+bituk,Behavioural Insights Team,Think Tank,UK,4.0,87,87,0,0
+igarape,Instituto Igarapé,Think Tank,Brazil,4.0,87,87,0,0
+gaogov,U.S. Government Accountability Office,Legislative Body,USA,1.0,86,86,0,0
+hkmonetaryauthority,Hong Kong Monetary Authority,Government,China,2.0,86,86,0,0
+bancodeportugal,Banco de Portugal,Government,Portugal,2.0,85,85,0,0
+counciloftheeuropeanunion,Council of the European Union,Government,EU,1.0,84,84,0,0
+ifad,International Fund for Agricultural Development,IGO,IGO,3.0,83,83,0,0
+efdse,Environment for Development,Think Tank,Sweden,4.0,82,82,0,0
+ngipsjp,National Graduate Institute for Policy Studies (GRIPS),Think Tank,Japan,4.0,82,82,0,0
+pacificresearchinstitute,Pacific Research Institute,Think Tank,USA,4.0,82,82,0,0
+governmentofeswatini,Government of Eswatini,Government,Eswatini,1.0,80,80,0,0
+afdb,African Development Bank,IGO,IGO,3.0,79,79,34,0
+eucommission,EU Commission,IGO,EU,3.0,79,79,0,0
+parliamentoffinland,Eduskunta,Legislative Body,Finland,1.0,79,79,0,0
+apojp,Asian Productivity Organization,IGO,Japan,3.0,78,78,0,0
+employamerica,Employ America,Think Tank,USA,4.0,78,78,0,0
+folketingetdk,Folketinget,Legislative Body,Denmark,1.0,78,78,0,0
+federalpublicservicesbe,Belgian Federal Public Services,Government,Belgium,1.0,77,77,0,0
+governmentofegypt,Government of Egypt,Government,Egypt,1.0,77,77,0,0
+regjeringa,Regjeringa.no,Government,Norway,1.0,77,77,0,0
+eurofound,Eurofound,IGO,EU,3.0,76,76,0,0
+bfde,Bertelsmann Stifung,Think Tank,Germany,4.0,75,75,0,0
+thlfi,Terveyden ja hyvinvoinnin laitos,Government,Finland,1.0,75,75,0,0
+bibde,Bundesinstitut für Bevölkerungsforschung (BiB),Government,Germany,1.0,73,73,66,0
+cgaporg,CGAP,Think Tank,IGO,4.0,73,73,0,0
+ftcusa,Federal Trade Commission (FTC),Government,USA,1.0,73,73,26,0
+govdeptsbrazil,Government of Brazil,Government,Brazil,1.0,73,73,0,0
+parliamentofnetherlands,Staten-Generaal,Legislative Body,Netherlands,1.0,73,73,0,0
+kihasakr,Korea Institute for Health and Social Affairs,Think Tank,South Korea,4.0,72,72,0,0
+govie,GOV.IE,Government,Ireland,1.0,70,70,1,0
+provinceofquebec,Province of Québec,Government,Canada,1.0,70,70,0,0
+nycgov,City of New York,Government,USA,1.0,68,68,0,0
+flar,Fondo Latinoamericano de Reservas (FLAR),IGO,Colombia,3.0,67,67,0,0
+governmentofrussia,Government of Russia,Government,Russia,1.0,67,67,0,0
+parliamentofportugal,Assembleia da República,Legislative Body,Portugal,1.0,66,66,0,0
+eaxesforumusa,E-axes Forum,Think Tank,USA,4.0,65,65,0,0
+worldbankifc,International Finance Corporation,IGO,IGO,3.0,65,65,0,0
+fes,Friedrich-Ebert-Stiftung (FES),NGO,Germany,4.0,64,64,0,0
+opregovus,OPRE,Government,USA,1.0,64,64,0,0
+stateofeuskadi,Euskal Autonomia Erkidegoa,Government,Spain,1.0,64,64,0,0
+weforum,World Economic Forum,NGO,IGO,4.0,64,64,0,0
+tnonl,Nederlandse Organisatie voor Toegepast Natuurwetenschappelijk Onderzoek,Government,Netherlands,1.0,63,63,0,0
+aspehhsgovus,ASPE,Government,USA,1.0,62,62,0,0
+resolutionfoundation,Resolution Foundation,Think Tank,UK,4.0,62,62,0,0
+fiscalpolicycouncilsweden,Finanspolitiska Rådet,Government,Sweden,1.0,61,61,0,0
+governmentofczech,Government of the Czech Republic,Government,Czech Republic,1.0,61,61,0,0
+idbinvest,IDB Invest,IGO,IGO,3.0,61,61,0,0
+justicedepartment,Justice Department,Judicial Body,USA,1.0,61,61,0,0
+nordiccouncil,Nordic Council,IGO,IGO,3.0,61,61,0,0
+cepchile,Centro de Estudios Públicos,Think Tank,Chile,4.0,60,60,0,0
+centerforamericanprogress,Center for American Progress,Think Tank,USA,4.0,59,59,0,0
+gradeperu,Grupo de Análisis para el Desarrollo,Think Tank,Peru,4.0,59,59,0,0
+heritagefoundation,Heritage Foundation,Think Tank,USA,4.0,59,59,0,0
+governmentofperu,Government of Peru,Government,Peru,1.0,58,58,0,0
+centeronbudgetandpolicypriorities,Center on Budget and Policy Priorities,Think Tank,USA,4.0,56,56,0,0
+liserlu,Luxembourg Institute of Socio-Economic Research (LISER),Think Tank,Luxembourg,4.0,56,56,0,0
+scpnl,Sociaal en Cultureel Planbureau,Government,Netherlands,1.0,56,56,0,0
+bundeswirtschaftsministerium,Bundesministerium für Wirtschaft und Energie (BMWE),Government,Germany,1.0,55,55,0,0
+belfercenter,Belfer Center,Think Tank,USA,4.0,54,54,0,0
+jpmorganchase,JPMorgan Chase Institute,Think Tank,USA,4.0,54,54,0,0
+governmentofturkey,Government of Turkey,Government,Turkey,1.0,53,53,0,0
+ofce,Observatoire Français des Conjonctures Économiques,Think Tank,France,4.0,53,53,0,0
+arbetsformedlingen,Arbetsförmedlingen,Government,Sweden,1.0,50,50,0,0
+stateofcatalunya,Generalitat de Catalunya,Government,Spain,1.0,50,50,0,0
+efide,Experten Kommission Forschung und Innovation (EFI),Government,Germany,1.0,49,49,0,0
+bankofindia,Reserve Bank of India,Government,India,2.0,48,48,43,0
+case,Center for Social and Economic Research,Think Tank,Poland,4.0,48,48,0,0
+dgap,Deutsche Gesellschaft für Auswärtige Politik (DGAP),Think Tank,Germany,4.0,48,48,0,0
+europarl_debates,European Parliament Plenary,Legislative Body,EU,1.0,47,47,0,0
+aspeninstitute,The Aspen Institute,Think Tank,USA,4.0,46,46,0,0
+bakerinstitute,Baker Institute,Think Tank,USA,4.0,46,46,0,0
+eurlex,EUR-Lex,Government,EU,1.0,46,46,0,0
+grattaninstitute,Grattan Institute,Think Tank,Australia,4.0,45,45,0,0
+parliamentofswitzerland,Federal Assembly,Legislative Body,Switzerland,1.0,44,44,0,0
+stateofvirginia,Commonwealth of Virginia,Government,USA,1.0,44,44,0,0
+uvmdk,Danish Ministry of Children and Education,Government,Denmark,1.0,44,44,0,0
+businessnz,"New Zealand Ministry of Business, Innovation & Employment",Government,New Zealand,1.0,43,43,0,0
+cityofstockholm,City of Stockholm,Government,Sweden,1.0,43,43,0,0
+cdc,Centers for Disease Control and Prevention (CDC),Government,USA,1.0,42,42,0,0
+governmentofsouthafrica,Government of South Africa,Government,South Africa,1.0,42,42,0,0
+healthaffairsusa,Health Affairs,NGO,USA,4.0,42,42,0,0
+ircuk,Innovation and Research Caucus (IRC),Think Tank,UK,4.0,42,42,0,0
+krivetkr,Korea Research Institute for Vocational Education and Training,Think Tank,South Korea,4.0,42,42,0,0
+keeikr,Korea Energy Economics Institute,Think Tank,South Korea,4.0,41,41,0,0
+stateofcearabr,Government of Ceara,Government,Brazil,1.0,41,41,0,0
+bmasde,Bundesministerium für Arbeit und Soziales (BMAS),Government,Germany,1.0,40,40,0,0
+csis,Center for Strategic and International Studies,Think Tank,USA,4.0,40,40,0,0
+productivitynz,New Zealand Productivity Commission,Government,New Zealand,1.0,40,40,0,0
+fsasweden,Finansinspektionen,Government,Sweden,1.0,39,39,0,0
+rtiinternational,RTI International,Think Tank,USA,4.0,39,39,0,0
+stepikr,Science and Technology Policy Institute,Think Tank,South Korea,4.0,39,39,0,0
+bmfde,Bundesministerium der Finanzen (BMF),Government,Germany,1.0,38,38,0,0
+educationpolicyinstitute,Education Policy Institute,Think Tank,UK,4.0,38,38,0,0
+governmentofslovakia,Government of the Slovak Republic,Government,Slovakia,1.0,38,38,0,0
+konjunkturinstitutet,Konjunkturinstitutet,Government,Sweden,1.0,38,38,4,0
+governmentofestonia,Government of Estonia,Government,Estonia,1.0,37,37,0,0
+avenirsuisse,Avenir Suisse,Think Tank,Switzerland,4.0,36,36,0,0
+dreamdk,DREAM,Government,Denmark,1.0,36,36,0,0
+rstreet,R Street,Think Tank,USA,4.0,36,36,0,0
+zewde,Zentrum für Europäische Wirtschaftsforschung (ZEW),Think Tank,Germany,4.0,36,36,0,0
+creativepecuk,Creative Industries Policy and Evidence Centre,Think Tank,UK,4.0,35,35,0,0
+governmentofcolombia,Government of Colombia,Government,Colombia,1.0,35,35,0,0
+governmentofportugal,Government of Portugal,Government,Portugal,1.0,35,35,0,0
+stateofnsw,State of New South Wales,Government,Australia,1.0,35,35,0,0
+unicef,UNICEF,IGO,IGO,3.0,35,35,0,0
+gatesfoundation,Gates Foundation,Think Tank,USA,4.0,34,34,0,0
+itif,Information Technology & Innovation Foundation,Think Tank,USA,4.0,34,34,0,0
+afrobarometer,Afrobarometer,Think Tank,Ghana,4.0,33,33,0,0
+parliamentofaustraliacc,Parliament of Australia,Legislative Body,Australia,1.0,33,33,0,0
+cppuccl,Centro de Políticas Públicas UC,Think Tank,Chile,4.0,32,32,0,0
+instecoresearchnz,New Zealand Institute of Economic Research,Think Tank,New Zealand,4.0,32,32,0,0
+cedefop,CEDEFOP,Government,EU,1.0,31,31,13,0
+comregionseu,European Committee of the Regions,Government,EU,1.0,31,31,0,0
+daisca,The Dais,Think Tank,Canada,4.0,31,31,0,0
+fafono,Fafo,Think Tank,Norway,4.0,31,31,0,0
+governmentofuruguay,Government of Uruguay,Government,Uruguay,1.0,31,31,0,0
+stateofhawaiigov,State of Hawaii,Government,USA,1.0,31,31,0,0
+umweltbundesamt,Umweltbundesamt (UBA),Government,Germany,1.0,31,31,0,0
+aiibcn,Asian Infrastructure Investment Bank,IGO,China,3.0,30,30,30,0
+govdeptsaustria,Austrian Government Ministries,Government,Austria,1.0,30,30,0,0
+mixedmigration,Mixed Migration Centre,Think Tank,Switzerland,4.0,30,30,0,0
+nupi,Norweigan Institute of International Affairs,Think Tank,Norway,4.0,30,30,0,0
+ppicalifornia,Public Policy Institute of California,Think Tank,USA,4.0,30,30,0,0
+ppiusa,Progressive Policy Institute,Think Tank,USA,4.0,30,30,0,0
+ubscenterch,UBS Center for Economics in Society,Think Tank,Switzerland,4.0,30,30,0,0
+unfccc,United Nations Framework Convention on Climate Change,IGO,IGO,3.0,30,30,0,0
+unido,United Nations Industrial Development Organization,IGO,IGO,3.0,30,30,3,0
+bankofargentina,Central Bank of Argentina,Government,Argentina,2.0,29,29,0,0
+eesceu,European Economic and Social Committee,Government,EU,1.0,29,29,0,0
+observerresearchfoundation,Observer Research Foundation,Think Tank,India,4.0,29,29,0,0
+britishacademy,British Academy,Government,UK,1.0,28,28,0,0
+govsg,Government of Singapore,Government,Singapore,1.0,28,28,1,0
+irppca,Institute for Research on Public Policy,Think Tank,Canada,4.0,28,28,0,0
+isismy,Institute for International and Strategic Studies (ISIS),Think Tank,Malaysia,4.0,28,28,0,0
+misesinstitute,Mises Institute,Think Tank,USA,4.0,28,28,0,0
+worldfood,World Food Programme,IGO,IGO,3.0,28,28,0,0
+bcpparaguay,Banco Central de Paraguay,Government,Paraguay,2.0,27,27,0,0
+bipartisan,Bipartisan Policy Center,Think Tank,USA,4.0,27,27,0,0
+carnegieendowment,Carnegie Endowment for International Peace,Think Tank,USA,4.0,27,27,0,0
+cedeplar,Centro de Desenvolvimento e Planejamento (CEDEPLAR),Think Tank,Brazil,4.0,27,27,0,0
+deptofsocialservicesau,Australian Government Department of Social Services,Government,Australia,1.0,27,27,0,0
+iea,Institute of Economic Affairs,Think Tank,UK,4.0,27,27,0,0
+iom,International Organization for Migration,IGO,IGO,3.0,27,27,0,0
+iwpr,Institute for Women's Policy Research,Think Tank,USA,4.0,27,27,0,0
+ocwnl,"Ministerie van Onderwijs, Cultuur en Wetenschap",Government,Netherlands,1.0,27,27,0,0
+ourworldindata,Our World in Data,NGO,UK,4.0,27,27,0,0
+siepssweden,Swedish Institute for European Policy Studies,Government,Sweden,1.0,27,27,0,0
+stateofconnecticut,State of Connecticut,Government,USA,1.0,27,27,0,0
+unenvironment,United Nations Environment Programme,IGO,IGO,3.0,27,27,0,0
+ebase,Expertgruppen för biståndsanalys (EBA),Government,Sweden,1.0,26,26,0,0
+ippr,Institute for Public Policy Research,Think Tank,UK,4.0,26,26,0,0
+kreikr,Korea Rural Economic Institute,Think Tank,South Korea,4.0,26,26,0,0
+macdonaldlaurier,Macdonald-Laurier Institute,Think Tank,Canada,4.0,26,26,0,0
+monopolkommission,Monopolkommission,Legislative Body,Germany,1.0,26,26,0,0
+nesta,NESTA,Think Tank,UK,4.0,26,26,0,0
+apec,Asia-Pacific Economic Cooperation,IGO,Singapore,3.0,25,25,0,0
+stateoftennessee,State of Tennessee,Government,USA,1.0,25,25,0,0
+cisorgau,The Centre for Independent Studies,Think Tank,Australia,4.0,24,24,0,0
+copenhagenconsensus,Copenhagen Consensus,Think Tank,Denmark,4.0,24,24,0,0
+nygov,New York State,Government,USA,1.0,24,24,0,0
+aclu,ACLU,NGO,USA,4.0,23,23,0,0
+hecmontrealca,Chaire de recherche Jacques-Parizeau en politiques économiques,Think Tank,Canada,4.0,23,23,0,0
+martenscentre,Wilfried Martens Centre for European Studies,Think Tank,Belgium,4.0,23,23,0,0
+populationcouncilusa,Population Council,NGO,USA,4.0,23,23,0,0
+centuryfoundation,The Century Foundation,Think Tank,USA,4.0,22,22,0,0
+chartercitiesinstitute,Charter Cities Institute,Think Tank,USA,4.0,22,22,0,0
+cordisbe,CORDIS,Government,EU,1.0,22,22,0,0
+fordhaminstitute,Fordham Institute,Think Tank,USA,4.0,22,22,0,0
+gizde,Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ),Think Tank,Germany,4.0,22,22,0,0
+lseconsulting,LSE Consulting,Think Tank,UK,4.0,22,22,0,0
+potsdaminstitute,Potsdam-Institut für Klimafolgenforschung (PIK),Think Tank,Germany,4.0,22,22,0,0
+regionvastmanlandse,Region Västmanland,Government,Sweden,1.0,22,22,0,0
+cacca,Council of Canadian Academies,Think Tank,Canada,4.0,21,21,0,0
+centreforcities,Centre for Cities,Think Tank,UK,4.0,21,21,0,0
+cityofuppsala,City of Uppsala,Government,Sweden,1.0,21,21,0,0
+courdescomptesfr,Cour des Comptes,Judicial Body,France,1.0,21,21,0,0
+hudsoninstitute,Hudson Institute,Think Tank,USA,4.0,21,21,0,0
+kommerskollegium,Kommerskollegium,Government,Sweden,1.0,21,21,0,0
+cnibr,Confederação Nacional da Indústria (CNI),Think Tank,Brazil,4.0,20,20,0,0
+governmentofargentina,Government of Argentina,Government,Argentina,1.0,20,20,0,0
+governmentofflanders,Government of Flanders,Government,Belgium,1.0,20,20,0,0
+governmentofguatemala,Government of Guatemala,Government,Guatemala,1.0,20,20,0,0
+ithakasr,Ithaka S+R,Think Tank,USA,4.0,20,20,0,0
+newamerica,New America,Think Tank,USA,4.0,20,20,0,0
+stateofnavarra,Gobierno de Navarra,Government,Spain,1.0,20,20,0,0
+stateofwestphaliade,Landesregierung Nordrhein-Westfalen,Government,Germany,1.0,20,20,0,0
+cipsid,Center for Indonesian Policy Studies,Think Tank,Indonesia,4.0,19,19,0,0
+claspdc,CLASP,Think Tank,USA,4.0,19,19,0,0
+devalde,Deutsches Evaluierungsinstitut der Entwicklungszusammenarbeit (DEval),Government,Germany,1.0,19,19,0,0
+eurostat,Eurostat,Government,EU,1.0,19,19,15,0
+freiheit,Friedrich Naumann Stiftung (FNF),Think Tank,Germany,4.0,19,19,0,0
+heartlandinstitute,Heartland Institute,Think Tank,USA,4.0,19,19,0,0
+inesad,Instituto de Estudios Avanzados en Desarrollo (INESAD),Think Tank,Bolivia,4.0,19,19,0,0
+ipbes,IPBES,IGO,IGO,3.0,19,19,0,0
+krihskr,Korea Research Institute for Human Settlements,Think Tank,South Korea,4.0,19,19,0,0
+stateofnewjersey,State of New Jersey,Government,USA,1.0,19,19,0,0
+technopolis,Technopolis,NGO,UK,4.0,19,19,0,0
+unescwa,United Nations ESCWA,IGO,IGO,3.0,19,19,0,0
+womenslawcenter,Women's National Law Center (NWLC),Think Tank,USA,4.0,19,19,0,0
+bankofcanada,Bank of Canada,Government,Canada,2.0,18,18,0,0
+cmiu4no,CMI U4 Anti-Corruption Resource Centre,Government,Norway,1.0,18,18,0,0
+iisdca,International Institute for Sustainable Development,Think Tank,Canada,4.0,18,18,0,0
+ministrukabinets,Government of Latvia,Government,Latvia,1.0,18,18,0,0
+priono,Peace Research Insitute Oslo,Think Tank,Norway,4.0,18,18,0,0
+stateofaragon,Gobierno de Aragón,Government,Spain,1.0,18,18,0,0
+stateofkentucky,State of Kentucky,Government,USA,1.0,18,18,0,0
+uditsusa,UC Davis Institute of Transportation Studies,Think Tank,USA,4.0,18,18,0,0
+unitedstatesstudy,United States Studies Centre,Think Tank,Australia,4.0,18,18,0,0
+bankofjamaica,Bank of Jamaica (BOJ),Government,Jamaica,2.0,17,17,0,0
+ccpaca,Canadian Centre for Policy Alternatives (CCPA),Think Tank,Canada,4.0,17,17,0,0
+centralbankoftrinidadandtobago,Central Bank of Trinidad and Tobago,Government,Trinidad and Tobago,2.0,17,17,17,0
+cset,Center for Security and Emerging Technology (CSET),Think Tank,USA,4.0,17,17,0,0
+csisid,Centre for Strategic and International Studies,Think Tank,Indonesia,4.0,17,17,0,0
+fas,Federation of American Scientists,Think Tank,USA,4.0,17,17,0,0
+governmentofindia,Government of India,Government,India,1.0,17,17,0,0
+govwales,The Welsh Government,Government,UK,1.0,17,17,0,0
+iaiit,Istituto Affari Internazionali,Think Tank,Italy,4.0,17,17,0,0
+milkeninstitute,Milken Institute,Think Tank,USA,4.0,17,17,0,0
+mmfusa,Milbank Memorial Fund,Think Tank,USA,4.0,17,17,0,0
+nelpnews,National Employment Law Project,Think Tank,USA,4.0,17,17,0,0
+planbe,Federal Planning Bureau,Government,Belgium,1.0,17,17,15,0
+spica,Smart Prosperity Institute,Think Tank,Canada,4.0,17,17,0,0
+uneca,United Nations Economic Commission for Africa,IGO,IGO,3.0,17,17,0,0
+unucris,UNU-CRIS,IGO,IGO,3.0,17,17,14,0
+williamtgrant,William T Grant Foundation,Think Tank,USA,4.0,17,17,0,0
+adamsmithinstitute,The Adam Smith Institute,Think Tank,UK,4.0,16,16,0,0
+california_lao,Legislative Analyst's Office,Legislative Body,USA,1.0,16,16,0,0
+defenseanalysis,Institute for Defense Analyses,Government,USA,1.0,16,16,0,0
+eurohealthobservatory,European Observatory on Health Systems and Policies,IGO,IGO,3.0,16,16,0,0
+governmentofnicaragua,Government of Nicaragua,Government,Nicaragua,1.0,16,16,0,0
+ipcc,IPCC,IGO,IGO,3.0,16,16,0,0
+jordbruksverket,Jordbruksverket,Government,Sweden,1.0,16,16,0,0
+kff,Kaiser Family Foundation,Think Tank,USA,4.0,16,16,0,0
+regiontoscanait,Regione Toscana,Government,Italy,1.0,16,16,0,0
+scottishgovernment,The Scottish Government,Government,UK,1.0,16,16,0,0
+stoa,Panel for the Future of Science and Technology (STOA) for the European Parliament,Legislative Body,Belgium,1.0,16,16,0,0
+trafikverket,Trafikverket,Government,Sweden,1.0,16,16,0,0
+cippec,Centro de Implementación de Políticas Públicas para la Equidad y el Crecimiento,Think Tank,Argentina,4.0,15,15,0,0
+epaireland,Irish Environmental Protection Agency,Government,Ireland,1.0,15,15,0,0
+foise,Totalförsvarets Forskningsinstitut,Government,Sweden,1.0,15,15,0,0
+foundationforeconomiceducation,Foundation for Economic Education,Think Tank,USA,4.0,15,15,0,0
+frontiereconomics,Frontier Economics,Think Tank,UK,4.0,15,15,0,0
+genevaassociation,Geneva Association,Think Tank,Switzerland,4.0,15,15,0,0
+ifsusa,Institute for Family Studies,Think Tank,USA,4.0,15,15,0,0
+illinoisgov,State of Illinois,Government,USA,1.0,15,15,0,0
+wwcleguk,What Works Centre for Local Economic Growth,Think Tank,UK,4.0,15,15,0,0
+gmfus,German Marshall Fund,Think Tank,USA,4.0,14,14,0,0
+imemo,Institute of World Economy and International Relations,Think Tank,Russia,4.0,14,14,0,0
+kiccekr,Korea Institute of Child Care and Education,Think Tank,South Korea,4.0,14,14,0,0
+kmikr,Korea Maritime Institute,Think Tank,South Korea,4.0,14,14,0,0
+massinc,MassINC,Think Tank,USA,4.0,14,14,0,0
+neweconomicsfoundation,New Economics Foundation,Think Tank,UK,4.0,14,14,0,0
+noscommunesca,Chambre des Communes Canada,Legislative Body,Canada,1.0,14,14,0,0
+nsfusa,U.S National Science Foundation,Government,USA,1.0,14,14,0,0
+regionlazioit,Regione Lazio,Government,Italy,1.0,14,14,0,0
+stateofiowa,State of Iowa,Government,USA,1.0,14,14,0,0
+stateofmichigan,State of Michigan,Government,USA,1.0,14,14,0,0
+stateofwisconsin,State of Wisconsin,Government,USA,1.0,14,14,0,0
+unhabitat,United Nations Human Settlement Programme,IGO,IGO,3.0,14,14,0,0
+brennancenter,The Brennan Center for Justice,Think Tank,USA,4.0,13,13,0,0
+cardusca,Cardus,Think Tank,Canada,4.0,13,13,0,0
+cedboard,Committee for Economic Development,Think Tank,USA,4.0,13,13,0,0
+clingendael,Clingendael,Think Tank,Netherlands,4.0,13,13,0,0
+dejusticiaco,Dejusticia,Think Tank,Colombia,4.0,13,13,0,0
+europeantrainingfoundation,ETF,Government,EU,1.0,13,13,0,0
+fiscaladvisory,Irish Fiscal Advisory Council,Government,Ireland,1.0,13,13,13,0
+g30,Group of Thirty,Think Tank,USA,4.0,13,13,0,0
+governmentoftaiwan,Government of Taiwan,Government,Taiwan,1.0,13,13,0,0
+ingov,State of Indiana,Government,USA,1.0,13,13,0,0
+isfsweden,Inspektionen för Socialförsäkringen,Government,Sweden,1.0,13,13,0,0
+konradadenauerstiftung,Konrad Adenauer Stiftung (KAS),Think Tank,Germany,4.0,13,13,0,0
+lacitygov,City of Los Angeles,Government,USA,1.0,13,13,0,0
+paho,Pan American Health Organization (PAHO),IGO,IGO,3.0,13,13,0,0
+stateofvictoria,State of Victoria,Government,Australia,1.0,13,13,0,0
+stateofwesterncape,Western Cape Provincial Government,Government,South Africa,1.0,13,13,0,0
+texasgov,State of Texas,Government,USA,1.0,13,13,0,0
+youthfuturesuk,Youth Futures Foundation,Think Tank,UK,4.0,13,13,0,0
+airegulation,AI Regulation Special Collection,NGO,France,4.0,12,12,0,0
+banguat,Banco de Guatemala,Government,Guatemala,2.0,12,12,0,0
+cityofhelsinkifi,Helsingin kaupunki,Government,Finland,1.0,12,12,0,0
+cityofmalmo,City of Malmö,Government,Sweden,1.0,12,12,0,0
+ffino,Forsvarets forskningsinstitutt,Government,Norway,1.0,12,12,0,0
+finnishpensions,Eläketurvakeskus,Government,Finland,1.0,12,12,0,0
+governmentofmalaysia,Government of Malaysia,Government,Malaysia,1.0,12,12,0,0
+gpeusa,Global Partnership for Education,Think Tank,USA,4.0,12,12,0,0
+ifpusa,The Institute for Progress,Think Tank,USA,4.0,12,12,0,0
+israeldemocracyinstitute,המכון הישראלי לדמוקרטיה (Israel Democracy Institute),Think Tank,Israel,4.0,12,12,0,0
+josephrowntreefoundation,Joseph Rowntree Foundation,Think Tank,UK,4.0,12,12,0,0
+landviennaat,Stadt Wien,Government,Austria,1.0,12,12,0,0
+lydchile,Libertad y Desarrollo,Think Tank,Chile,4.0,12,12,0,0
+newsouth,Policy Center for the New South,Think Tank,Morocco,4.0,12,12,0,0
+northernirelandgovuk,Northern Ireland Executive,Government,UK,1.0,12,12,0,0
+oxfam,Oxfam,NGO,UK,4.0,12,12,0,0
+pubmedcentral,Guidelines in PubMed Central,Think Tank,USA,4.0,12,12,0,0
+regiongotlandse,Region Gotland,Government,Sweden,1.0,12,12,0,0
+regionjonkopinglanse,Region Jönköpings län,Government,Sweden,1.0,12,12,0,0
+resourcegovernance,Natural Resource Governance Institute,Think Tank,USA,4.0,12,12,0,0
+royalsociety,Royal Society,Government,UK,1.0,12,12,0,0
+sitrafi,Sitra,Think Tank,Finland,4.0,12,12,0,0
+stateofnevada,State of Nevada,Government,USA,1.0,12,12,0,0
+stateofwesternaustralia,State of Western Australia,Government,Australia,1.0,12,12,0,0
+tfordham,The Thomas B. Fordham Institute,Think Tank,USA,4.0,12,12,0,0
+timbro,Timbro,Think Tank,Sweden,4.0,12,12,0,0
+tonyblairinstitute,Tony Blair Institute for Global Change,Think Tank,UK,4.0,12,12,0,0
+ucruk,UK Climate Risk,Government,UK,1.0,12,12,0,0
+unece,United Nations ECE,IGO,IGO,3.0,12,12,0,0
+adelphi,Adelphi,Think Tank,Germany,4.0,11,11,0,0
+bcnroc,Repositori Obert de Coneixement de l'Ajuntament de Barcelona (BCNROC),Government,Spain,1.0,11,11,0,0
+civilrightsorg,Leadership Conference on Civil and Human Rights,NGO,USA,4.0,11,11,0,0
+copenhageneconomics,Copenhagen Economics,Think Tank,Denmark,4.0,11,11,0,0
+ecologic,Ecologic Institute,Think Tank,Germany,4.0,11,11,0,0
+elcano,Elcano Royal Institute,Think Tank,Spain,4.0,11,11,0,0
+fondapol,Fondapol,Think Tank,France,4.0,11,11,0,0
+governmentofmauritius,Government of Mauritius,Government,Mauritius,1.0,11,11,0,0
+instituteforgovernment,Institute for Government,Think Tank,UK,4.0,11,11,0,0
+itinera,Itinera,Think Tank,Belgium,4.0,11,11,0,0
+iucn,International Union for Conservation of Nature,IGO,France,3.0,11,11,0,0
+jacquesdelors,Institut Jacques Delors,Think Tank,France,4.0,11,11,0,0
+konkurrensverket,Konkurrensverket,Government,Sweden,1.0,11,11,0,0
+mercatorstiftung,Stiftung Mercator,NGO,Germany,4.0,11,11,0,0
+montrealinstitute,Montreal Economic Institute,Think Tank,Canada,4.0,11,11,0,0
+nationaldietlibrary,"National Diet Library, Japan",Government,Japan,1.0,11,11,0,0
+pewresearch,Pew Research,Think Tank,USA,4.0,11,11,0,0
+policyexchange,Policy Exchange,Think Tank,UK,4.0,11,11,0,0
+socialobservatorylacaixa,El Observatorio Social de la Fundación 'la Caixa',Think Tank,Portugal,4.0,11,11,0,0
+southernpoverty,Southern Poverty Law Center,Think Tank,USA,4.0,11,11,0,0
+stateofnorthcarolina,State of North Carolina,Government,USA,1.0,11,11,0,0
+suttontrust,The Sutton Trust,Think Tank,UK,4.0,11,11,0,0
+svrmigration,Sachverständigenrat für Integration und Migration,Think Tank,Germany,4.0,11,11,0,0
+tasouk,Transforming Access and Student Outcomes in Higher Education,NGO,UK,4.0,11,11,0,0
+admindataresearchuk,Administrative Data Research UK,Government,UK,1.0,10,10,0,0
+aigovus,ai.gov,Government,USA,1.0,10,10,0,0
+assembleenationale,L'Assemblee Nationale,Legislative Body,France,1.0,10,10,0,0
+authfinmarknl,Autoriteit Financiële Markten,Government,Netherlands,1.0,10,10,0,0
+bmfsfjde,"Bundesministerium für Familie, Senioren, Frauen und Jugend (BMFSFJ)",Government,Germany,1.0,10,10,0,0
+boschstiftung,Robert Bosch Stiftung,Think Tank,Germany,4.0,10,10,0,0
+cantonzurichch,Kanton Zürich,Government,Switzerland,1.0,10,10,0,0
+cemla,Centro de Estudios Monetarios Latinoamericanos (CEMLA),Think Tank,Mexico,4.0,10,10,0,0
+dialogicnl,Dialogic,Think Tank,Netherlands,4.0,10,10,0,0
+eafit,Valor Público - Centro de estudios e incidencia,Think Tank,Colombia,4.0,10,10,0,0
+environmentnz,Ministry for the Environment,Government,New Zealand,1.0,10,10,0,0
+europeancouncilonforeignrelations,European Council on Foreign Relations,Think Tank,UK,4.0,10,10,0,0
+governmentofiraq,Government of Iraq,Government,Iraq,1.0,10,10,0,0
+norweiganinstituteofpublichealth,Norwegian Institute of Public Health,Government,Norway,1.0,10,10,0,0
+ppforum,Public Policy Forum,Think Tank,Canada,4.0,10,10,0,0
+publicpolicyie,PublicPolicy.ie,Think Tank,Ireland,4.0,10,10,0,0
+sdsnusa,Sustainable Development Solutions Network,IGO,IGO,3.0,10,10,0,0
+seattlegov,City of Seattle,Government,USA,1.0,10,10,0,0
+sfgov,City of San Francisco,Government,USA,1.0,10,10,0,0
+stateofbremen,Senat der Freien Hansestadt Bremen,Government,Germany,1.0,10,10,0,0
+terranovafr,Terra Nova,Think Tank,France,4.0,10,10,0,0
+aarpus,AARP,NGO,USA,4.0,9,9,0,0
+acton,Acton Institute,Think Tank,USA,4.0,9,9,0,0
+asobancariaco,Asobancaria,NGO,Colombia,4.0,9,9,0,0
+cfdpuk,Centre for Disaster Protection,Government,UK,1.0,9,9,0,0
+childtrends,Child Trends,Think Tank,USA,4.0,9,9,0,0
+courtinnovation,Center for Court Innovation,NGO,USA,4.0,9,9,0,0
+defrauk,"Department for Environment, Food & Rural Affairs",Government,UK,1.0,9,9,0,0
+genderresearchswe,Nationella sekretariatet för genusforskning,Think Tank,Sweden,4.0,9,9,0,0
+governmentofgreece,Government of Greece,Government,Greece,1.0,9,9,0,0
+insit,Istituto Nazionale di Statistica (Istat),Government,Italy,1.0,9,9,2,0
+islamicdevelopmentbank,Islamic Development Bank,IGO,IGO,3.0,9,9,0,0
+kinukr,Korea Institute for National Unification,Think Tank,South Korea,4.0,9,9,0,0
+niskanen,Niskanen Center,Think Tank,USA,4.0,9,9,0,0
+opecst,Office Parlementaire d'Évaluation des Choix Scientifiques et Technologiques,Legislative Body,France,1.0,9,9,0,0
+parliamentofcolombia,Congreso de la República de Colombia,Legislative Body,Colombia,1.0,9,9,0,0
+ssnusa,Scholars Strategy Network (SSN),Think Tank,USA,4.0,9,9,0,0
+stratcomcoe,NATO Stratcom Centre of Excellence,IGO,IGO,3.0,9,9,0,0
+subreichile,Subsecretaria de Relaciones Económicas Internacionales,Government,Chile,1.0,9,9,0,0
+tascblog,Think-tank for Action on Social Change,Think Tank,Ireland,4.0,9,9,0,0
+texaspublicpolicy,Texas Public Policy Foundation,Think Tank,USA,4.0,9,9,0,0
+thirdway,Third Way,Think Tank,USA,4.0,9,9,0,0
+ukparliament,UK Parliament Research Briefings,Legislative Body,UK,1.0,9,9,0,0
+anses,ANSES,Government,France,1.0,8,8,0,0
+bankofnepal,Nepal Rastra Bank,Government,Nepal,2.0,8,8,6,0
+bathipr,Institute for Policy Research,Think Tank,UK,4.0,8,8,0,0
+bcrdom,Banco Central de la República Dominicana (BCRD),Government,Dominican Republic,2.0,8,8,0,0
+bostongov,City of Boston,Government,USA,1.0,8,8,0,0
+changelabsolutionsusa,ChangeLabSolutions,Think Tank,USA,4.0,8,8,0,0
+cityoflinkoping,Linköpings kommun,Government,Sweden,1.0,8,8,0,0
+cityofmadrid,Comunidad de Madrid,Government,Spain,1.0,8,8,0,0
+environmentaldefensefund,Environmental Defense Fund,NGO,USA,4.0,8,8,0,0
+eppcusa,Ethics and Public Policy Center (EPPC),Think Tank,USA,4.0,8,8,0,0
+espublicocl,Espacio Público,Think Tank,Chile,4.0,8,8,0,0
+fscit,Food Security Cluster,IGO,IGO,3.0,8,8,0,0
+governmentofcongo,Government of the Congo,Government,Democratic Republic Of The Congo,1.0,8,8,0,0
+governmentofethiopia,Government of Ethiopia,Government,Ethiopia,1.0,8,8,0,0
+governmentofmexico,Government of Mexico,Government,Mexico,1.0,8,8,0,0
+hcss,The Hague Centre for Strategic Studies,Think Tank,Netherlands,4.0,8,8,0,0
+ibsabrussels,IBSA,Government,Belgium,1.0,8,8,0,0
+idsssingapore,RSIS,Think Tank,Singapore,4.0,8,8,0,0
+keikr,Korea Environment Institute,Think Tank,South Korea,4.0,8,8,0,0
+massgov,Commonwealth of Massachusetts,Government,USA,1.0,8,8,0,0
+mercycorps,Mercy Corps,NGO,USA,4.0,8,8,0,0
+ncubuk,National Centre for Universities and Business,Think Tank,UK,4.0,8,8,0,0
+ohchr,United Nations Human Rights,IGO,IGO,3.0,8,8,0,0
+provinceofnorthwest,Government of Northwest Territories,Government,Canada,1.0,8,8,0,0
+sidase,Sida,Government,Sweden,1.0,8,8,0,0
+stateofcolorado,State of Colorado,Government,USA,1.0,8,8,0,0
+stateofohio,State of Ohio,Government,USA,1.0,8,8,0,0
+stateofrhodeisland,State of Rhode Island,Government,USA,1.0,8,8,0,0
+taiau,The Australia Institute,Think Tank,Australia,4.0,8,8,0,0
+thedialogue,The Dialogue,Think Tank,USA,4.0,8,8,0,0
+unwomen,UN Women,IGO,IGO,3.0,8,8,0,0
+worldresourcesinstitute,World Resources Institute,Think Tank,USA,4.0,8,8,0,0
+americanactionforum,American Action Forum,Think Tank,USA,4.0,7,7,0,0
+bakbelgium,Österreichische Bundesarbeitskammer Büro Brüssel,Government,Belgium,1.0,7,7,0,0
+bankofuganda,Bank of Uganda,Government,Uganda,2.0,7,7,7,0
+brettonwoodsproject,Bretton Woods Project,NGO,UK,4.0,7,7,0,0
+cefpmx,Centro de Estudios de las Finanzas Públicas (CEFP),Think Tank,Mexico,4.0,7,7,0,0
+centreforeuropeanreform,Centre for European Reform,Think Tank,UK,4.0,7,7,0,0
+centreforprogressivepolicy,Centre for Progressive Policy,Think Tank,UK,4.0,7,7,0,0
+cncdo,Consejo Nacional de Competitividad (CNC),Government,Dominican Republic,1.0,7,7,0,0
+delawaregov,State of Delaware,Government,USA,1.0,7,7,0,0
+epionlineorg,Employment Policies Institute,Think Tank,USA,4.0,7,7,0,0
+governmentofparaguay,Government of Paraguay,Government,Paraguay,1.0,7,7,0,0
+governmentofthailand,Government of Thailand,Government,Thailand,1.0,7,7,0,0
+hccfr,Haut Conseil pour le Climat,Government,France,1.0,7,7,0,0
+ideaint,International IDEA,IGO,IGO,3.0,7,7,0,0
+independenceinstitute,Independence Institute,Think Tank,USA,4.0,7,7,0,0
+institutmontaigne,Institut Montaigne,Think Tank,France,4.0,7,7,0,0
+iseas,ISEAS,Government,Singapore,1.0,7,7,6,0
+kistepkr,Korea Institute of Science and Technology Evaluation and Planning (KISTEP),Think Tank,South Korea,4.0,7,7,0,0
+kwdikr,Korea Women's Development Institute,Think Tank,South Korea,4.0,7,7,0,0
+liberalesch,Liberales Institut,Think Tank,Switzerland,4.0,7,7,0,0
+niatmuca,"National Institute on Ageing, Toronto Metropolitan University",Think Tank,Canada,4.0,7,7,0,0
+oheuk,Office of Health Economics,Think Tank,UK,4.0,7,7,0,0
+onsgovuk,Office for National Statistics,Government,UK,1.0,7,7,0,0
+parliamentofluxembourg,D'Chamber,Legislative Body,Luxembourg,1.0,7,7,0,0
+peoplelabusa,"The People Lab, Harvard Kennedy School",Think Tank,USA,4.0,7,7,0,0
+piebr,Políticas Informadas por Evidências (PIE),Government,Brazil,1.0,7,7,0,0
+proinversionpe,Pro-Inversion,Government,Peru,1.0,7,7,0,0
+psifr,Public Services International,NGO,France,4.0,7,7,0,0
+royalirishacademy,Royal Irish Academy,Government,Ireland,1.0,7,7,0,0
+stateofoklahoma,State of Oklahoma,Government,USA,1.0,7,7,0,0
+unionconcerned,Union of Concerned Scientists,NGO,USA,4.0,7,7,0,0
+vtise,VTI,Government,Sweden,1.0,7,7,0,0
+wissenschaftsrat,Wissenschaftsrat,Government,Germany,1.0,7,7,0,0
+akademiyarw,AKADEMIYA2063,Think Tank,Rwanda,4.0,6,6,0,0
+asiafoundation,The Asia Foundation,Think Tank,USA,4.0,6,6,0,0
+bankofalbania,Bank of Albania,Government,Albania,2.0,6,6,0,0
+bankofarmenia,Central Bank of Armenia,Government,Armenia,2.0,6,6,6,0
+boellde,Heinrich-Böll-Stiftung (hbs),NGO,Germany,4.0,6,6,0,0
+brightblue,Bright Blue,Think Tank,UK,4.0,6,6,0,0
+buckeyeinstitute,Buckeye Institute,Think Tank,USA,4.0,6,6,0,0
+cantonaargauch,Kanton Aargau,Government,Switzerland,1.0,6,6,0,0
+cedes,CEDES,Think Tank,Argentina,4.0,6,6,0,0
+centralbankmalta,Bank Ċentrali Ta' Malta,Government,Malta,2.0,6,6,0,0
+centralbankofbarbados,Central Bank of Barbados (CBB),Government,Barbados,2.0,6,6,6,0
+chicagogov,City of Chicago,Government,USA,1.0,6,6,0,0
+cinve,Centro de Investigaciones Economicas,Think Tank,Uruguay,4.0,6,6,0,0
+cityofoslo,Oslo Kommune,Government,Norway,1.0,6,6,0,0
+comesazm,Common Market for Eastern and Southern Africa,IGO,IGO,3.0,6,6,0,0
+common_wealth,Common Wealth,Think Tank,UK,4.0,6,6,0,0
+competitiveenterprise,Competitive Enterprise Institute,Think Tank,USA,4.0,6,6,0,0
+councilonforeignrelations,Council on Foreign Relations,Think Tank,USA,4.0,6,6,0,0
+csagca,Canadian Standards Association Group (CSA),Think Tank,Canada,4.0,6,6,0,0
+dcgov,District of Columbia,Government,USA,1.0,6,6,0,0
+europeanpolicycentre,European Policy Centre,Think Tank,Belgium,4.0,6,6,0,0
+forsakringskassanse,Försäkringskassan,Government,Sweden,1.0,6,6,0,0
+frac,Food Research & Action Center,NGO,USA,4.0,6,6,0,0
+globalwarmingpolicyfoundation,Global Warming Policy Foundation,NGO,UK,4.0,6,6,0,0
+governmentofbosnia,Government of Bosnia and Herzegovina,Government,Bosnia and Herzegovina,1.0,6,6,0,0
+governmentofsaudiarabia,Government of Saudi Arabia,Government,Saudi Arabia,1.0,6,6,0,0
+governmentofserbia,Government of Serbia,Government,Serbia,1.0,6,6,0,0
+healthfoundation,Health Foundation,Think Tank,UK,4.0,6,6,0,0
+icarin,National Institute of Agricultural Economics and Policy Research (ICAR-NIAP),Think Tank,India,4.0,6,6,0,0
+iclrca,Institute for Catastrophic Loss Reduction,Think Tank,Canada,4.0,6,6,0,0
+ijmes,Instituto Juan de Mariana,Think Tank,Spain,4.0,6,6,0,0
+internationaltransportforum,International Transport Forum (ITF),Think Tank,IGO,4.0,6,6,0,0
+ips,Institute for Policy Studies,Think Tank,USA,4.0,6,6,0,0
+irisca,Institut de recherche et d’informations socioéconomiques (IRIS),Think Tank,Canada,4.0,6,6,0,0
+iteporg,Institute on Taxation and Economic Policy,Think Tank,USA,4.0,6,6,0,0
+ivase,Kungliga Ingenjörsvetenskapsakademien,NGO,Sweden,4.0,6,6,0,0
+knawnl,KNAW,Government,Netherlands,1.0,6,6,0,0
+naturvardsverket,Naturvårdsverket,Government,Sweden,1.0,6,6,0,0
+nirajp,Nippon Institute for Research Advancement,Think Tank,Japan,4.0,6,6,0,0
+oficinac,Oficina de Ciencia y Tecnología del Congreso de los Diputados,Legislative Body,Spain,1.0,6,6,0,0
+onaces,Oficina Nacional de Asesoramiento Científico (ONAC),Government,Spain,1.0,6,6,0,0
+percapitaau,Per Capita,Think Tank,Australia,4.0,6,6,0,0
+praxisestonia,Praxis,Think Tank,Estonia,4.0,6,6,0,0
+rosalux,Rosa-Luxemburg-Stiftung (RLS),NGO,Germany,4.0,6,6,0,0
+sisschina,Shanghai Institutes for International Studies,Think Tank,China,4.0,6,6,0,0
+socialmarketfoundation,Social Market Foundation,Think Tank,UK,4.0,6,6,0,0
+stateoflouisiana,State of Louisiana,Government,USA,1.0,6,6,0,0
+stateofmurcia,Comunidad Autónoma de la Región de Murcia,Government,Spain,1.0,6,6,0,0
+stateofnebraska,State of Nebraska,Government,USA,1.0,6,6,0,0
+stateofutah,State of Utah,Government,USA,1.0,6,6,0,0
+suomenilmastopaneeli,Suomen Ilmastopaneeli,Think Tank,Finland,4.0,6,6,0,0
+swedishgenderequality,Jämställdhetsmyndigheten,Government,Sweden,1.0,6,6,0,0
+toino,"Transportøkonomisk institutt, TØI",Think Tank,Norway,4.0,6,6,0,0
+unpopulation,United Nations Population Fund,IGO,IGO,3.0,6,6,0,0
+wcpp,Wales Centre for Public Policy,Think Tank,UK,4.0,6,6,0,0
+wiseeuropafoundation,Fundacja Warszawski Instytut Studiów Ekonomicznych i Europejskich,Think Tank,Poland,4.0,6,6,0,0
+afnca,Assembly of First Nations,NGO,Canada,4.0,5,5,0,0
+africanunion,African Union,IGO,IGO,3.0,5,5,0,0
+afripoli,Africa Policy Research Institute (APRI),Think Tank,Germany,4.0,5,5,0,0
+afrodadzm,African Forum and Network on Debt and Development,NGO,Zimbabwe,4.0,5,5,0,0
+auschiefscientist,Australia's Chief Scientist,Government,Australia,1.0,5,5,0,0
+bancocentraldenicaragua,Banco Central de Nicaragua (BCN),Government,Nicaragua,2.0,5,5,0,0
+bankofpakistan,State Bank of Pakistan,Government,Pakistan,2.0,5,5,4,0
+bankofrwanda,National Bank of Rwanda,Government,Rwanda,2.0,5,5,5,0
+broadbentinstitute,Broadbent Institute,Think Tank,Canada,4.0,5,5,0,0
+ca_rsc,The Royal Society of Canada,Government,Canada,1.0,5,5,0,0
+cantonstgallench,Kanton St.Gallen,Government,Switzerland,1.0,5,5,0,0
+centreforsocialjustice,Centre for Social Justice,Think Tank,UK,4.0,5,5,0,0
+cepasl,Centre for Poverty Analysis,Think Tank,Sri Lanka,4.0,5,5,0,0
+chatham,Chatham House,NGO,UK,4.0,5,5,0,0
+chicagocouncil,The Chicago Council on Global Affairs,Think Tank,USA,4.0,5,5,0,0
+cityoftoronto,City of Toronto,Government,Canada,1.0,5,5,0,0
+climateactionnetworkeurope,Climate Action Network Europe,NGO,Belgium,4.0,5,5,0,0
+conferenceboard,The Conference Board of Canada,Think Tank,Canada,4.0,5,5,0,0
+congressionallibraryofchile,Biblioteca del Congreso Nacional de Chile,Government,Chile,1.0,5,5,0,0
+conpesco,Consejo Nacional de Política Económica y Social,Government,Colombia,1.0,5,5,0,0
+consejoargentino,Consejo Argentino para las Relaciones Internacionales,Think Tank,Argentina,4.0,5,5,0,0
+deptofhealthau,Australian Government Department of Health,Government,Australia,1.0,5,5,0,0
+dihkde,Deutsche Industrie- und Handelskammer (DIHK),Think Tank,Germany,4.0,5,5,0,0
+foodfoundation,The Food Foundation,Think Tank,UK,4.0,5,5,0,0
+freedomandprosperity,Center for Freedom and Prosperity,Think Tank,USA,4.0,5,5,0,0
+futureworkau,Centre for Future Work,Think Tank,Australia,4.0,5,5,0,0
+governmentofmozambique,Government of Mozambique,Government,Mozambique,1.0,5,5,0,0
+governmentofsrilanka,Government of Sri Lanka,Government,Sri Lanka,1.0,5,5,0,0
+hepi,Higher Education Policy Institute,Think Tank,UK,4.0,5,5,0,0
+homelessnessimpactuk,Centre for Homelessness Impact,Think Tank,UK,4.0,5,5,0,0
+hstza,Health Systems Trust,NGO,South Africa,4.0,5,5,0,0
+humanrightswatch,Human Rights Watch,NGO,USA,4.0,5,5,0,0
+iffs,Institutet för Framtidsstudier,Think Tank,Sweden,4.0,5,5,0,0
+iied,International Institute for Environment and Development,Think Tank,UK,4.0,5,5,0,0
+inesc,National Economic and Social Council,Government,Ireland,1.0,5,5,0,0
+internationalenergyagency,International Energy Agency,IGO,IGO,3.0,5,5,0,0
+issach,International Social Security Association,NGO,Switzerland,4.0,5,5,0,0
+istusa,Institute for Security and Technology (IST),Think Tank,USA,4.0,5,5,0,0
+legatuminstitute,Legatum Institute,Think Tank,UK,4.0,5,5,0,0
+lowyinstitute,Lowy Institute,Think Tank,Australia,4.0,5,5,0,0
+midemde,Mercator Forum für Migration und Demokratie (MIDEM),Think Tank,Germany,4.0,5,5,0,0
+migrationobservatoryuk,Migration Observatory,Think Tank,UK,4.0,5,5,0,0
+migrationpolicyinstitute,Migration Policy Institute,Think Tank,USA,4.0,5,5,0,0
+minorde,Minor – Projektkontor für Bildung und Forschung,Think Tank,Germany,4.0,5,5,0,0
+neriresearch,Nevin Economic Research Institute,Think Tank,Ireland,4.0,5,5,0,0
+norad,Norad,Government,Norway,1.0,5,5,0,0
+nrdc,Natural Resources Defense Council,NGO,USA,4.0,5,5,0,0
+nrelosti,National Renewable Energy Laboratory,Government,USA,1.0,5,5,0,0
+nzhud,Ministry of Housing and Urban Development,Government,New Zealand,1.0,5,5,0,0
+ofcom,Ofcom,Government,UK,1.0,5,5,0,0
+parliamentofmexico,Congreso General de los Estados Unidos Mexicanos,Legislative Body,Mexico,1.0,5,5,0,0
+partnershiponai,Partnership on AI,NGO,IGO,4.0,5,5,0,0
+pnznz,Parliament of New Zealand,Government,New Zealand,1.0,5,5,0,0
+policymattersohio,Policy Matters Ohio,Think Tank,USA,4.0,5,5,0,0
+provinceofbc,Province of British Columbia,Government,Canada,1.0,5,5,0,0
+redetses,Red Española de Agencias de Evaluación de Tecnologías Sanitarias y Prestaciones del Sistema Nacional de Salud (RedETS),Government,Spain,1.0,5,5,0,0
+regionfriuliveneziagiuliait,Regione Autonoma Friuli Venezia Giulia,Government,Italy,1.0,5,5,0,0
+rockymountaininstitute,Rocky Mountain Institute (RMI),Think Tank,USA,4.0,5,5,0,0
+rusi,The Royal United Services Institute,Think Tank,UK,4.0,5,5,0,0
+sernl,Sociaal Economische Raad,Think Tank,Netherlands,4.0,5,5,0,0
+skolverket,Skolverket,Government,Sweden,1.0,5,5,0,0
+sprikr,Software Policy & Research Institute,Government,South Korea,1.0,5,5,0,0
+stateofarizona,State of Arizona,Government,USA,1.0,5,5,0,0
+stateofgeorgia,State of Georgia,Government,USA,1.0,5,5,0,0
+stateofidaho,State of Idaho,Government,USA,1.0,5,5,0,0
+stateofmontana,State of Montana,Government,USA,1.0,5,5,0,0
+stateofqueensland,State of Queensland,Government,Australia,1.0,5,5,0,0
+stateofsouthcarolina,State of South Carolina,Government,USA,1.0,5,5,0,0
+taswiss,Foundation for Technology Assessment,Government,Switzerland,1.0,5,5,0,0
+wallacefoundation,Wallace Foundation,NGO,USA,4.0,5,5,0,0
+wfduk,Westminster Foundation for Democracy,Think Tank,UK,4.0,5,5,0,0
+workhealthcanada,Institute for Work and Health (IWH),Think Tank,Canada,4.0,5,5,0,0
+acola,Australian Council of Learned Academies,Think Tank,Australia,4.0,4,4,0,0
+afidep,African Institute for Development Policy (AFIDEP),Think Tank,Kenya,4.0,4,4,0,0
+aifsau,Australian Institute of Family Studies,Government,Australia,1.0,4,4,0,0
+anz,ANZ,NGO,Australia,4.0,4,4,0,0
+arcomfr,Autorité de Régulation de la Communication Audiovisuelle et Numérique (ARCOM),Government,France,1.0,4,4,0,0
+asean,Association of Southeast Asian Nations,IGO,IGO,3.0,4,4,0,0
+bankofbahamas,Central Bank of The Bahamas,Government,Bahamas,2.0,4,4,4,0
+brasweden,Brottsförebyggande Rådet,Government,Sweden,1.0,4,4,0,0
+brunoleoni,Istituto Bruno Leoni,Think Tank,Italy,4.0,4,4,0,0
+c2es,Center for Climate and Energy Solutions,Think Tank,USA,4.0,4,4,0,0
+cambridgeeconometrics,Cambridge Econometrics,Think Tank,UK,4.0,4,4,0,0
+canadawestfoundation,Canada West Foundation,Think Tank,Canada,4.0,4,4,0,0
+cedaau,Committee for Economic Development of Australia,Think Tank,Australia,4.0,4,4,0,0
+centerforanewamericansecurity,Center for a New American Security,Think Tank,USA,4.0,4,4,0,0
+cesefr,"Conseil Économique, Social et Environnemental (CESE)",Legislative Body,France,1.0,4,4,0,0
+circulodeempresarios,Circulo de Empresarios,Think Tank,Spain,4.0,4,4,0,0
+cityofdallas,City of Dallas,Government,USA,1.0,4,4,0,0
+cityofminneapolis,City of Minneapolis,Government,USA,1.0,4,4,0,0
+cityofreykjavikis,Reykjavíkurborg,Government,Iceland,1.0,4,4,0,0
+civitas,Civitas,Think Tank,UK,4.0,4,4,0,0
+commercegov,Department of Commerce,Government,USA,1.0,4,4,0,0
+counciloftheeuropeanunion_checked,Council of the European Union,Government,EU,1.0,4,4,0,0
+cprindia,Centre for Policy Research,Think Tank,India,4.0,4,4,0,0
+dddfr,Défenseur des droits (DDD),Government,France,1.0,4,4,0,0
+demos,Demos - UK,Think Tank,UK,4.0,4,4,0,0
+deptenterpriseie,"An Roinn Fiontar, Trádála agus Fostaíochta",Government,Ireland,1.0,4,4,0,0
+dpmcnz,Department of the Prime Minister and Cabinet,Government,New Zealand,1.0,4,4,0,0
+ebabe,European Banking Authority,Government,Belgium,1.0,4,4,0,0
+ecdpm,European Centre for Development Policy Management,Think Tank,Netherlands,4.0,4,4,0,0
+ecofiscal,Ecofiscal,Think Tank,Canada,4.0,4,4,0,0
+embrapabr,Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA),Think Tank,Brazil,4.0,4,4,0,0
+ethzcss,ETH Zürich Center for Security Studies,Think Tank,Switzerland,4.0,4,4,0,0
+eurocentreorg,European Centre for Social Welfare Policy and Research,Think Tank,Austria,4.0,4,4,0,0
+fcgpt,Fundação Calouste Gulbenkian,NGO,Portugal,4.0,4,4,0,0
+finmarktrust,FinMark Trust,Think Tank,South Africa,4.0,4,4,0,0
+g7plustl,g7+,IGO,Timor Leste,3.0,4,4,0,0
+governmentofchina,Government of China,Government,China,1.0,4,4,0,0
+governmentofficesoficeland,Government Offices of Iceland,Government,Iceland,1.0,4,4,0,0
+governmentofivorycoast,Government of Côte d'Ivoire,Government,Ivory Coast,1.0,4,4,0,0
+governmentofluxembourg,gouvernement.lu,Government,Luxembourg,1.0,4,4,0,0
+icrw,International Center for Research on Women,Think Tank,USA,4.0,4,4,0,0
+ieep,Institute for European Environmental Policy,Think Tank,Belgium,4.0,4,4,0,0
+ieoimf,Independent Evaluation Office of the International Monetary Fund (IEO),IGO,IGO,3.0,4,4,0,0
+innpulsa,Innpulsa,Government,Colombia,1.0,4,4,0,0
+instveredasbr,Instituto Veredas,Think Tank,Brazil,4.0,4,4,0,0
+interpol,Interpol,IGO,IGO,3.0,4,4,0,0
+ipplpt,Institute of Public Policy Lisbon,Think Tank,Portugal,4.0,4,4,0,0
+isdglobal,Institute for Strategic Dialogue,Think Tank,UK,4.0,4,4,0,0
+jstjp,Japan Science and Technology Agency (JST),Government,Japan,1.0,4,4,0,0
+katalys,Katalys,Think Tank,Sweden,4.0,4,4,0,0
+kisociety,Kennisplatform Inclusief Samenleven,Think Tank,Netherlands,4.0,4,4,0,0
+klrikr,Korea Legislation Research Institute,Think Tank,South Korea,4.0,4,4,0,0
+legislationgovuk,Legislation.gov.uk,Legislative Body,UK,1.0,4,4,0,0
+livsmedelsverket,Livsmedelsverket,Government,Sweden,1.0,4,4,0,0
+mentalhealthfoundation,Mental Health Foundation,NGO,UK,4.0,4,4,0,0
+mpgde,Max-Planck-Gesellschaft (MPG),Think Tank,Germany,4.0,4,4,0,0
+navalanalysis,Center for Naval Analysis,Think Tank,USA,4.0,4,4,0,0
+nypikr,National Youth Policy Institute,Think Tank,South Korea,4.0,4,4,0,0
+pensionsmyndigheten,Pensionsmyndigheten,Government,Sweden,1.0,4,4,0,0
+planningtt,Ministry of Planning and Development,Government,Trinidad and Tobago,1.0,4,4,0,0
+progressirelandie,ProgressIreland,Think Tank,Ireland,4.0,4,4,0,0
+provinceofnovascotia,Province of Nova Scotia,Government,Canada,1.0,4,4,0,0
+researchictafrica,Research ICT Africa,Think Tank,South Africa,4.0,4,4,0,0
+sambe,Scientific Advice Mechanism,IGO,Belgium,3.0,4,4,0,0
+socialdevelopmentnz,Ministry of Social Development,Government,New Zealand,1.0,4,4,0,0
+stateofflorida,State of Florida,Government,USA,1.0,4,4,0,0
+stateofnewyork,State of New York,Government,USA,1.0,4,4,0,0
+stateofriograndedosulbr,Government of Rio Grande do Sul,Government,Brazil,1.0,4,4,0,0
+stateofsaxonyanhalt,Landesregierung Sachsen-Anhalt,Government,Germany,1.0,4,4,0,0
+swisscovid,Swiss National COVID-19 Science Task Force,Government,Switzerland,1.0,4,4,0,0
+swp,Stiftung Wissenschaft und Politik (SWP),Think Tank,Germany,4.0,4,4,0,0
+ttwentybr,T20 Brasil,Think Tank,Brazil,4.0,4,4,0,0
+wilsoncenter,Wilson Center,Think Tank,USA,4.0,4,4,0,0
+actlaau,Australian Capital Territory Legislative Assembly,Government,Australia,1.0,3,3,0,0
+allea,European Federation of Academies of Sciences and Humanities (ALLEA),IGO,Germany,3.0,3,3,0,0
+atpsnetorg,African Technology Policy Studies Network,Think Tank,Kenya,4.0,3,3,0,0
+au_jmi,Australian Public Policy Institute,Think Tank,Australia,4.0,3,3,0,0
+audanepadza,AUDA-NEPAD,IGO,South Africa,3.0,3,3,0,0
+bankofcentralafricanstates,Bank of Central African States,IGO,Cameroon,3.0,3,3,3,0
+bostonconsultinggroup,Boston Consulting Group,NGO,USA,4.0,3,3,0,0
+cantonneuchatelch,République et Canton de Neuchâtel,Government,Switzerland,1.0,3,3,0,0
+cariboudigitaluk,Caribou Digital,NGO,UK,4.0,3,3,0,0
+centreforpolicystudies,Centre for Policy Studies,Think Tank,UK,4.0,3,3,0,0
+cespiroma,CeSPI,Think Tank,Italy,4.0,3,3,0,0
+cityofcharlotte,City of Charlotte,Government,USA,1.0,3,3,0,0
+cityofdetroit,City of Detroit,Government,USA,1.0,3,3,0,0
+cityofespoofi,Espoon kaupunki,Government,Finland,1.0,3,3,0,0
+cleanairuk,Clean Air Fund,NGO,UK,4.0,3,3,0,0
+climatecouncilie,Climate Change Advisory Council,Government,Ireland,1.0,3,3,2,0
+cnilfr,Commission nationale de l'informatique et des libertés,Government,France,1.0,3,3,0,0
+councilofeurope,Council of Europe,IGO,IGO,3.0,3,3,0,0
+cushusa,The Center for Unbiased Science and Health (CUSH),Think Tank,USA,4.0,3,3,0,0
+datapopalliance,Data-Pop Alliance,Think Tank,USA,4.0,3,3,0,0
+difiqa,Doha International Family Institute (DIFI),Think Tank,Qatar,4.0,3,3,0,0
+educationdevelopmenttrust,Education Development Trust,NGO,UK,4.0,3,3,0,0
+eprcuganda,Economic Policy Research Centre,Think Tank,Uganda,4.0,3,3,0,0
+eurochambres,EUROCHAMBRES,NGO,Belgium,4.0,3,3,0,0
+fahayeka,Nadácia F.A. Hayeka,Think Tank,Slovakia,4.0,3,3,0,0
+fddorg,Foundation for Defense of Democracies,Think Tank,USA,4.0,3,3,0,0
+fhithreesixty,FHI 360,Think Tank,USA,4.0,3,3,0,0
+finnishoccupationalhealth,Työterveyslaitos,Government,Finland,1.0,3,3,0,0
+fstide,Ferdinand-Steinbeis-Institut (FSTI),Think Tank,Germany,4.0,3,3,0,0
+gcspch,Geneva Centre for Security Policy (GCSP),Think Tank,Switzerland,4.0,3,3,0,0
+gisrqa,Global Institute for Strategic Research (GISR),Think Tank,Qatar,4.0,3,3,0,0
+globalrelationsforum,Global Relations Forum,Think Tank,Turkey,4.0,3,3,0,0
+governmentofcostarica,Government of Costa Rica,Government,Costa Rica,1.0,3,3,0,0
+governmentofcroatia,Government of Croatia,Government,Croatia,1.0,3,3,0,0
+governmentofdominicanrepublic,Government of the Dominican Republic,Government,Dominican Republic,1.0,3,3,0,0
+governmentofmorocco,Government of Morocco,Government,Morocco,1.0,3,3,0,0
+governmentofvietnam,Government of Vietnam,Government,Vietnam,1.0,3,3,0,0
+herozaorg,Health Economics and Epidemiology Research Office,Think Tank,South Africa,4.0,3,3,0,0
+ineeusa,Inter-agency Network for Education in Emergencies,NGO,USA,4.0,3,3,0,0
+ineipe,Instituto Nacional de Estadística e Informática,Government,Peru,1.0,3,3,0,0
+interacademies,IAP,Government,Italy,1.0,3,3,0,0
+isdpeu,Institute for Security & Development Policy,Think Tank,Sweden,4.0,3,3,0,0
+itdpus,Institute for Transportation and Development Policy,Think Tank,USA,4.0,3,3,0,0
+itucbe,International Trade Union Confederation,NGO,Belgium,4.0,3,3,0,0
+kenyagov,Government of Kenya,Government,Kenya,1.0,3,3,0,0
+kipakr,Korea Institute of Public Administration,Think Tank,South Korea,4.0,3,3,0,0
+knightfoundation,Knight Foundation,Think Tank,USA,4.0,3,3,0,0
+mackinac,Mackinac Center,Think Tank,USA,4.0,3,3,0,0
+mapsuk,Money and Pensions Service,Government,UK,1.0,3,3,0,0
+mastercardfdn,Mastercard Foundation,NGO,Canada,4.0,3,3,0,0
+mckellinstitute,McKell Institute,Think Tank,Australia,4.0,3,3,0,0
+mmprw,Malabo Montpellier Panel,Think Tank,Rwanda,4.0,3,3,0,0
+nasbe,National Association of State Boards of Education,NGO,USA,4.0,3,3,0,0
+natcen,NatCen,Think Tank,UK,4.0,3,3,0,0
+newclimateinstitute,New Climate Institute,Think Tank,Germany,4.0,3,3,0,0
+nswparliamentresearch,NSW Parliamentary Research Service,Legislative Body,Australia,1.0,3,3,0,0
+obruk,Office for Budget Responsibility,Government,UK,1.0,3,3,1,0
+onward,Onward,Think Tank,UK,4.0,3,3,0,0
+opensocietyfoundations,Open Society Foundations,NGO,USA,4.0,3,3,0,0
+oregoncenter,Oregon Center for Public Policy,Think Tank,USA,4.0,3,3,0,0
+ositran,Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público,Government,Peru,1.0,3,3,0,0
+pacforum,Pacific Forum,Think Tank,USA,4.0,3,3,0,0
+parliamentofhungary,Országgyűlés,Legislative Body,Hungary,1.0,3,3,0,0
+parliamentoficeland,Alþingi,Legislative Body,Iceland,1.0,3,3,0,0
+parliamentoflithuania,Lietuvos Respublikos Seimas,Legislative Body,Lithuania,1.0,3,3,0,0
+pblnl,PBL Netherlands Environmental Assessment Agency,Government,Netherlands,1.0,3,3,0,0
+pbpca,Publications de recherches de la Bibliothèque du Parlement,Legislative Body,Canada,1.0,3,3,0,0
+pdfde,Prometheus – Das Freiheitsinstitut,Think Tank,Germany,4.0,3,3,0,0
+philagov,City of Philadelphia,Government,USA,1.0,3,3,0,0
+pioneerinstitute,Pioneer Institute,Think Tank,USA,4.0,3,3,0,0
+policyatmanchester,Policy@Manchester,Think Tank,UK,4.0,3,3,0,0
+progressiveeconomyforum,Progressive Economy Forum,Think Tank,UK,4.0,3,3,0,0
+provinceofmanitoba,Province of Manitoba,Government,Canada,1.0,3,3,0,0
+regioncalabriait,Regione Calabria,Government,Italy,1.0,3,3,0,0
+regionpiemonteit,Regione Piemonte,Government,Italy,1.0,3,3,0,0
+rulesforgrowth,Droit & Croissance,Think Tank,France,4.0,3,3,0,0
+samrcza,South Africa Mecical Research Council (SAMRC),Government,South Africa,1.0,3,3,0,0
+sbuse,Swedish Agency for Health Technology Assessment and Assessment of Social Services,Government,Sweden,1.0,3,3,0,0
+showmeinstitute,Show Me Institute,Think Tank,USA,4.0,3,3,0,0
+stateofcanarias,Gobierno de Canarias,Government,Spain,1.0,3,3,0,0
+stateofnewmexico,State of New Mexico,Government,USA,1.0,3,3,0,0
+stateofsouthdakota,State of South Dakota,Government,USA,1.0,3,3,0,0
+swkgermany,Ständige Wissenschaftliche Kommission (SWK),Think Tank,Germany,4.0,3,3,0,0
+teagasc,Teagasc – the Agriculture and Food Development Authority,Government,Ireland,1.0,3,3,0,0
+thersa,RSA,NGO,UK,4.0,3,3,0,0
+tillvaxtverket,Tillväxtverket,Government,Sweden,1.0,3,3,0,0
+transparency,Transparency International,NGO,Germany,4.0,3,3,0,0
+unuehs,UNU Institute for Environment and Human Security (UNU-EHS),IGO,IGO,3.0,3,3,0,0
+usccgov,U.S.-China Economic and Security Review Commission,Government,USA,1.0,3,3,0,0
+usip,United States Institute of Peace,Think Tank,USA,4.0,3,3,0,0
+variobe,Vlaamse adviesraad voor innoveren & ondernemen (VARIO),Government,Belgium,1.0,3,3,0,0
+wested,WestEd,Think Tank,USA,4.0,3,3,0,0
+wmo,World Meteorological Organization,IGO,IGO,3.0,3,3,0,0
+academyhealthusa,AcademyHealth,Think Tank,USA,4.0,2,2,0,0
+actgovernmentau,ACT Government,Government,Australia,1.0,2,2,0,0
+actionforchildren,Action for Children,NGO,UK,4.0,2,2,0,0
+adlcfr,Autorité de la concurrence,Government,France,1.0,2,2,0,0
+ainow,AI ​​Now Institute,Think Tank,USA,4.0,2,2,0,0
+alrcau,Australian Law Reform Commission,Legislative Body,Australia,1.0,2,2,0,0
+americanheartassociation,American Heart Association,NGO,USA,4.0,2,2,0,0
+anifco,ANIF,Think Tank,Colombia,4.0,2,2,0,0
+aspiau,Australian Strategic Policy Institute,Think Tank,Australia,4.0,2,2,0,0
+austintexasgov,City of Austin,Government,USA,1.0,2,2,0,0
+bafin,Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin),Government,Germany,1.0,2,2,0,0
+baltimorecitygov,City of Baltimore,Government,USA,1.0,2,2,0,0
+bankindonesia,Bank Indonesia (BI),Government,Indonesia,2.0,2,2,0,0
+bankofbolivia,Banco Central de Bolivia,Government,Bolivia,2.0,2,2,0,0
+bankoftanzania,Bank of Tanzania,Government,Tanzania,2.0,2,2,2,0
+bankofvenezuela,Banco Central de Venezuela,Government,Venezuela,2.0,2,2,0,0
+berlininstitut,Berlin-Institut für Bevölkerung und Entwicklung,Think Tank,Germany,4.0,2,2,0,0
+bnbbg,Bulgarian National Bank (BNB),Government,Bulgaria,2.0,2,2,0,0
+britishecologicalsociety,British Ecological Society,NGO,UK,4.0,2,2,0,0
+brotherhoodstlaurence,Brotherhood of St Laurence,NGO,Australia,4.0,2,2,0,0
+bundeskartellamt,Bundeskartellamt,Government,Germany,1.0,2,2,2,0
+carnegieuktrust,Carnegie UK Trust,NGO,UK,4.0,2,2,0,0
+cbpuk,Centre for British Progress,Think Tank,UK,4.0,2,2,0,0
+cdbbb,Caribbean Development Bank,IGO,IGO,3.0,2,2,2,0
+cebri,Centro Brasileiro de Relações Internacionais,Think Tank,Brazil,4.0,2,2,0,0
+centrepolicydev,Centre for Policy Development,Think Tank,Australia,4.0,2,2,0,0
+cepeiorg,Cepei,Think Tank,Colombia,4.0,2,2,0,0
+cgaica,Canadian Global Affairs Institute,Think Tank,Canada,4.0,2,2,0,0
+cidob,Barcelona Centre for International Affairs,Think Tank,Spain,4.0,2,2,0,0
+citizenorg,Public Citizen,Think Tank,USA,4.0,2,2,0,0
+cityofbaerumno,Bærum kommune,Government,Norway,1.0,2,2,0,0
+cityoffresno,City of Fresno,Government,USA,1.0,2,2,0,0
+cityofparis,City of Paris,Government,France,1.0,2,2,0,0
+cityofphoenix,City of Phoenix,Government,USA,1.0,2,2,0,0
+cnausa,CNA,Think Tank,USA,4.0,2,2,0,0
+commonwealthfund,Commonwealth Fund,NGO,USA,4.0,2,2,0,0
+conseildetatfr,Conseil d’Etat,Legislative Body,France,1.0,2,2,0,0
+councilscience,International Science Council,NGO,France,4.0,2,2,0,0
+davidhume,The David Hume Institute,Think Tank,UK,4.0,2,2,0,0
+demoshelsinki,Demos Helsinki,Think Tank,Finland,4.0,2,2,0,0
+departmenteconomyuk,Department for the Economy (Northern Ireland),Government,UK,1.0,2,2,0,0
+deptofprimeministerau,Australian Government Department of the Prime Minister and Cabinet,Government,Australia,1.0,2,2,0,0
+destatis,Statistisches Bundesamt (Destatis),Think Tank,Germany,4.0,2,2,0,0
+dfatgovau,Department of Foreign Affairs and Trade,Government,Australia,1.0,2,2,0,0
+dhsgov,Department of Homeland Security,Government,USA,1.0,2,2,0,0
+dnpcolombia,Colombian National Planning Department,Government,Colombia,1.0,2,2,0,0
+dosweden,Diskrimineringsombudsmannen (DO),Government,Sweden,1.0,2,2,0,0
+e3g,E3G,Think Tank,UK,4.0,2,2,0,0
+easacbe,EASAC,IGO,Belgium,3.0,2,2,0,0
+educationcommission,Education Commission of the States,Government,USA,1.0,2,2,0,0
+educationinternationalbe,Education International,Think Tank,Belgium,4.0,2,2,0,0
+eurasiagroup,Eurasia Group,NGO,USA,4.0,2,2,0,0
+eurocadres,Eurocadres,NGO,Belgium,4.0,2,2,0,0
+fecytes,Fundación Española para la Ciencia y la Tecnología,Think Tank,Spain,4.0,2,2,0,0
+fiiafinland,Finnish Institute of International Affairs,Think Tank,Finland,4.0,2,2,0,0
+foreignnz,New Zealand Ministry for Foreign Affairs & Trade,Government,New Zealand,1.0,2,2,0,0
+fundarmx,"Fundar, Centro de Análisis e Investigación",Think Tank,Mexico,4.0,2,2,0,0
+gipge,Georgian Institute of Politics,Think Tank,Georgia,4.0,2,2,0,0
+globalhealth5050,Global Health 50/50,Think Tank,UK,4.0,2,2,0,0
+globaljusticenow,Global Justice Now,Think Tank,UK,4.0,2,2,0,0
+governmentofalbania,Government of Albania,Government,Albania,1.0,2,2,0,0
+governmentofbulgaria,Government of Bulgaria,Government,Bulgaria,1.0,2,2,0,0
+governmentofcyprus,Government of Cyprus,Government,Cyprus,1.0,2,2,0,0
+governmentofhaiti,Government of Haiti,Government,Haiti,1.0,2,2,0,0
+governmentofhonduras,Government of Honduras,Government,Honduras,1.0,2,2,0,0
+governmentofkosovo,Government of Kosovo,Government,Kosovo,1.0,2,2,0,0
+governmentofmongolia,Government of Mongolia,Government,Mongolia,1.0,2,2,0,0
+governmentofnepal,Government of Nepal,Government,Nepal,1.0,2,2,0,0
+governmentofoman,Government of Oman,Government,Oman,1.0,2,2,0,0
+governmentofpakistan,Government of Pakistan,Government,Pakistan,1.0,2,2,0,0
+governmentofseychelles,Government of the Seychelles,Government,Seychelles,1.0,2,2,0,0
+governmentofsierraleone,Government of Sierra Leone,Government,Sierra Leone,1.0,2,2,0,0
+governmentoftajikistan,Government of Tajikistan,Government,Tajikistan,1.0,2,2,0,0
+governmentofthebahamas,Government of the Bahamas,Government,Bahamas,1.0,2,2,0,0
+governmentofuae,Government of the United Arab Emirates,Government,United Arab Emirates,1.0,2,2,1,0
+gpai,The Global Partnership on Artificial Intelligence,Think Tank,IGO,4.0,2,2,0,0
+gulfresearchcenter,Gulf Research Center,Think Tank,Saudi Arabia,4.0,2,2,0,0
+helpageuk,HelpAge International,NGO,UK,4.0,2,2,0,0
+henryjackson,Henry Jackson Society,Think Tank,UK,4.0,2,2,0,0
+hewlett,Hewlett Foundation,Think Tank,USA,4.0,2,2,0,0
+higheredie,Higher Education Authority,Government,Ireland,1.0,2,2,0,0
+humanrightsdk,Danish Insitute for Human Rights,Think Tank,Denmark,4.0,2,2,0,0
+iataca,International Air Transport Association (IATA),Think Tank,Canada,4.0,2,2,0,0
+iddrifr,IDDRI,Think Tank,France,4.0,2,2,0,0
+idmcswiss,Internal Displacement Monitoring Centre,Think Tank,Switzerland,4.0,2,2,0,0
+ifri,Institut Français des Relations Internationales,Think Tank,France,4.0,2,2,0,0
+ihpiumich,Institute for Healthcare Policy & Innovation,Think Tank,USA,4.0,2,2,0,0
+iicpprid,"The Indonesian Institute, Center for Public Policy Research",Think Tank,Indonesia,4.0,2,2,0,0
+innovationcaucusuk,Innovation Caucus,Think Tank,UK,4.0,2,2,0,0
+instituteforeconomicsandpeace,Institute for Economics and Peace,Think Tank,Australia,4.0,2,2,0,0
+ipaau,Institute of Public Affairs,Think Tank,Australia,4.0,2,2,0,0
+ipinst,International Peace Institute,Think Tank,USA,4.0,2,2,0,0
+ivlsweden,IVL Svenska Miljöinstitutet,Think Tank,Sweden,4.0,2,2,0,0
+justicenz,New Zealand Department of Justice,Government,New Zealand,1.0,2,2,0,0
+kedikr,Korean Educational Development Institute,Think Tank,South Korea,4.0,2,2,0,0
+kicekr,Korea Institute for Curriculum and Evaluation,Think Tank,South Korea,4.0,2,2,0,0
+knowledgeaucklandnz,Knowledge Auckland,Government,New Zealand,1.0,2,2,0,0
+lansstyrelsen,Länsstyrelsen,Government,Sweden,1.0,2,2,0,0
+legco_research,Legislative Council Research Office,Legislative Body,China,1.0,2,2,0,0
+lisboncouncil,The Lisbon Council,Think Tank,Belgium,4.0,2,2,0,0
+lseideas,LSE IDEAS,Think Tank,UK,4.0,2,2,0,0
+lukefi,Luke,Government,Finland,1.0,2,2,0,0
+mccde,Mercator Research Institute on Global Commons and Climate Change (MCC),Think Tank,Germany,4.0,2,2,0,0
+mefuy,Ministerio de Economia y Finanzas,Government,Uruguay,1.0,2,2,0,0
+migratingpoverty,Migrating out of Poverty,Think Tank,UK,4.0,2,2,0,0
+mioir,Manchester Institute of Innovation Research,Think Tank,UK,4.0,2,2,0,0
+mucfsweden,MUCF,Government,Sweden,1.0,2,2,0,0
+nicholasinstitute,Nicholas Institute,Think Tank,USA,4.0,2,2,0,0
+ninano,Norwegian Institute for Nature Research,Think Tank,Norway,4.0,2,2,0,0
+nipcetch,Network for International Policies and Cooperation in Education and Training (NORRAG),Think Tank,Switzerland,4.0,2,2,0,0
+nlcfuk,The National Lottery Community Fund,NGO,UK,4.0,2,2,0,0
+notredameusa,Pulte Institute For Global Development,Think Tank,USA,4.0,2,2,0,0
+obercompt,OberCom,Think Tank,Portugal,4.0,2,2,0,0
+openphilanthropy,Open Philanthropy,NGO,USA,4.0,2,2,0,0
+osce,Organization for Security and Co-operation in Europe,IGO,IGO,3.0,2,2,0,0
+osinergmin,Organismo Supervisor de la Inversión en Energía y Minería,Government,Peru,1.0,2,2,0,0
+parklandinst,Parkland Institute,Think Tank,Canada,4.0,2,2,0,0
+parliamentofturkey,Türkiye Büyük Millet Meclisi,Legislative Body,Turkey,1.0,2,2,0,0
+pembina,Pembina Institute,Think Tank,Canada,4.0,2,2,0,0
+potomacinstitute,Potomac Institute for Policy Studies,Think Tank,USA,4.0,2,2,0,0
+provinceofalberta,Province of Alberta,Government,Canada,1.0,2,2,0,0
+provinceofontario,Province of Ontario,Government,Canada,1.0,2,2,0,0
+reformscotland,Enlighten,Think Tank,UK,4.0,2,2,0,0
+riigikogu_journal,Riigikogu Toimetised,Legislative Body,Estonia,1.0,2,2,0,0
+riksrevisionens,Riksrevisionens,Government,Sweden,1.0,2,2,0,0
+riponsociety,Ripon Society,Think Tank,USA,4.0,2,2,0,0
+risesweden,Sveriges Forskningsinstitut,Government,Sweden,1.0,2,2,0,0
+rivmnl,Rijksinstituut voor Volksgezondheid en Milieu,Government,Netherlands,1.0,2,2,0,0
+romanherzoginstitut,Roman Herzog Institut,Think Tank,Germany,4.0,2,2,0,0
+rscasit,Robert Schuman Centre for Advanced Studies,Think Tank,Italy,4.0,2,2,0,0
+russiancouncil,Russian Council,Think Tank,Russia,4.0,2,2,0,0
+safefood,Safefood,Government,Ireland,1.0,2,2,0,0
+saiia,South African Institute of International Affairs,Think Tank,South Africa,4.0,2,2,0,0
+scottishparliament,Scottish Parliament Research Briefings,Legislative Body,UK,1.0,2,2,0,0
+senatebrazil,Senado Federal do Brasil,Legislative Body,Brazil,1.0,2,2,0,0
+sipri,SIPRI,Think Tank,Sweden,4.0,2,2,0,0
+smithinstitute,Smith Institute,Think Tank,UK,4.0,2,2,0,0
+stateofalaska,State of Alaska,Government,USA,1.0,2,2,0,0
+stateofbadende,Landesregierung Baden-Württemberg,Government,Germany,1.0,2,2,0,0
+stateofbavariade,Bayerische Staatsregierung,Government,Germany,1.0,2,2,0,0
+stateofbrandenburg,Landesregierung Brandenburg,Government,Germany,1.0,2,2,0,0
+stateofmissouri,State of Missouri,Government,USA,1.0,2,2,0,0
+stateofnewhampshire,State of New Hampshire,Government,USA,1.0,2,2,0,0
+stateoftasmania,State of Tasmania,Government,Australia,1.0,2,2,0,0
+susanade,Sustainable Sanitation Alliance (SuSanA),NGO,Germany,4.0,2,2,0,0
+tanzaniagov,Government of Tanzania,Government,Tanzania,1.0,2,2,0,0
+taxpayersalliance,Taxpayer's Alliance,NGO,UK,4.0,2,2,0,0
+thealliance,Alliance for Child Protection in Humanitarian Action,NGO,IGO,4.0,2,2,0,0
+theccc,Committee on Climate Change,Government,UK,1.0,2,2,0,0
+umweltbundesamtat,Umwelt Bundesamt,Government,Austria,1.0,2,2,0,0
+unaids,UNAIDS,IGO,IGO,3.0,2,2,0,0
+undrr,UN Office for Disaster Risk Reduction,IGO,IGO,3.0,2,2,0,0
+unhcr,UNHCR,IGO,IGO,3.0,2,2,0,0
+vrse,Vetenskapsrådet,Government,Sweden,1.0,2,2,0,0
+westernaustraliahansard,Western Australia Hansard,Legislative Body,Australia,1.0,2,2,0,0
+whoiarc,IARC,IGO,IGO,3.0,2,2,0,0
+younglives,Young Lives Policy Briefs,Think Tank,UK,4.0,2,2,0,0
+aciarau,Australian Centre for International Agricultural Research (ACIAR),Government,Australia,1.0,1,1,0,0
+acodeuganda,Advocates Coalition for Development and Environment,Think Tank,Uganda,4.0,1,1,0,0
+adalovelace,Ada Lovelace Institute,Think Tank,UK,4.0,1,1,0,0
+adviesraadmigratie,Adviesraad Migratie,Government,Netherlands,1.0,1,1,0,0
+aflciousa,American Federation of Labor and Congress of Industrial Organizations (AFL-CIO),Think Tank,USA,4.0,1,1,0,0
+agorae,Agora Energiewende,Think Tank,Germany,4.0,1,1,0,0
+aliuy,Asociación Latinoamericana de Integración,IGO,IGO,3.0,1,1,0,0
+americantelemed,American Telemedicine Association,NGO,USA,4.0,1,1,0,0
+amnesty,Amnesty International,Think Tank,UK,4.0,1,1,0,0
+anrowsau,Australia's National Research Organisation for Women's Safety,NGO,Australia,4.0,1,1,0,0
+apfwldth,"Asia Pacific Forum on Women, Law and Development",NGO,Thailand,4.0,1,1,0,0
+arabplanninginstitute,Arab Planning Institute,Think Tank,Kuwait,4.0,1,1,0,0
+arbetsmarknadsekonomiskaradet,Arbetsmarknadsekonomiska Rådet,Government,Sweden,1.0,1,1,0,0
+arenguseirekeskusee,Arenguseire Keskus,Think Tank,Estonia,4.0,1,1,0,0
+austriancenter,Austrian Economics Center,Think Tank,Austria,4.0,1,1,0,0
+awmf,Arbeitsgemeinschaft der Wissenschaftlichen Medizinischen Fachgesellschaften (AWMF),Government,Germany,1.0,1,1,0,0
+bankofbotswana,Bank of Botswana,Government,Botswana,2.0,1,1,0,0
+bankofkenya,Central Bank of Kenya,Government,Kenya,2.0,1,1,1,0
+bankofkyrgyzstan,National Bank of the Kyrgyz Republic,Government,Kyrgyzstan,2.0,1,1,0,0
+beaconhill,The Beacon Hill Institute,Think Tank,USA,4.0,1,1,0,0
+beuceu,The European Consumer Organisation (BEUC),Think Tank,IGO,4.0,1,1,0,0
+birminghamgovuk,Birmingham City Council,Government,UK,1.0,1,1,0,0
+bmzde,Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ),Government,Germany,1.0,1,1,0,0
+boverket,Boverket,Government,Sweden,1.0,1,1,0,0
+branz,The Building Research Association of New Zealand,Think Tank,New Zealand,4.0,1,1,0,0
+bsphn,Behavioural Science and Public Health Network,Think Tank,UK,4.0,1,1,0,0
+cadebr,Conselho Administrativo de Defesa Econômica,Government,Brazil,1.0,1,1,0,0
+cantonvalaisch,Canton du Valais,Government,Switzerland,1.0,1,1,0,0
+cantonvaudch,État de Vaud,Government,Switzerland,1.0,1,1,0,0
+capricaribbean,Caribbean Policy Research Institute,Think Tank,Jamaica,4.0,1,1,0,0
+carfco,Comité Autónomo de la Regla Fiscal,Government,Colombia,1.0,1,1,0,0
+caricom,Caribbean Community,IGO,IGO,3.0,1,1,0,0
+cddghana,Centre for Democracy & Development,Think Tank,Nigeria,4.0,1,1,0,0
+cedeco,Centro de Estudios sobre Desarrollo Económico,Think Tank,Colombia,4.0,1,1,0,0
+cedit,Centro Economia Digitale,Think Tank,Italy,4.0,1,1,0,0
+ceibal,Fundación Ceibal,Think Tank,Uruguay,4.0,1,1,0,0
+centralbankofbelize,Central Bank of Belize,Government,Belize,2.0,1,1,1,0
+centreforcivilsociety,Centre for Civil Society,Think Tank,India,4.0,1,1,0,0
+centreforwelfarereform,Citizen Network,Think Tank,UK,4.0,1,1,0,0
+centrefutureworkca,Centre for Future Work (Canada),Think Tank,Canada,4.0,1,1,0,0
+cepech,Centre for Energy Policy and Economics,Think Tank,Switzerland,4.0,1,1,0,0
+ceriumca,Centre d'études et de recherches internationales (CÉRIUM),Think Tank,Canada,4.0,1,1,0,0
+cfekorea,Centre for Free Enterprise,Think Tank,South Korea,4.0,1,1,0,0
+cgeebr,Centro de Gestão e Estudos Estratégicos,Government,Brazil,1.0,1,1,0,0
+cicerono,CICERO Senter for Klimaforskning,Think Tank,Norway,4.0,1,1,0,0
+cieplanchile,Corporación de Estudios para Latinoamérica,Think Tank,Chile,4.0,1,1,0,0
+cineporgco,Centro de Investigación y Educación Popular,Think Tank,Colombia,4.0,1,1,0,0
+cipeus,Center for International Private Enterprise,Think Tank,USA,4.0,1,1,0,0
+cityofamsterdamn,Gemeente Amsterdam,Government,Netherlands,1.0,1,1,0,0
+cityofbergenno,Bergen kommune,Government,Norway,1.0,1,1,0,0
+cityofbolognait,Comune di Bologna,Government,Italy,1.0,1,1,0,0
+cityofclujnapocaro,Primăria Municipiului Cluj-Napoca,Government,Romania,1.0,1,1,0,0
+cityofcopenhagen,City of Copenhagen,Government,Denmark,1.0,1,1,0,0
+cityofdenver,City of Denver,Government,USA,1.0,1,1,0,0
+cityofghentbe,Stad Gent,Government,Belgium,1.0,1,1,0,0
+cityofmelbourne,City of Melbourne,Government,Australia,1.0,1,1,0,0
+cityofnashville,City of Nashville,Government,USA,1.0,1,1,0,0
+cityofvantaafi,Vantaan kaupunki,Government,Finland,1.0,1,1,0,0
+civitano,Civita,Think Tank,Norway,4.0,1,1,0,0
+cladve,Centro Latinoamericano de Administración para el Desarrollo (CLAD),IGO,IGO,3.0,1,1,0,0
+climatexuk,ClimateXChange,Government,UK,1.0,1,1,0,0
+clubofrome,Club of Rome,NGO,Switzerland,4.0,1,1,0,0
+comiteethiquecnrsfr,Comité d’éthique du CNRS,Government,France,1.0,1,1,0,0
+commoncauseusa,Common Cause,NGO,USA,4.0,1,1,0,0
+conassbr,CONASS,Government,Brazil,1.0,1,1,0,0
+concytecpe,"Consejo Nacional de Ciencia, Tecnología e Innovación Tecnológica",Government,Peru,1.0,1,1,0,0
+connlegresearch,Connecticut Office of Legislative Research,Government,USA,1.0,1,1,0,0
+cpprindia,Centre for Public Policy Research,Think Tank,India,4.0,1,1,0,0
+cruie,An Coimisiúin um Rialáil Fóntais,Government,Ireland,1.0,1,1,0,0
+csba,Center for Strategic and Budgetary Assessments,Think Tank,USA,4.0,1,1,0,0
+cteruk,Commission for Tertiary Education and Research (Medr),Government,UK,1.0,1,1,0,0
+datainnovation,Center for Data Innovation,Think Tank,USA,4.0,1,1,0,0
+datasociety,Data & Society,Think Tank,USA,4.0,1,1,0,0
+dcafch,Geneva Centre for Security Sector Governance,Think Tank,IGO,4.0,1,1,0,0
+delmossweden,Delmos,Government,Sweden,1.0,1,1,0,0
+demosusa,Demos - USA,Think Tank,USA,4.0,1,1,0,0
 deptjusticeie,An Roinn Dlí agus Cirt,Government,Ireland,1.0,1,1,0,0
-econpoleurope,EconPol Europe,Think Tank,Germany,4.0,1,1,0,0
-edulinksusa,EduLinks,Government,USA,1.0,1,1,0,0
-efide,Experten Kommission Forschung und Innovation (EFI),Government,Germany,1.0,1,1,0,0
-employamerica,Employ America,Think Tank,USA,4.0,1,1,0,0
-epaireland,Irish Environmental Protection Agency,Government,Ireland,1.0,1,1,0,0
-euinvestbank,European Investment Bank,Government,EU,1.0,1,1,0,0
-fafono,Fafo,Think Tank,Norway,4.0,1,1,0,0
-federalpublicservicesbe,Belgian Federal Public Services,Government,Belgium,1.0,1,1,0,0
-fedesarrollo,Fedesarrollo,Think Tank,Colombia,4.0,1,1,0,0
-fgvbr,Fundação Getulio Vargas,Think Tank,Brazil,4.0,1,1,0,0
-fiscalpolicycouncilsweden,Finanspolitiska Rådet,Government,Sweden,1.0,1,1,0,0
-forsakringskassanse,Försäkringskassan,Government,Sweden,1.0,1,1,0,0
-fraserinstitute,Fraser Institute,Think Tank,Canada,4.0,1,1,0,0
-fsiisusa,Freeman Spogli Institute for International Studies (FSI),Think Tank,USA,4.0,1,1,0,0
-fundacionalternativas,Fundación Alternativas,Think Tank,Spain,4.0,1,1,0,0
-globalrelationsforum,Global Relations Forum,Think Tank,Turkey,4.0,1,1,0,0
-govdeptsbrazil,Government of Brazil,Government,Brazil,1.0,1,1,0,0
-govdeptsjapan,Government of Japan,Government,Japan,1.0,1,1,0,0
-governmentofczech,Government of the Czech Republic,Government,Czech Republic,1.0,1,1,0,0
+dianz,Department of Internal Affairs,Government,New Zealand,1.0,1,1,0,0
+dlprogorg,Developmental Leadership Program,Think Tank,UK,4.0,1,1,0,0
+docresearch,DOC Research Institute,Think Tank,Germany,4.0,1,1,0,0
+eaaqa,Education Above All,NGO,Qatar,4.0,1,1,0,0
+ecdc,European Centre for Disease Prevention and Control,IGO,EU,3.0,1,1,0,0
+economicinnovationgroup,Economic Innovation Group,Think Tank,USA,4.0,1,1,0,0
+ecseccuk,Eastern Cape Socioeconomic Consultative Council (ECSECC),Think Tank,UK,4.0,1,1,0,0
+efstgit,EUI Florence School of Transnational Governance,Think Tank,Italy,4.0,1,1,0,0
+egmont,Egmont Institute,Think Tank,Belgium,4.0,1,1,0,0
+emcdda,EMCDDA,IGO,EU,3.0,1,1,0,0
+envirodefence,Environmental Defence,NGO,Canada,4.0,1,1,0,0
+etucorg,European Trade Union Confederation,NGO,Belgium,4.0,1,1,0,0
+europeanassociationofurology,European Association of Urology,NGO,Netherlands,4.0,1,1,0,0
+europeum,Europeum,Think Tank,Czech Republic,4.0,1,1,0,0
+fabiansociety,The Fabian Society,Think Tank,UK,4.0,1,1,0,0
+ffhcbr,Fundação Fernando Henrique Cardoso,Think Tank,Brazil,4.0,1,1,0,0
+foodgovuk,Food Standards Agency,Government,UK,1.0,1,1,0,0
+forestagencysweden,Skogsstyrelsen,Government,Sweden,1.0,1,1,0,0
+fortesweden,FORTE,Government,Sweden,1.0,1,1,0,0
+fp21usa,fp21,Think Tank,USA,4.0,1,1,0,0
+fpri,Foreign Policy Research Institute,Think Tank,USA,4.0,1,1,0,0
+fraserofallander,Fraser of Allander Institute,Think Tank,UK,4.0,1,1,0,0
+freemarketfoundationsa,Free Market Foundation,NGO,South Africa,4.0,1,1,0,0
+friendsofeurope,Friends of Europe,Think Tank,Belgium,4.0,1,1,0,0
+ftiafi,Väylävirasto,Government,Finland,1.0,1,1,0,0
+futureeconomyscot,Future Economy Scotland,Think Tank,UK,4.0,1,1,0,0
+fwsus,U.S. Fish & Wildlife Service (USFWS),Government,USA,1.0,1,1,0,0
+gaisce,Gaisce: The President's National Award,Government,Ireland,1.0,1,1,0,0
+gcoec,The Global Commission on the Economy and Climate,IGO,IGO,3.0,1,1,1,0
+gcpeausa,Global Coalition to Protect Education from Attack,NGO,USA,4.0,1,1,0,0
+geologicalsurveyusa,United States Geological Survey,Government,USA,1.0,1,1,0,0
+geosurveysweden,Sveriges geologiska undersökning,Government,Sweden,1.0,1,1,0,0
+gezondheidsraad,Gezondheidsraad,Government,Netherlands,1.0,1,1,0,0
+gggikr,Global Green Growth Institute (GGGI),IGO,South Korea,3.0,1,1,0,0
+globsec,GLOBSEC,Think Tank,Slovakia,4.0,1,1,0,0
+governmentofbhutan,Government of Bhutan,Government,Bhutan,1.0,1,1,0,0
+governmentofcameroon,Government of Cameroon,Government,Cameroon,1.0,1,1,0,0
+governmentofghana,Government of Ghana,Government,Ghana,1.0,1,1,0,0
+governmentofhungary,Government of Hungary,Government,Hungary,1.0,1,1,0,0
+governmentofisrael,Government of Israel,Government,Israel,1.0,1,1,0,0
+governmentofjordan,Government of Jordan,Government,Jordan,1.0,1,1,0,0
+governmentoflithuania,Government of Lithuania,Government,Lithuania,1.0,1,1,0,0
 governmentofmyanmar,Government of Myanmar,Government,Myanmar,1.0,1,1,0,0
-governmentofparaguay,Government of Paraguay,Government,Paraguay,1.0,1,1,0,0
-governmentofperu,Government of Peru,Government,Peru,1.0,1,1,0,0
-governmentofslovakia,Government of the Slovak Republic,Government,Slovakia,1.0,1,1,0,0
-governmentofsouthafrica,Government of South Africa,Government,South Africa,1.0,1,1,0,0
-govuk,The UK Government,Government,UK,1.0,1,1,0,0
-hkmonetaryauthority,Hong Kong Monetary Authority,Government,China,2.0,1,1,0,0
-idbinvest,IDB Invest,IGO,IGO,3.0,1,1,0,0
-iea,Institute of Economic Affairs,Think Tank,UK,4.0,1,1,0,0
-ifad,International Fund for Agricultural Development,IGO,IGO,3.0,1,1,0,0
+governmentofnamibia,Government of Namibia,Government,Namibia,1.0,1,1,0,0
+governmentofpapuanewguinea,Government of Papua New Guinea,Government,Papua New Guinea,1.0,1,1,0,0
+governmentofsomalia,Government of Somalia,Government,Somalia,1.0,1,1,0,0
+governmentofsudan,Government of Sudan,Government,Sudan,1.0,1,1,0,0
+governmentoftrinidadandtobago,Government of Trinidad and Tobago,Government,Trinidad and Tobago,1.0,1,1,0,0
+gpiupdates,Global Policy Institute – Policy Analysis for a Changing World,Think Tank,UK,4.0,1,1,0,0
+granthaminstituteimperial,Grantham Institute – Climate Change and the Environment (Imperial College London),Think Tank,UK,4.0,1,1,0,0
+greatermanchestergovuk,Greater Manchester Combined Authority,Government,UK,1.0,1,1,0,0
+greenalliance,Green Alliance,Think Tank,UK,4.0,1,1,0,0
+hceres,Hcéres,Government,France,1.0,1,1,0,0
+healthnz,New Zealand Ministry of Health,Government,New Zealand,1.0,1,1,0,0
+heseltineinst,Heseltine Institute,Think Tank,UK,4.0,1,1,0,0
+hsrcza,Human Sciences Research Council (HSRC),Think Tank,South Africa,4.0,1,1,0,0
+hssde,Hanns-Seidel-Stiftung (HSS),Think Tank,Germany,4.0,1,1,0,0
+hyfafoundationuk,Hyfa Foundation,NGO,UK,4.0,1,1,0,0
+iatporg,IATP,Think Tank,USA,4.0,1,1,0,0
+ibsestonia,Balti Uuringute Instituut,Think Tank,Estonia,4.0,1,1,0,0
+icct,The International Council of Clean Transportation,Think Tank,USA,4.0,1,1,0,0
+iccterrorism,International Centre for Counter-Terrorism (ICCT),Think Tank,Netherlands,4.0,1,1,0,0
+icmpdorg,International Centre for Migration Policy Development,Think Tank,Austria,4.0,1,1,0,0
+icstudiesuk,Institute for Community Studies,Think Tank,UK,4.0,1,1,0,0
+idsa,Manohar Parrikar Institute for Defence Studies and Analyses,Think Tank,India,4.0,1,1,0,0
+idwfch,International Domestic Workers Federation,NGO,Switzerland,4.0,1,1,0,0
+ierusa,Institute for Energy Research,Think Tank,USA,4.0,1,1,0,0
+iesbe,Institute for European Studies,Think Tank,Belgium,4.0,1,1,0,0
+ifans,Institute of Foreign Affairs and National Security,Think Tank,South Korea,4.0,1,1,0,0
+iipsorg,Nakasone Peace Institute,Think Tank,Japan,4.0,1,1,0,0
+ilcuk,International Longevity Centre,Think Tank,UK,4.0,1,1,0,0
+imani,IMANI,Think Tank,Ghana,4.0,1,1,0,0
+impactinitiatives,Impact Initiatives,Think Tank,Switzerland,4.0,1,1,0,0
+inaspuk,International Network for Advancing Science and Policy,NGO,UK,4.0,1,1,0,0
+informedfuturesnz,Koi Tū,Think Tank,New Zealand,4.0,1,1,0,0
+inrsfr,Institut national de recherche et de sécurité,Think Tank,France,4.0,1,1,0,0
+inspq_canada,Institut national de santé publique du Québec,Government,Canada,1.0,1,1,0,0
+institutps,Institut pro politiku a společnost,Think Tank,Czech Republic,4.0,1,1,0,0
+intergenerationalfoundation,Intergenerational Foundation,Think Tank,UK,4.0,1,1,0,0
+investingwomenau,Investing in Women,Think Tank,Australia,4.0,1,1,0,0
 ioech,International Organization of Employers,NGO,Switzerland,4.0,1,1,0,0
-iseakes,iseak,Think Tank,Spain,4.0,1,1,0,0
-kansascityfed,Federal Reserve Bank of Kansas City,Government,USA,2.0,1,1,1,0
-kiccekr,Korea Institute of Child Care and Education,Think Tank,South Korea,4.0,1,1,0,0
-klikr,Korea Labour Institute,Think Tank,South Korea,4.0,1,1,0,0
-konradadenauerstiftung,Konrad Adenauer Stiftung (KAS),Think Tank,Germany,4.0,1,1,0,0
-lsecase,Centre for Analysis of Social Exclusion,Think Tank,UK,4.0,1,1,0,0
-mathematicaus,Mathematica,NGO,USA,4.0,1,1,0,0
-mentalhealthfoundation,Mental Health Foundation,NGO,UK,4.0,1,1,0,0
-mercatus,Mercatus Center,Think Tank,USA,4.0,1,1,0,0
-minneapolisfed,Federal Reserve Bank of Minneapolis,Government,USA,2.0,1,1,0,0
-mmfusa,Milbank Memorial Fund,Think Tank,USA,4.0,1,1,0,0
-ngipsjp,National Graduate Institute for Policy Studies (GRIPS),Think Tank,Japan,4.0,1,1,0,0
-nifuno,"Nordisk institutt for studier av innovasjon, forskning og utdanning (NIFU)",Think Tank,Norway,4.0,1,1,0,0
-nupi,Norweigan Institute of International Affairs,Think Tank,Norway,4.0,1,1,0,0
-nycgov,City of New York,Government,USA,1.0,1,1,0,0
-odi,Overseas Development Institute (ODI),Think Tank,UK,4.0,1,1,0,0
-opregovus,OPRE,Government,USA,1.0,1,1,0,0
-parliamentofnetherlands,Staten-Generaal,Legislative Body,Netherlands,1.0,1,1,0,0
-parliamentofswitzerland,Federal Assembly,Legislative Body,Switzerland,1.0,1,1,0,0
-productivitynz,New Zealand Productivity Commission,Government,New Zealand,1.0,1,1,0,0
-provinceofbc,Province of British Columbia,Government,Canada,1.0,1,1,0,0
-riksdag,Sveriges Riksdag,Legislative Body,Sweden,1.0,1,1,0,0
-sachverstandigenrat,Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung,Government,Germany,1.0,1,1,0,0
-scpnl,Sociaal en Cultureel Planbureau,Government,Netherlands,1.0,1,1,0,0
-seoamsterecon,SEO Amsterdam Economics,Think Tank,Netherlands,4.0,1,1,0,0
-ssbno,Statistisk sentralbyrå,Government,Norway,1.0,1,1,0,0
-stateofkentucky,State of Kentucky,Government,USA,1.0,1,1,0,0
-stateofmontana,State of Montana,Government,USA,1.0,1,1,0,0
-stateofmurcia,Comunidad Autónoma de la Región de Murcia,Government,Spain,1.0,1,1,0,0
-stateofnevada,State of Nevada,Government,USA,1.0,1,1,0,0
-stateofoklahoma,State of Oklahoma,Government,USA,1.0,1,1,0,0
-stateofvalencia,Generalitat Valenciana,Government,Spain,1.0,1,1,0,0
-stateofvictoria,State of Victoria,Government,Australia,1.0,1,1,0,0
-stateofvirginia,Commonwealth of Virginia,Government,USA,1.0,1,1,0,0
-taxpolicycenter,Tax Policy Center,Think Tank,USA,4.0,1,1,0,0
-tcspsiil,Taub Center for Social Policy Studies in Israel,Think Tank,Israel,4.0,1,1,0,0
-unitednations,United Nations,IGO,IGO,3.0,1,1,0,0
-uvmdk,Danish Ministry of Children and Education,Government,Denmark,1.0,1,1,0,0
-vivedk,Det Nationale Forsknings - og Analysecenter for Velfærd,Government,Denmark,1.0,1,1,0,0
-voxdev,VoxDev,Think Tank,UK,4.0,1,1,0,0
-voxeu,VoxEU,Think Tank,UK,4.0,1,1,0,0
-vrse,Vetenskapsrådet,Government,Sweden,1.0,1,1,0,0
-who,World Health Organization,IGO,IGO,3.0,1,1,0,0
-wifoaustria,Österreichisches Institut für Wirtschaftsforschung,Think Tank,Austria,4.0,1,1,0,0
-worldfood,World Food Programme,IGO,IGO,3.0,1,1,0,0
+ipiech,International Panel on the Information Environment,Think Tank,Switzerland,4.0,1,1,0,0
+ipssaddis,Institute for Peace and Security Studies,Think Tank,Ethiopia,4.0,1,1,0,0
+ipunion,Inter-Parliamentary Union,IGO,IGO,3.0,1,1,0,0
+ircwash,IRC,Think Tank,Netherlands,4.0,1,1,0,0
+irena,International Renewable Energy Agency,IGO,IGO,3.0,1,1,0,0
+irsstca,Institut de Recherche Robert-Sauvé en Santé et en Sécurité du Travail,Think Tank,Canada,4.0,1,1,0,0
+itfglobaluk,International Transport Workers' Federation,NGO,UK,4.0,1,1,0,0
+itucatg,International Trade Union Confederation - Africa,NGO,Togo,4.0,1,1,0,0
+jamesmadison,The James Madison Institute,Think Tank,USA,4.0,1,1,0,0
+jicajp,Japan International Cooperation Agency (JICA),Government,Japan,1.0,1,1,0,0
+jointcenter,Joint Center for Political and Economic Studies,Think Tank,USA,4.0,1,1,0,0
+keabe,KEA,Think Tank,Belgium,4.0,1,1,0,0
+kicjkr,Korean Institute of Criminology and Justice,Think Tank,South Korea,4.0,1,1,0,0
+kingsfund,King's Fund,Think Tank,UK,4.0,1,1,0,0
+knesset_ric,Knesset Research and Information Center,Legislative Body,Israel,1.0,1,1,0,0
+kuntaliittofi,Kuntaliitto,Think Tank,Finland,4.0,1,1,0,0
+landloweraustriaat,Land Niederösterreich,Government,Austria,1.0,1,1,0,0
+landsalzburgat,Land Salzburg,Government,Austria,1.0,1,1,0,0
+landtyrolat,Land Tirol,Government,Austria,1.0,1,1,0,0
+landvorarlbergat,Land Vorarlberg,Government,Austria,1.0,1,1,0,0
+lawcommission,Law Commission,Legislative Body,UK,1.0,1,1,0,0
+learningandworkinstitute,Learning and Work Institute,Think Tank,UK,4.0,1,1,0,0
+lfdafr,"La Fondation droit animal, éthique et sciences",Think Tank,France,4.0,1,1,0,0
+lowninstitute,Lown Institute,Think Tank,USA,4.0,1,1,0,0
+merics,Mercator Institute for China Studies (MERICS),Think Tank,Germany,4.0,1,1,0,0
+middleeastinstitute,Middle East Institute (MEI),Think Tank,USA,4.0,1,1,0,0
+minnlegresearch,Minnesota House Research Department,Legislative Body,USA,1.0,1,1,0,0
+mitchellinstitute,Australian Health Policy Collaboration (AHPC),Think Tank,Australia,4.0,1,1,0,0
+moreforskingno,Møreforsking,Think Tank,Norway,4.0,1,1,0,0
+myndighetenforarbetsmiljokunskap,Myndigheten för arbetsmiljökunskap,Government,Sweden,1.0,1,1,0,0
+nacousa,National Association of Counties (NACo),Government,USA,1.0,1,1,0,0
+newcityinitiative,Independent Investment Management Initiative (IIMI),Think Tank,UK,4.0,1,1,0,0
+nhsenglandtrusts,NHS Trusts,Government,UK,1.0,1,1,0,0
+niassemblyraise,Northern Ireland Assembly Research and Information Service,Government,UK,1.0,1,1,0,0
+nigtkr,국가녹색기술연구소 (NIGT),Think Tank,South Korea,4.0,1,1,0,0
+nijzslovenia,NIJZ,Think Tank,Slovenia,4.0,1,1,0,0
+nistep,National Institute of Science and Technology Policy (NISTEP),Think Tank,Japan,4.0,1,1,0,0
+novanorway,NOVA,Think Tank,Norway,4.0,1,1,0,0
+npc,New Philanthropy Capital,Think Tank,UK,4.0,1,1,0,0
+nz_ministryofeducation,Ministry of Education,Government,New Zealand,1.0,1,1,0,0
+nzcernz,New Zealand Council for Educational Research,NGO,New Zealand,4.0,1,1,0,0
+officialnesg,Nigerian Economic Summit Group,Think Tank,Nigeria,4.0,1,1,0,0
+oieint,World Organization for Animal Health,IGO,IGO,3.0,1,1,0,0
+okpolicy,Oklahoma Policy Institute,Think Tank,USA,4.0,1,1,0,0
+opportunityinstitute,Economic Opportunity Institute,Think Tank,USA,4.0,1,1,0,0
+orcnz,Otago Regional Council,Government,New Zealand,1.0,1,1,0,0
+osiptel,Organismo Supervisor de Inversión Privada en Telecomunicaciones,Government,Peru,1.0,1,1,0,0
+pacificinstitut,Pacific Institute,Think Tank,USA,4.0,1,1,0,0
+parliamentofaustralia,Parliament of Australia - Library,Legislative Body,Australia,1.0,1,1,0,0
+parliamentofitaly,Parlamento Italiano,Legislative Body,Italy,1.0,1,1,0,0
+parliamentoflatvia,Saeima,Legislative Body,Latvia,1.0,1,1,0,0
+pccusa,Primary Care Collaborative (PCC),Think Tank,USA,4.0,1,1,0,0
+phccnz,Public Health Communication Centre (PHCC),Think Tank,New Zealand,4.0,1,1,0,0
+phlcouncil,Philadelphia City Council,Government,USA,1.0,1,1,0,0
+pismpl,Polski Instytut Spraw Międzynarodowych,Think Tank,Poland,4.0,1,1,0,0
+planinternationaluk,Plan International,NGO,UK,4.0,1,1,0,0
+planthealthcentrescotland,Plant Health Centre,Government,UK,1.0,1,1,0,0
+pngnri,PNG National Research Institute,Think Tank,Papua New Guinea,4.0,1,1,0,0
+policingproject,Policing Project,Think Tank,USA,4.0,1,1,0,0
+politeia,Politeia,Think Tank,UK,4.0,1,1,0,0
+populationeurope,Population Europe,Think Tank,Germany,4.0,1,1,0,0
+prifde,Leibniz-Institut für Friedens- und Konfliktforschung (PRIF),Think Tank,Germany,4.0,1,1,0,0
+primarynz,New Zealand Ministry for Primary Industries,Government,New Zealand,1.0,1,1,0,0
+prosperau,Prosper,Think Tank,Australia,4.0,1,1,0,0
+prucomm,PRUComm,Think Tank,UK,4.0,1,1,0,0
+publichealthscotland,Public Health Scotland,Government,UK,1.0,1,1,0,0
+publichealthwales,Public Health Wales (Iechyd Cyhoeddus Cymru),Government,UK,1.0,1,1,0,0
+pwcglobal,PwC Global,Think Tank,UK,4.0,1,1,0,0
+qmcucdk,"Queen Mary's Center, University of Copenhagen",Think Tank,Denmark,4.0,1,1,0,0
+queenslandparliament,Parliament of Queensland Hansard,Legislative Body,Australia,1.0,1,1,0,0
+ranzcognz,The Royal Australian and New Zealand College of Obstetricians and Gynaecologists (RANZCOG),Government,New Zealand,1.0,1,1,0,0
+rathenau,Rathenau Instituut,Think Tank,Netherlands,4.0,1,1,0,0
+reform,Re:State,Think Tank,UK,4.0,1,1,0,0
+regioncretegr,Region of Crete,Government,Greece,1.0,1,1,0,0
+regiongavleborgse,Region Gävleborg,Government,Sweden,1.0,1,1,0,0
+regionhallandse,Region Halland,Government,Sweden,1.0,1,1,0,0
+regionorebrolanse,Region Örebro län,Government,Sweden,1.0,1,1,0,0
+regionstockholmse,Region Stockholm,Government,Sweden,1.0,1,1,0,0
+resultsforamerica,Results for America,Think Tank,USA,4.0,1,1,0,0
+riksrevisjonen,Riksrevisjonen,Government,Norway,1.0,1,1,0,0
+rsaireland,Road Safety Authority,Government,Ireland,1.0,1,1,0,0
+runnymede,Runnymede Trust,Think Tank,UK,4.0,1,1,0,0
+sefariscot,"Scottish Environment, Food and Agriculture Research Institutes",Government,UK,1.0,1,1,0,0
+senatpl,"Biuro Analiz, Dokumentacji i Korespondencji",Legislative Body,Poland,1.0,1,1,0,0
+sevenpillars,Seven Pillars Institute,Think Tank,USA,4.0,1,1,0,0
+sgies,Secretaría General Iberoamericana,IGO,IGO,3.0,1,1,0,0
+sianz,Social Investment Agency,Government,New Zealand,1.0,1,1,0,0
+sintefno,SINTEF,Think Tank,Norway,4.0,1,1,0,0
+siwiorg,SIWI,Think Tank,Sweden,4.0,1,1,0,0
+skillnetireland,Skillnet Ireland,Government,Ireland,1.0,1,1,0,0
+stadtleipzigde,Stadt Leipzig,Government,Germany,1.0,1,1,0,0
+stateofcastillamancha,Junta de Comunidades de Castilla-La Mancha,Government,Spain,1.0,1,1,0,0
+stateofextremadura,Junta de Extremadura,Government,Spain,1.0,1,1,0,0
+stateofgalicia,Xunta de Galicia,Government,Spain,1.0,1,1,0,0
+stateofhamburg,Senat der Freien und Hansestadt Hamburg,Government,Germany,1.0,1,1,0,0
+stateofjaliscomx,Government of Jalisco,Government,Mexico,1.0,1,1,0,0
+stateoflowersaxonyde,Landesregierung Niedersachsen,Government,Germany,1.0,1,1,0,0
+stateofmecklenburg,Landesregierung Mecklenburg-Vorpommern,Government,Germany,1.0,1,1,0,0
+stateofschleswig,Landesregierung Schleswig-Holstein,Government,Germany,1.0,1,1,0,0
+stateofthuringen,Thüringer Landesregierung,Government,Germany,1.0,1,1,0,0
+statsnz,Stats NZ,Government,New Zealand,1.0,1,1,0,0
+stifterverbandde,Stifterverband für die Deutsche Wissenschaft,Think Tank,Germany,4.0,1,1,0,0
+stimsoncenter,Stimson Center,Think Tank,USA,4.0,1,1,0,0
+strategisentutkimuksenneuvosto,Strategisen tutkimuksen neuvosto,Government,Finland,1.0,1,1,0,0
+sundhedsstyrelsen,Sundhedsstyrelsen,Government,Denmark,1.0,1,1,0,0
+surgeongeneral,Office of the Surgeon General,Government,USA,1.0,1,1,0,0
+tabde,Büro für Technikfolgen-Abschätzung beim Deutschen Bundestag (TAB),Government,Germany,1.0,1,1,0,0
+tandvardsse,Tandvårds- och läkemedelsförmånsverket (TLV),Government,Sweden,1.0,1,1,0,0
+tekawamataaho,Te Kawa Mataaho,Government,New Zealand,1.0,1,1,0,0
+tellusinstitute,Tellus Insitute,Think Tank,USA,4.0,1,1,0,0
+tmgde,TMG Think Tank for Sustainability,Think Tank,Germany,4.0,1,1,0,0
+traae,TRENDS Research & Advisory,Think Tank,United Arab Emirates,4.0,1,1,0,0
+trafa,Trafikanalys,Government,Sweden,1.0,1,1,0,0
+trafficuk,Traffic,NGO,UK,4.0,1,1,0,0
+transparencyinternationaluk,Transparency International UK,Think Tank,UK,4.0,1,1,0,0
+tusla,Tusla,Government,Ireland,1.0,1,1,0,0
+ufmdk,Danish Ministry of Education and Research,Government,Denmark,1.0,1,1,0,0
+uguch,UNI Global Union,NGO,Switzerland,4.0,1,1,0,0
+uimdk,Danish Ministry of Immigration and Integration,Government,Denmark,1.0,1,1,0,0
+unepccc,UNEP Copenhagen Climate Centre,Think Tank,Denmark,4.0,1,1,0,0
+unescoplanipolis,Planipolis,IGO,IGO,3.0,1,1,0,0
+unidir,United Nations Institute for Disarmament Research,Think Tank,IGO,4.0,1,1,0,0
+unodc,United Nations Office on Drugs and Crime,IGO,IGO,3.0,1,1,0,0
+unrluk,University of Nottingham Rights Lab,Think Tank,UK,4.0,1,1,0,0
+unucpr,UNU Centre for Policy Research (UNU-CPR),IGO,IGO,3.0,1,1,0,0
+unuiigh,UNU International Institute for Global Health (UNU-IIGH),IGO,IGO,3.0,1,1,0,0
+unwater,UN-Water,IGO,IGO,3.0,1,1,0,0
+usaid,USAID,Government,USA,1.0,1,1,0,0
+vardanalys,Myndigheten för vård- och omsorgsanalys,Government,Sweden,1.0,1,1,0,0
+vifindia,Vivekananda International Foundation,Think Tank,India,4.0,1,1,0,0
+vinnovase,Vinnova,Government,Sweden,1.0,1,1,0,0
+vlfau,Victoria Law Foundation (VLF),NGO,Australia,4.0,1,1,0,0
+waikatoregionnz,Waikato Regional Council,Government,New Zealand,1.0,1,1,0,0
+washingtoninstitute,The Washington Institute,Think Tank,USA,4.0,1,1,0,0
+wellcometrust,Wellcome Trust,Think Tank,UK,4.0,1,1,0,0
+wellesleyinstitute,Wellesley Institute,Think Tank,Canada,4.0,1,1,0,0
+wiegouk,Women in Informal Employment: Globalizing and Organizing,NGO,UK,4.0,1,1,0,0
+wishqa,World Innovation Summit for Health (WISH),Think Tank,Qatar,4.0,1,1,0,0
+woahfr,World Organisation for Animal Health,IGO,France,3.0,1,1,0,0
+womensbudgetgroup,Women's Budget Group,Think Tank,UK,4.0,1,1,0,0
+workfoundation,Work Foundation,Think Tank,UK,4.0,1,1,0,0
+zpunkte,Z punkt,NGO,Germany,4.0,1,1,0,0

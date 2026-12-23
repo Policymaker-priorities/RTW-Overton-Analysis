@@ -21,7 +21,10 @@
   - The LLM coding (llm_* variables) only covers the papers coded so far
     (195 coded, 161 from the abstract). Everything else is missing.
   - Policy-citation variables are missing for the 38 papers with no DOI
-    (these could not be queried in Overton).
+    (these could not be queried in Overton). Citations are counted at four
+    nested tiers (policy_cites_t1 ... t4 = policy_cites): see DATA_DICTIONARY.md.
+  - Don't open and re-save the release CSVs in Excel: it rewrites dates and
+    TRUE/FALSE values. (This file accepts both formats, but other code may not.)
 
   Paths are relative to the data folder. Set $overton_data before running
   if your copy lives elsewhere.
@@ -115,7 +118,8 @@ isid openalex_id
 * handle both.
 foreach pair in "llm_cat_predicts_effects_with_models llm_cat_predicts_effects" ///
                 "llm_cat_impacts_on_specific_groups llm_cat_specific_groups"    ///
-                "multidisciplinary_beyond_econ_business multidisc_beyond_econ" {
+                "multidisciplinary_beyond_econ_business multidisc_beyond_econ"  ///
+                "policy_cites_government_legislature policy_cites_gov_leg_jud" {
     tokenize `pair'
     local tr = substr("`1'", 1, 32)
     capture confirm variable `tr', exact
@@ -158,7 +162,8 @@ order in_sample100, after(journal_key)
 
 
 *------------------------------------------------------------------------------
-* 3b. TRUE/FALSE -> 0/1 (blank -> missing)
+* 3b. True/False -> 0/1 (blank -> missing). The pipeline writes True/False;
+*     a copy re-saved in Excel has TRUE/FALSE, so compare in upper case.
 *------------------------------------------------------------------------------
 label define yesno 0 "No" 1 "Yes"
 
@@ -172,7 +177,8 @@ local tf is_paratext is_retracted has_abstract abstract_mentions_jel is_oa   ///
     llm_is_review llm_is_empirical llm_causal_design llm_policy_evaluation   ///
     multidisciplinary multidisc_beyond_econ any_author_outside_econ_business ///
     llm_jel_overlaps_author llm_jel_primary_major_in_author                  ///
-    overton_queried policy_cited_any
+    overton_queried policy_cited_any                                         ///
+    policy_cited_t1 policy_cited_t2 policy_cited_t3 policy_cited_t4
 
 foreach v of local tf {
     capture confirm string variable `v'
@@ -180,9 +186,9 @@ foreach v of local tf {
         assert missing(`v')
         continue
     }
-    assert inlist(`v', "TRUE", "FALSE", "")
+    assert inlist(upper(`v'), "TRUE", "FALSE", "")
     local lab : variable label `v'
-    gen byte temp = cond(`v' == "TRUE", 1, cond(`v' == "FALSE", 0, .))
+    gen byte temp = cond(upper(`v') == "TRUE", 1, cond(upper(`v') == "FALSE", 0, .))
     order temp, after(`v')
     drop `v'
     rename temp `v'
@@ -261,10 +267,11 @@ label variable primary_topic_id "OpenAlex primary topic"
 
 
 *------------------------------------------------------------------------------
-* 3d. Dates (DD/MM/YYYY in the CSV)
+* 3d. Dates: YYYY-MM-DD from the pipeline (DD/MM/YYYY if re-saved in Excel)
 *------------------------------------------------------------------------------
 foreach v in publication_date harvest_date {
-    gen temp = date(`v', "DMY")
+    gen temp = date(`v', "YMD")
+    replace temp = date(`v', "DMY") if missing(temp) & `v' != ""
     assert !missing(temp) if `v' != ""
     format temp %td
     order temp, after(`v')
@@ -281,18 +288,29 @@ assert missing(policy_cites) == (doi == "")
 assert inrange(publication_year, 2016, 2025)
 
 assert policy_cited_any == (policy_cites > 0)                 if !missing(policy_cites)
-assert policy_cites_all == policy_cites + policy_cites_excluded if !missing(policy_cites)
+
+* Tiers: nested, t4 = total, each indicator matches its count
+assert policy_cites == policy_cites_t4                        if !missing(policy_cites)
+assert policy_cites_t1 <= policy_cites_t2 & policy_cites_t2 <= policy_cites_t3 ///
+    & policy_cites_t3 <= policy_cites_t4                      if !missing(policy_cites)
+forvalues t = 1/4 {
+    assert policy_cited_t`t' == (policy_cites_t`t' > 0)       if !missing(policy_cites)
+}
+
+* Entry-tier and region splits each sum to the total; tier 1 splits by type
+assert policy_cites == policy_cites_gov_leg_jud + policy_cites_central_bank  ///
+    + policy_cites_igo + policy_cites_think_tank_ngo          if !missing(policy_cites)
 assert policy_cites == policy_cites_us + policy_cites_europe                 ///
     + policy_cites_international + policy_cites_other_region  if !missing(policy_cites)
+assert policy_cites_t1 == policy_cites_gov_leg_jud            if !missing(policy_cites)
+assert policy_cites_t1 == policy_cites_government + policy_cites_legislative ///
+    + policy_cites_judicial                                   if !missing(policy_cites)
+
 assert policy_years_to_first_cite == policy_first_cite_year - publication_year ///
     if !missing(policy_first_cite_year)
 
-* Known gaps (true in the current release; reported, not enforced):
-*  - 68 papers have 1-2 citations not assigned to any organisation type
-*  - 32 cited papers have no first-citation year (citing documents undated)
-count if !missing(policy_cites) & policy_cites != policy_cites_government    ///
-    + policy_cites_igo + policy_cites_legislative + policy_cites_think_tank_ngo
-di as text "Papers whose by-type citations do not sum to the total: " r(N)
+* Known gap (reported, not enforced): 32 cited papers have no first-citation
+* year because their citing documents are undated
 count if policy_cites > 0 & !missing(policy_cites) & missing(policy_first_cite_year)
 di as text "Cited papers with no first-citation year: " r(N)
 
@@ -315,15 +333,15 @@ order policy_cited_prepub, after(policy_years_to_first_cite)
 *     Standardised (mean 0, SD 1 over non-missing) and ln(1 + x) for counts.
 *     ln(1 + x) keeps papers with zero citations, which plain ln() would drop.
 *------------------------------------------------------------------------------
-foreach v in policy_cites policy_cites_government policy_cites_igo           ///
-             policy_cites_legislative policy_cites_think_tank_ngo            ///
-             cited_by_count abs_flesch_reading_ease {
+local citevars policy_cites policy_cites_t1 policy_cites_government          ///
+    policy_cites_legislative policy_cites_central_bank policy_cites_igo      ///
+    policy_cites_think_tank_ngo
+foreach v in `citevars' cited_by_count abs_flesch_reading_ease {
     qui sum `v'
     gen `v'_std = (`v' - r(mean)) / r(sd)
     label variable `v'_std "`v' (standardised)"
 }
-foreach v in policy_cites policy_cites_government policy_cites_igo           ///
-             policy_cites_legislative policy_cites_think_tank_ngo cited_by_count {
+foreach v in `citevars' cited_by_count {
     gen ln1p_`v' = ln(1 + `v')
     label variable ln1p_`v' "ln(1 + `v')"
 }
