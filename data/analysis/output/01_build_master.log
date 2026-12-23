@@ -1,0 +1,761 @@
+------------------------------------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\u2272618\GitHub\RTW-Overton-Analysis\data\analysis/output/01_build_master.log
+  log type:  text
+ opened on:  23 Dec 2026, 10:58:45
+r; t=0.00 10:58:45
+
+. 
+. local papers  "release/papers_coded_cited.csv"
+r; t=0.00 10:58:45
+
+. local authors "release/authorships_stage1.csv"
+r; t=0.00 10:58:45
+
+. local s100    "release/overton_doi_sample_100.txt"
+r; t=0.00 10:58:45
+
+. 
+. 
+. *==============================================================================
+. * 1. Authors: collapse author x institution rows to one row per paper
+. *==============================================================================
+. import delimited using "`authors'", varnames(1) bindquote(strict)            ///
+>     maxquotedrows(unlimited) encoding("utf-8") stringcols(_all) clear
+(13 vars, 56,306 obs)
+r; t=0.97 10:58:46
+
+. 
+. keep openalex_id author_order author_name institution_name institution_country
+r; t=0.01 10:58:46
+
+. destring author_order, replace
+author_order: all characters numeric; replaced as byte
+r; t=0.11 10:58:46
+
+. gen long row = _n
+r; t=0.00 10:58:46
+
+. 
+. foreach v in author_name institution_name institution_country {
+  2.     replace `v' = strtrim(stritrim(`v'))
+  3. }
+(39 real changes made)
+(0 real changes made)
+(0 real changes made)
+r; t=0.02 10:58:46
+
+. 
+. * First row for each author; first appearance of each institution / country
+. * within a paper (in author order)
+. bysort openalex_id author_order (row): gen byte new_name = _n == 1
+r; t=0.04 10:58:46
+
+. bysort openalex_id institution_name (author_order row):                       ///
+>     gen byte new_inst = _n == 1 & institution_name != ""
+r; t=0.04 10:58:46
+
+. bysort openalex_id institution_country (author_order row):                    ///
+>     gen byte new_ctry = _n == 1 & institution_country != ""
+r; t=0.04 10:58:46
+
+. 
+. * Running "; "-separated lists within each paper; the last row holds the full list
+. sort openalex_id author_order row
+r; t=0.03 10:58:46
+
+. foreach trio in "author_names author_name new_name"                          ///
+>                 "author_insts institution_name new_inst"                     ///
+>                 "author_countries institution_country new_ctry" {
+  2.     tokenize `trio'
+  3.     gen `1' = ""
+  4.     by openalex_id: replace `1' = `1'[_n-1]                                   ///
+>         + cond(`3', cond(`1'[_n-1] == "", "", "; ") + `2', "")
+  5. }
+(56,306 missing values generated)
+(56,306 real changes made)
+(56,306 missing values generated)
+(54,788 real changes made)
+(56,306 missing values generated)
+(54,745 real changes made)
+r; t=1.97 10:58:48
+
+. 
+. by openalex_id: keep if _n == _N
+(40,742 observations deleted)
+r; t=0.03 10:58:48
+
+. keep openalex_id author_names author_insts author_countries
+r; t=0.00 10:58:48
+
+. label variable author_names     "Author names (author order)"
+r; t=0.00 10:58:48
+
+. label variable author_insts     "Author institutions (distinct, order of appearance)"
+r; t=0.00 10:58:48
+
+. label variable author_countries "Author countries (distinct, order of appearance)"
+r; t=0.00 10:58:48
+
+. isid openalex_id
+r; t=0.03 10:58:48
+
+. 
+. tempfile authors_paper
+r; t=0.00 10:58:48
+
+. save `authors_paper'
+file C:\Users\u2272618\AppData\Local\Temp\ST_12c60_000001.tmp saved as .dta format
+r; t=0.02 10:58:48
+
+. 
+. 
+. *==============================================================================
+. * 2. 100-paper coded sample: list of DOIs
+. *==============================================================================
+. import delimited using "`s100'", varnames(nonames) stringcols(_all) clear
+(encoding automatically selected: ISO-8859-1)
+(1 var, 100 obs)
+r; t=0.08 10:58:48
+
+. rename v1 doi
+r; t=0.00 10:58:48
+
+. replace doi = lower(strtrim(doi))
+(0 real changes made)
+r; t=0.00 10:58:48
+
+. drop if doi == ""
+(0 observations deleted)
+r; t=0.00 10:58:48
+
+. isid doi
+r; t=0.00 10:58:48
+
+. assert _N == 100
+r; t=0.00 10:58:48
+
+. 
+. tempfile sample100
+r; t=0.00 10:58:48
+
+. save `sample100'
+file C:\Users\u2272618\AppData\Local\Temp\ST_12c60_000002.tmp saved as .dta format
+r; t=0.00 10:58:48
+
+. 
+. 
+. *==============================================================================
+. * 3. Papers
+. *==============================================================================
+. import delimited using "`papers'", varnames(1) bindquote(strict)             ///
+>     maxquotedrows(unlimited) encoding("utf-8") clear
+(108 vars, 16,147 obs)
+r; t=0.57 10:58:49
+
+. 
+. assert _N == 16147
+r; t=0.00 10:58:49
+
+. isid openalex_id
+r; t=0.03 10:58:49
+
+. 
+. * Stata names are limited to 32 characters. import delimited either truncates
+. * longer headers or renames them v# (keeping the header as the label), so
+. * handle both.
+. foreach pair in "llm_cat_predicts_effects_with_models llm_cat_predicts_effects" ///
+>                 "llm_cat_impacts_on_specific_groups llm_cat_specific_groups"    ///
+>                 "multidisciplinary_beyond_econ_business multidisc_beyond_econ" {
+  2.     tokenize `pair'
+  3.     local tr = substr("`1'", 1, 32)
+  4.     capture confirm variable `tr', exact
+  5.     if !_rc {
+  6.         rename `tr' `2'
+  7.     }
+  8.     else {
+  9.         ds, has(varlabel "`1'")
+ 10.         assert `: word count `r(varlist)'' == 1
+ 11.         rename `r(varlist)' `2'
+ 12.     }
+ 13.     label variable `2' "`1'"
+ 14. }
+r; t=0.00 10:58:49
+
+. 
+. * Tidy strings
+. ds, has(type string)
+openalex_id   first_page    abstract_m~l  harvest_date  abstract_s~g  llm_resear~e  llm_cat_id~s  llm_notes     llm_run_key
+doi           last_page     primary_to~c  raw_file      jel_codes_~r  llm_empiri~n  llm_cat_sp~s  llm_answer~l  llm_jel_ov~r
+title         openalex_t~e  primary_su~d  in_top15_e~y  llm_coded_~m  llm_cat_pr~y  llm_primar~y  llm_route     llm~n_author
+publicatio~e  is_paratext   primary_fi~d  in_top15_a~s  llm_item_t~e  llm_cat_ca~y  llm_policy~e  llm_codebo~n  overton_qu~d
+journal_key   is_retracted  primary_do~n  filter_ver~n  llm_topic_~l  llm_cat_de~t  llm_is_rev~w  author_dis~s  policy_cit~y
+source_id     language      keywords      rules_fing~t  llm_jel_co~s  llm_cat_un~s  llm_is_emp~l  multidisci~y
+source_dis~e  abstract      is_oa         abstract_c~n  llm_jel_pr~y  llm_cat_pr~s  llm_causal~n  multidisc_~n
+issue         has_abstract  oa_status     has_usable~t  llm_jel_~jor  llm_cat_co~e  llm_policy~n  any_author~s
+r; t=0.01 10:58:49
+
+. foreach v in `r(varlist)' {
+  2.     replace `v' = strtrim(`v')
+  3. }
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+(0 real changes made)
+r; t=0.07 10:58:49
+
+. replace doi = lower(doi)
+(0 real changes made)
+r; t=0.00 10:58:49
+
+. 
+. 
+. *------------------------------------------------------------------------------
+. * 3a. Merge authors and sample flag
+. *------------------------------------------------------------------------------
+. merge 1:1 openalex_id using `authors_paper', gen(_m_auth)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                           583
+        from master                       583  (_m_auth==1)
+        from using                          0  (_m_auth==2)
+
+    Matched                            15,564  (_m_auth==3)
+    -----------------------------------------
+r; t=0.04 10:58:49
+
+. assert _m_auth != 2                      // every author row belongs to a paper
+r; t=0.00 10:58:49
+
+. assert n_authors == 0 if _m_auth == 1    // unmatched = no authors in OpenAlex
+r; t=0.00 10:58:49
+
+. drop _m_auth
+r; t=0.00 10:58:49
+
+. order author_names author_insts author_countries, after(n_countries)
+r; t=0.01 10:58:49
+
+. 
+. merge m:1 doi using `sample100', keep(master match) gen(_m_s100)
+
+    Result                      Number of obs
+    -----------------------------------------
+    Not matched                        16,047
+        from master                    16,047  (_m_s100==1)
+        from using                          0  (_m_s100==2)
+
+    Matched                               100  (_m_s100==3)
+    -----------------------------------------
+r; t=0.12 10:58:49
+
+. gen byte in_sample100 = _m_s100 == 3
+r; t=0.00 10:58:49
+
+. drop _m_s100
+r; t=0.00 10:58:49
+
+. assert in_sample100 == 0 if doi == ""
+r; t=0.00 10:58:49
+
+. count if in_sample100
+  100
+r; t=0.00 10:58:49
+
+. assert r(N) == 100
+r; t=0.00 10:58:49
+
+. label variable in_sample100 "In the 100-paper coded sample (v0.2)"
+r; t=0.00 10:58:49
+
+. order in_sample100, after(journal_key)
+r; t=0.00 10:58:49
+
+. 
+. 
+. *------------------------------------------------------------------------------
+. * 3b. TRUE/FALSE -> 0/1 (blank -> missing)
+. *------------------------------------------------------------------------------
+. label define yesno 0 "No" 1 "Yes"
+r; t=0.00 10:58:49
+
+. 
+. local tf is_paratext is_retracted has_abstract abstract_mentions_jel is_oa   ///
+>     in_top15_economics_only in_top15_all_fields has_usable_abstract          ///
+>     abstract_suspect_long                                                    ///
+>     llm_cat_proposes_novel_policy llm_cat_causal_effect_of_policy            ///
+>     llm_cat_descriptive_fact llm_cat_unintended_consequences                 ///
+>     llm_cat_predicts_effects llm_cat_cost_benefit_or_welfare                 ///
+>     llm_cat_identifies_mechanisms llm_cat_specific_groups                    ///
+>     llm_is_review llm_is_empirical llm_causal_design llm_policy_evaluation   ///
+>     multidisciplinary multidisc_beyond_econ any_author_outside_econ_business ///
+>     llm_jel_overlaps_author llm_jel_primary_major_in_author                  ///
+>     overton_queried policy_cited_any
+r; t=0.00 10:58:49
+
+. 
+. foreach v of local tf {
+  2.     capture confirm string variable `v'
+  3.     if _rc {                              // imported as numeric: all blank
+  4.         assert missing(`v')
+  5.         continue
+  6.     }
+  7.     assert inlist(`v', "TRUE", "FALSE", "")
+  8.     local lab : variable label `v'
+  9.     gen byte temp = cond(`v' == "TRUE", 1, cond(`v' == "FALSE", 0, .))
+ 10.     order temp, after(`v')
+ 11.     drop `v'
+ 12.     rename temp `v'
+ 13.     if `"`lab'"' != "" label variable `v' `"`lab'"'
+ 14.     label values `v' yesno
+ 15. }
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,986 missing values generated)
+(15,992 missing values generated)
+(15,992 missing values generated)
+(15,992 missing values generated)
+(16,118 missing values generated)
+(16,118 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+r; t=0.10 10:58:49
+
+. 
+. 
+. *------------------------------------------------------------------------------
+. * 3c. Coded categoricals -> labelled numerics
+. *     noextend: errors if a value appears that is not in the codebook
+. *------------------------------------------------------------------------------
+. label define llm_item_type 1 "research_article" 2 "review_article" 3 "non_research"
+r; t=0.00 10:58:49
+
+. label define llm_research_type 1 "empirical" 2 "theory_and_empirical"        ///
+>     3 "theoretical" 4 "econometric_methods" 5 "review_or_synthesis" 6 "other"
+r; t=0.00 10:58:49
+
+. label define llm_empirical_design 1 "experimental" 2 "quasi_experimental"    ///
+>     3 "structural" 4 "descriptive_or_correlational"                          ///
+>     5 "forecasting_or_calibration" 6 "not_empirical"
+r; t=0.00 10:58:49
+
+. * "proposes_novel_policy" does not occur yet - spelling assumed
+. label define llm_primary_policy_category 0 "none" 1 "proposes_novel_policy"  ///
+>     2 "causal_effect_of_policy" 3 "descriptive_fact"                         ///
+>     4 "unintended_consequences" 5 "predicts_effects_with_models"             ///
+>     6 "cost_benefit_or_welfare" 7 "identifies_mechanisms"                    ///
+>     8 "impacts_on_specific_groups"
+r; t=0.00 10:58:49
+
+. label define llm_policy_reference 0 "none" 1 "existing_policy"               ///
+>     2 "proposed_or_hypothetical_policy" 3 "both"
+r; t=0.00 10:58:49
+
+. label define oa_status 1 "gold" 2 "diamond" 3 "hybrid" 4 "bronze"            ///
+>     5 "green" 6 "closed"
+r; t=0.00 10:58:49
+
+. 
+. foreach v in llm_item_type llm_research_type llm_empirical_design            ///
+>              llm_primary_policy_category llm_policy_reference oa_status {
+  2.     local lab : variable label `v'
+  3.     encode `v', gen(temp) label(`v') noextend
+  4.     order temp, after(`v')
+  5.     drop `v'
+  6.     rename temp `v'
+  7.     if `"`lab'"' != "" label variable `v' `"`lab'"'
+  8. }
+r; t=0.01 10:58:49
+
+. 
+. * Journal: numeric ID (alphabetical, so aea_pp = 1 is the base) with short
+. * display names for tables and figures
+. encode journal_key, gen(journal_id)
+r; t=0.01 10:58:49
+
+. order journal_id, after(journal_key)
+r; t=0.01 10:58:49
+
+. label variable journal_id "Journal"
+r; t=0.00 10:58:49
+
+. 
+. local nm_aea_pp      "AEA P&P"
+r; t=0.00 10:58:49
+
+. local nm_aej_applied "AEJ: Applied"
+r; t=0.00 10:58:49
+
+. local nm_aej_macro   "AEJ: Macro"
+r; t=0.00 10:58:49
+
+. local nm_aer         "AER"
+r; t=0.00 10:58:49
+
+. local nm_arecon      "Annual Rev. Econ."
+r; t=0.00 10:58:49
+
+. local nm_ecta        "Econometrica"
+r; t=0.00 10:58:49
+
+. local nm_jae         "J. Account. Econ."
+r; t=0.00 10:58:49
+
+. local nm_jeea        "JEEA"
+r; t=0.00 10:58:49
+
+. local nm_jel         "JEL"
+r; t=0.00 10:58:49
+
+. local nm_jep         "JEP"
+r; t=0.00 10:58:49
+
+. local nm_jf          "J. Finance"
+r; t=0.00 10:58:49
+
+. local nm_jfe         "JFE"
+r; t=0.00 10:58:49
+
+. local nm_jme         "J. Monetary Econ."
+r; t=0.00 10:58:49
+
+. local nm_joe         "J. Econometrics"
+r; t=0.00 10:58:49
+
+. local nm_jole        "J. Labor Econ."
+r; t=0.00 10:58:49
+
+. local nm_jpe         "JPE"
+r; t=0.00 10:58:49
+
+. local nm_qje         "QJE"
+r; t=0.00 10:58:49
+
+. local nm_restat      "REStat"
+r; t=0.00 10:58:49
+
+. local nm_restud      "REStud"
+r; t=0.00 10:58:49
+
+. local nm_rfs         "RFS"
+r; t=0.00 10:58:49
+
+. qui levelsof journal_id, local(jlevels)
+r; t=0.01 10:58:49
+
+. foreach l of local jlevels {
+  2.     local k : label journal_id `l'
+  3.     assert `"`nm_`k''"' != ""
+  4.     label define journal_id `l' `"`nm_`k''"', modify
+  5. }
+r; t=0.00 10:58:49
+
+. 
+. encode primary_topic, gen(primary_topic_id)
+r; t=0.01 10:58:49
+
+. order primary_topic_id, after(primary_topic)
+r; t=0.00 10:58:49
+
+. label variable primary_topic_id "OpenAlex primary topic"
+r; t=0.00 10:58:49
+
+. 
+. 
+. *------------------------------------------------------------------------------
+. * 3d. Dates (DD/MM/YYYY in the CSV)
+. *------------------------------------------------------------------------------
+. foreach v in publication_date harvest_date {
+  2.     gen temp = date(`v', "DMY")
+  3.     assert !missing(temp) if `v' != ""
+  4.     format temp %td
+  5.     order temp, after(`v')
+  6.     drop `v'
+  7.     rename temp `v'
+  8. }
+r; t=0.02 10:58:49
+
+. assert year(publication_date) == publication_year
+r; t=0.00 10:58:49
+
+. 
+. 
+. *------------------------------------------------------------------------------
+. * 3e. Checks on the policy-citation variables
+. *------------------------------------------------------------------------------
+. assert missing(policy_cites) == (doi == "")
+r; t=0.00 10:58:49
+
+. assert inrange(publication_year, 2016, 2025)
+r; t=0.00 10:58:49
+
+. 
+. assert policy_cited_any == (policy_cites > 0)                 if !missing(policy_cites)
+r; t=0.00 10:58:49
+
+. assert policy_cites_all == policy_cites + policy_cites_excluded if !missing(policy_cites)
+r; t=0.00 10:58:49
+
+. assert policy_cites == policy_cites_us + policy_cites_europe                 ///
+>     + policy_cites_international + policy_cites_other_region  if !missing(policy_cites)
+r; t=0.00 10:58:49
+
+. assert policy_years_to_first_cite == policy_first_cite_year - publication_year ///
+>     if !missing(policy_first_cite_year)
+r; t=0.00 10:58:49
+
+. 
+. * Known gaps (true in the current release; reported, not enforced):
+. *  - 68 papers have 1-2 citations not assigned to any organisation type
+. *  - 32 cited papers have no first-citation year (citing documents undated)
+. count if !missing(policy_cites) & policy_cites != policy_cites_government    ///
+>     + policy_cites_igo + policy_cites_legislative + policy_cites_think_tank_ngo
+  68
+r; t=0.00 10:58:49
+
+. di as text "Papers whose by-type citations do not sum to the total: " r(N)
+Papers whose by-type citations do not sum to the total: 68
+r; t=0.00 10:58:49
+
+. count if policy_cites > 0 & !missing(policy_cites) & missing(policy_first_cite_year)
+  32
+r; t=0.00 10:58:49
+
+. di as text "Cited papers with no first-citation year: " r(N)
+Cited papers with no first-citation year: 32
+r; t=0.00 10:58:49
+
+. 
+. * Policy evaluation is computed from other codes
+. assert llm_policy_evaluation == ((llm_cat_causal_effect_of_policy            ///
+>     | llm_cat_unintended_consequences) & inlist(llm_empirical_design, 1, 2, 3)) ///
+>     if !missing(llm_research_type)
+r; t=0.00 10:58:49
+
+. 
+. * Some papers are cited in policy before journal publication (working-paper
+. * versions), so years-to-first can be negative
+. gen byte policy_cited_prepub = policy_years_to_first_cite < 0                ///
+>     if !missing(policy_years_to_first_cite)
+(6,523 missing values generated)
+r; t=0.00 10:58:49
+
+. label values policy_cited_prepub yesno
+r; t=0.00 10:58:49
+
+. label variable policy_cited_prepub "First policy citation before publication year"
+r; t=0.00 10:58:49
+
+. order policy_cited_prepub, after(policy_years_to_first_cite)
+r; t=0.00 10:58:49
+
+. 
+. 
+. *------------------------------------------------------------------------------
+. * 3f. Derived variables used in analysis
+. *     Standardised (mean 0, SD 1 over non-missing) and ln(1 + x) for counts.
+. *     ln(1 + x) keeps papers with zero citations, which plain ln() would drop.
+. *------------------------------------------------------------------------------
+. foreach v in policy_cites policy_cites_government policy_cites_igo           ///
+>              policy_cites_legislative policy_cites_think_tank_ngo            ///
+>              cited_by_count abs_flesch_reading_ease {
+  2.     qui sum `v'
+  3.     gen `v'_std = (`v' - r(mean)) / r(sd)
+  4.     label variable `v'_std "`v' (standardised)"
+  5. }
+(38 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+(4,586 missing values generated)
+r; t=0.01 10:58:49
+
+. foreach v in policy_cites policy_cites_government policy_cites_igo           ///
+>              policy_cites_legislative policy_cites_think_tank_ngo cited_by_count {
+  2.     gen ln1p_`v' = ln(1 + `v')
+  3.     label variable ln1p_`v' "ln(1 + `v')"
+  4. }
+(38 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+(38 missing values generated)
+r; t=0.00 10:58:49
+
+. 
+. 
+. *==============================================================================
+. * 4. Save
+. *==============================================================================
+. isid openalex_id
+r; t=0.04 10:58:49
+
+. compress
+  variable publication_date was float now int
+  variable journal_id was long now byte
+  variable primary_topic_id was long now int
+  variable oa_status was long now byte
+  variable harvest_date was float now int
+  variable llm_item_type was long now byte
+  variable llm_research_type was long now byte
+  variable llm_empirical_design was long now byte
+  variable llm_primary_policy_category was long now byte
+  variable llm_policy_reference was long now byte
+  title is strL now coalesced
+  abstract is strL now coalesced
+  keywords is strL now coalesced
+  abstract_clean is strL now coalesced
+  llm_notes is strL now coalesced
+  author_disciplines is strL now coalesced
+  (545,221 bytes saved)
+r; t=0.09 10:58:49
+
+. label data "Overton master dataset: one row per paper"
+r; t=0.00 10:58:49
+
+. note: Built by analysis/01_build_master.do from `papers', `authors' and `s100' on `c(current_date)'.
+r; t=0.01 10:58:50
+
+. sort journal_key publication_year openalex_id
+r; t=0.01 10:58:50
+
+. 
+. describe, short
+
+Contains data
+ Observations:        16,147                  Overton master dataset: one row per paper
+    Variables:           128                  
+Sorted by: journal_key  publication_year  openalex_id
+     Note: Dataset has changed since last saved.
+r; t=0.00 10:58:50
+
+. tab journal_id
+
+          Journal |      Freq.     Percent        Cum.
+------------------+-----------------------------------
+          AEA P&P |      1,077        6.67        6.67
+     AEJ: Applied |        461        2.86        9.52
+       AEJ: Macro |        411        2.55       12.07
+              AER |      1,415        8.76       20.83
+Annual Rev. Econ. |        273        1.69       22.52
+     Econometrica |        734        4.55       27.07
+J. Account. Econ. |        456        2.82       29.89
+             JEEA |        620        3.84       33.73
+              JEL |        457        2.83       36.56
+              JEP |        413        2.56       39.12
+       J. Finance |        856        5.30       44.42
+              JFE |      1,380        8.55       52.97
+J. Monetary Econ. |        803        4.97       57.94
+  J. Econometrics |      1,664       10.31       68.25
+   J. Labor Econ. |        535        3.31       71.56
+              JPE |        989        6.12       77.69
+              QJE |        464        2.87       80.56
+           REStat |      1,101        6.82       87.38
+           REStud |        866        5.36       92.74
+              RFS |      1,172        7.26      100.00
+------------------+-----------------------------------
+            Total |     16,147      100.00
+r; t=0.00 10:58:50
+
+. summarize policy_cites policy_cited_any cited_by_count fwci n_authors in_sample100
+
+    Variable |        Obs        Mean    Std. dev.       Min        Max
+-------------+---------------------------------------------------------
+policy_cites |     16,109    8.800608    26.34423          0        953
+policy_cit~y |     16,109    .5994165    .4900319          0          1
+cited_by_c~t |     16,147    81.03691    253.3504          0      12207
+        fwci |     15,580    13.97032    33.53841          0   1728.558
+   n_authors |     16,147    2.469189    1.512642          0        100
+-------------+---------------------------------------------------------
+in_sample100 |     16,147    .0061931    .0784546          0          1
+r; t=0.00 10:58:50
+
+. 
+. save "analysis/output/overton_master.dta", replace
+(file analysis/output/overton_master.dta not found)
+file analysis/output/overton_master.dta saved
+r; t=0.05 10:58:50
+
+. 
+. log close
+      name:  <unnamed>
+       log:  C:\Users\u2272618\GitHub\RTW-Overton-Analysis\data\analysis/output/01_build_master.log
+  log type:  text
+ closed on:  23 Dec 2026, 10:58:50
+------------------------------------------------------------------------------------------------------------------------------

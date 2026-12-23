@@ -7,3 +7,7 @@ data/interim/*
 __pycache__/
 .pytest_cache/
 *.egg-info/
+# Large or derived files: raw Overton exports live in Dropbox; .dta is rebuilt by 01_build_master.do
+data/raw/overton/overton_policy_doc_*.csv
+data/analysis/output/*.dta
+~$*
