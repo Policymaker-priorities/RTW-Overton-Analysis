@@ -1,5 +1,7 @@
 # Overton Analysis
 
+> **Taking over this project?** Start with [HANDOVER.md](HANDOVER.md): current state, next steps and what to watch out for.
+
 Which economics research gets cited in policy documents? This repository
 collects every research paper published in 20 economics journals from 2016 to
 2025, codes each one's characteristics (topic, JEL codes, research design,
@@ -17,8 +19,8 @@ All outputs are in [`data/release/`](data/release).
 | **`papers_coded_cited.csv`** | 16,147 | **The main table.** One row per research paper: OpenAlex metadata, the LLM-coded characteristics and the policy-citation counts. Coding and citation counts are filled in for the papers done so far (195 coded, 100 matched against Overton) and blank for the rest |
 | **`overton_sample_merged_v0.2.xlsx`** | 100 | **The easiest place to start.** The 100-paper pilot sample in Excel, with a "Read me" sheet: paper metadata, coding and citations, plus sheets for authors, citations by characteristic, every citing document and every citing source |
 | `overton_coded_sample_v0.2.xlsx`, `…_cited.xlsx` | 100 | Earlier cuts of the same pilot workbook: coding only, then coding plus citations |
-| `policy_citation_links.csv` | 1,653 | One row per paper × citing policy document, with whether it counted towards the total and why |
-| `overton_sources.csv` | 234 | Each citing organisation and how many of its documents were counted or excluded, for reviewing the inclusion rule |
+| `policy_citation_links.csv` | 1,653 | One row per paper × citing policy document, with the citation tier it counts at (T1–T4) or why it does not count |
+| `overton_sources.csv` | 234 | Each citing organisation, its tier, and how many of its documents were counted or not, for reviewing the inclusion rule |
 | `papers_stage1.csv` | 16,147 | Research papers before coding (OpenAlex metadata only) |
 | `authorships_stage1.csv` | | Paper × author × institution |
 | `author_disciplines.csv` | 487 | Each author's department discipline, coded from the affiliation text |
@@ -68,6 +70,19 @@ $env:OPENALEX_API_KEY = "<your key>"     # never commit or print it
 `normalise`, `filter` and `report` make no network calls. Exit code 2 means a
 gate failed; 3 means the OpenAlex daily budget or rate limit was reached — re-run
 the same command after midnight UTC and the harvest resumes where it stopped.
+
+### Top-100 journals, 40 years
+
+The release data above is the first step in the scoping document: 20 journals,
+2016–2025. The full scope, 101 journals (the top-100 list plus AEA Papers and
+Proceedings) for 1986–2025, runs from its own folder and leaves `data/release/`
+alone. Its raw pages and reports are not committed.
+
+```powershell
+.venv\Scripts\python -m overton --root runs\top100_1986_2025 resolve
+.venv\Scripts\python -m overton --root runs\top100_1986_2025 harvest --years 1986-2025 --request-budget 60000
+.venv\Scripts\python -m overton --root runs\top100_1986_2025 harvest --years 1986-2025 --no-estimate   # resume after exit code 3
+```
 
 ## Outputs
 
@@ -168,14 +183,26 @@ succeed (credit, key, sign-in or usage limit).
    whose DOI is in no list there stays blank.
 3. `.venv\Scripts\python -m overton overton-merge`
 
-Which citing documents count: everything from government, IGO and legislative sources,
-including their research working papers; think-tank and NGO documents except working
-papers (Overton files NBER, IZA, ifo/CESifo and IFS working papers as think-tank
-documents); never scholarly articles. A document listed twice (re-issued, or co-published
-by two institutions) counts once per paper. `policy_cites_all` is the count before exclusions.
+Citations are counted at four nested tiers, strictest first; each includes the ones before:
+
+| Tier | Adds | Columns |
+|---|---|---|
+| T1 | government departments, agencies and legislatures (not central banks) | `policy_cites_t1`, `policy_cited_t1` |
+| T2 | central banks (Overton files them as government; matched by name, see `policy_cites.py`) | `policy_cites_t2`, `policy_cited_t2` |
+| T3 | intergovernmental organisations (IMF, World Bank, OECD, BIS, ...) | `policy_cites_t3`, `policy_cited_t3` |
+| T4 | think tanks and NGOs, except their working papers | `policy_cites_t4` (= `policy_cites`), `policy_cited_t4` |
+
+Research working papers from tiers 1–3 count. Working papers from think tanks and NGOs
+never count, which leaves out the academic series Overton files as think tanks (NBER,
+IZA, ifo/CESifo, IFS); nor do scholarly articles. A document listed twice (re-issued, or
+co-published by two institutions) counts once per paper.
 
 | Output | Contents |
 |---|---|
-| `data/release/papers_coded_cited.csv` | `papers_coded.csv` plus `policy_cites`, `policy_cited_any`, counts by organisation type and region, first citation year |
-| `data/release/policy_citation_links.csv` | paper × citing document, with whether it counted and why |
-| `data/release/overton_sources.csv` | each citing organisation: documents, counted, excluded — for reviewing the rule |
+| `data/release/papers_coded_cited.csv` | `papers_coded.csv` plus the tier counts, T4 counts by source tier and region, first citation year |
+| `data/release/policy_citation_links.csv` | paper × citing document, with its tier or why it does not count |
+| `data/release/overton_sources.csv` | each citing organisation: tier, documents, counted, not counted — for reviewing the rule |
+
+The review workbook for the validation sample is built with
+`.venv\Scripts\python scripts\build_sample_data.py <dir>` then
+`python scripts\make_sample_xlsx.py <dir> <out.xlsx>` (the second needs `openpyxl`).
